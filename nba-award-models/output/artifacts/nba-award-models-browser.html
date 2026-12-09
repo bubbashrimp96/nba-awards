@@ -541,7 +541,8 @@ html[data-theme="dark"] .vote-bar-fill{background:color-mix(in srgb,var(--side-a
 .history-details{border-top:1px solid var(--panel-bd);padding-top:10px;color:var(--fg-2);font-size:12px}
 .history-details summary{cursor:pointer;width:fit-content;font-weight:600}
 @media(max-width:600px){.history-head{display:grid}.history-controls label{flex:1 1 130px}.history-stat{padding:8px}.ballot-filters label{max-width:100%}}
-</style><style id="nemo-navy">
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Oxanium:wght@500;600;700&display=swap">
+<style id="nemo-navy">
 /* NEMO navy palette (2026-12-09): light and dark themes share these variable names. */
 :root{--bg:#eef1f7;--paper:#eef1f7;--panel:#f6f8fc;--panel-2:#fff;--panel-bd:#dce2ee;--panel-sh:0 1px 2px rgba(10,22,52,.05),0 14px 30px -20px rgba(10,22,52,.35);--pill-sh:0 1px 2px rgba(10,22,52,.08);
  --navy:#14254f;--navy-2:#0d1938;--navy-bd:#2a3d6e;--navy-hover:#1e3263;--side-active:#2c4a8c;--side-accent:#8eb0ff;--slate:#9fb0d6;
@@ -566,6 +567,87 @@ table.tview td.lead small,html[data-theme="dark"] table.tview td.lead,html[data-
 .mgap-r i{display:block;height:10px;max-width:calc(100% - 44px)}.mgap-r .lo i{background:#c2410c;border-radius:3px 0 0 3px}.mgap-r .hi i{background:var(--accent);border-radius:0 3px 3px 0}
 html[data-theme="dark"] .mgap-r .lo i{background:#ff8a5b}
 .mgap-r b{font-variant-numeric:tabular-nums;font-size:11px}.mgap-r .lo b{color:#c2410c}.mgap-r .hi b{color:var(--accent)}html[data-theme="dark"] .mgap-r .lo b{color:#ff8a5b}
+</style>
+<style id="nemo-reskin">
+/* NEMO reskin (2026-12-09): Inter Tight text, Oxanium figures, glass panels, calm tables, pill controls. */
+:root{--f-text:'Inter Tight',-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--f-num:Oxanium,'Inter Tight',sans-serif;
+ --glass:rgba(255,255,255,.66);--glass-bd:rgba(255,255,255,.95);--glass-sh:0 30px 60px -40px rgba(10,22,52,.42),0 8px 20px -16px rgba(10,22,52,.2);
+ --th-bg:#f7f9fd;--chip:rgba(15,27,51,.06);--on-accent:#fff;--dn:#c2410c;--dn-soft:rgba(194,65,12,.13);--dn-fg:#9a3412;--up-soft:rgba(31,60,136,.12);--up-fg:#1f3c88}
+:root[data-theme="dark"]{--glass:rgba(255,255,255,.045);--glass-bd:rgba(255,255,255,.08);--glass-sh:0 30px 60px -36px rgba(0,0,0,.7);
+ --th-bg:#111d38;--chip:rgba(255,255,255,.07);--on-accent:#0b1428;--dn:#ff8a5b;--dn-soft:rgba(255,138,91,.16);--dn-fg:#ffb08f;--up-soft:rgba(142,176,255,.18);--up-fg:#b9cdff}
+body{font-family:var(--f-text);letter-spacing:-.005em}
+:root[data-theme] .card,:root[data-theme] .panel,:root[data-theme] .stat,:root[data-theme] details,:root[data-theme] .projection-card{background:var(--glass);border:1px solid var(--glass-bd);border-radius:22px;box-shadow:var(--glass-sh);-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3)}
+:root[data-theme] details[open] summary{background:transparent;border-color:var(--line)}
+.head h1{font:700 30px/1.05 var(--f-text);letter-spacing:-.035em;color:var(--fg-1)}
+.head h1 .vw{color:var(--fg-3);font-weight:400}
+h2{font-family:var(--f-text);letter-spacing:-.03em}
+.clock,.stat strong,.bstat b,.model-accuracy,.mitem .val,.accuracy-bar-value,td.num,table.tview td,table.mtop5 td,.bookmaker-quotes td,.summary-grid td,.nemo-big,.nemo-glance td.n{font-family:var(--f-num);font-variant-numeric:tabular-nums;letter-spacing:0}
+/* calm tables: no dark header bands */
+:root[data-theme] thead th,:root[data-theme] .table th{background:var(--th-bg);color:var(--fg-3);font-family:var(--f-text);font-weight:600;letter-spacing:.06em;border-bottom:1px solid var(--line)}
+:root[data-theme] table.tview thead th{color:var(--fg-1);font-weight:700;letter-spacing:-.01em;border-bottom:1.5px solid var(--fg-1)}
+:root[data-theme] table.tview thead th small{color:var(--fg-3)}
+:root[data-theme] table.tview tr.key td,:root[data-theme] table.tview tr.key th{background:transparent;color:var(--fg-1)}
+:root[data-theme] td,:root[data-theme] th{border-bottom-color:var(--hair)}
+:root[data-theme] .hp-table .hp-groups th,:root[data-theme] .season-card .hp-table thead tr.hp-groups th,:root[data-theme] .bookmaker-quotes .oc-groups th,:root[data-theme] .bookmaker-quotes .oc-groups th.oc-combined,:root[data-theme] .bookmaker-quotes .oc-groups th.oc-g-us,:root[data-theme] .bookmaker-quotes .oc-groups th.oc-g-ex{background:var(--th-bg);color:var(--fg-1);border-bottom:1.5px solid var(--fg-1);font-weight:700}
+:root[data-theme] .bookmaker-quotes td.oc-combined{background:transparent;color:var(--fg-1);font-weight:800}
+/* bookmaker prices: soft tiles instead of solid blocks */
+:root[data-theme] .bookmaker-quotes td.oc-short{background:var(--up-soft);color:var(--up-fg);box-shadow:none}
+:root[data-theme] .bookmaker-quotes td.oc-short-strong{background:var(--up-soft);color:var(--up-fg);box-shadow:inset 0 0 0 1.5px var(--up-fg)}
+:root[data-theme] .bookmaker-quotes td.oc-long{background:var(--dn-soft);color:var(--dn-fg);box-shadow:none}
+:root[data-theme] .bookmaker-quotes td.oc-long-strong{background:var(--dn-soft);color:var(--dn-fg);box-shadow:inset 0 0 0 1.5px var(--dn-fg)}
+/* pill controls */
+:root[data-theme] .mkt,:root[data-theme] .move .mkt,.award-tabs{background:var(--chip)}
+:root[data-theme] .mkt button.on,:root[data-theme] .move .mkt button.on,:root[data-theme] .award-tabs button[aria-selected="true"],:root[data-theme] #season-buttons button[aria-pressed="true"],:root[data-theme] .voting-pills button[aria-pressed="true"],:root[data-theme] .voting-seasons button[aria-pressed="true"],:root[data-theme] .conference-toggle button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+:root[data-theme] .projection-toolbar button.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.projection-toolbar button,.theme-toggle{font-family:var(--f-text)}
+/* refresh: one control plus a small menu */
+.refresh-more{position:relative}
+:root[data-theme] .refresh-more{background:none;border:0;box-shadow:none;border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+.refresh-more>summary{list-style:none;display:flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border:1px solid var(--panel-bd);border-radius:999px;background:var(--panel-2);color:var(--fg-1);cursor:pointer;font-weight:700}
+.refresh-more>summary::-webkit-details-marker{display:none}
+.refresh-more>summary svg{width:14px;height:14px}
+.refresh-more .menu{position:absolute;right:0;top:calc(100% + 8px);z-index:20;display:flex;flex-direction:column;min-width:210px;padding:6px;border-radius:14px;background:var(--panel-2);border:1px solid var(--panel-bd);box-shadow:0 20px 40px -18px rgba(10,22,52,.5)}
+:root[data-theme] .refresh-more .menu button{display:block;width:100%;text-align:left;border:0;background:none;box-shadow:none;border-radius:9px;padding:9px 12px;font:600 12.5px var(--f-text);color:var(--fg-1);cursor:pointer}
+:root[data-theme] .refresh-more .menu button:hover{background:var(--trough)}
+/* light / dark switch */
+:root[data-theme] .theme-toggle{padding:3px;gap:2px;background:var(--chip);border:0;box-shadow:none}
+.theme-toggle .seg{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;font:600 11.5px var(--f-text);color:var(--fg-3)}
+.theme-toggle .seg.on{background:var(--panel-2);color:var(--fg-1);box-shadow:0 1px 3px rgba(10,22,52,.18)}
+.theme-toggle .seg svg{width:13px;height:13px}
+/* award headline */
+.nemo-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:end;padding:26px 30px;margin-top:16px}
+.nemo-hero .eb{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3)}
+.nemo-hero h2{margin:12px 0 0;font-size:clamp(34px,3.6vw,54px);line-height:.98;font-weight:400;letter-spacing:-.05em;color:var(--fg-1)}
+.nemo-hero h2 b{font-weight:700}.nemo-hero h2 span{display:block;color:var(--accent)}
+.nemo-hero p{margin:14px 0 0;max-width:560px;font-size:15px;line-height:1.5;color:var(--fg-2)}
+.nemo-cells{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.nemo-cell{padding:16px 16px 4px 0;border-bottom:1px solid var(--hair)}
+.nemo-cell:nth-child(odd){border-right:1px solid var(--hair)}.nemo-cell:nth-child(even){padding-left:18px}
+.nemo-cell .eb{display:block}
+.nemo-big{display:block;margin-top:8px;font-size:clamp(26px,2.6vw,38px);line-height:1;font-weight:600;color:var(--fg-1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nemo-big.acc{color:var(--accent)}.nemo-big.txt{font-family:var(--f-text);font-weight:700;letter-spacing:-.03em;font-size:clamp(18px,1.7vw,24px);margin-top:12px}
+.nemo-cell small{display:block;margin:6px 0 10px;font-size:11.5px;color:var(--fg-3)}
+.nemo-cell small b{color:var(--fg-1)}
+@media(max-width:1100px){.nemo-hero{grid-template-columns:minmax(0,1fr)}}
+/* summary: 2026-27 at a glance */
+.nemo-glance{margin:0 0 26px;padding:22px 26px}
+.nemo-glance .gh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.nemo-glance h2{margin:0;font-size:24px}
+.nemo-glance .gh span{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--fg-3)}
+.nemo-glance table{width:100%;margin-top:12px;border-collapse:collapse}
+:root[data-theme] .nemo-glance th{background:transparent;text-align:left;padding:8px 10px}
+.nemo-glance th.n,.nemo-glance td.n{text-align:right}
+.nemo-glance td{padding:12px 10px;border-bottom:1px solid var(--hair);font-size:15px}
+.nemo-glance tr.go{cursor:pointer}.nemo-glance tr.go:hover td{background:var(--row-hover)}
+.nemo-glance td.aw{font:700 12px var(--f-num);color:var(--fg-3);width:70px}
+.nemo-glance td.nm a{font-weight:700;color:var(--fg-1);text-decoration:none}.nemo-glance td.nm small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--fg-3);margin-top:2px}
+.nemo-glance td.md{color:var(--accent);font-weight:700}
+.nemo-glance .gp{display:inline-block;padding:4px 9px;border-radius:999px;font-weight:700;font-size:13px}
+.nemo-glance .gp.up{background:var(--up-soft);color:var(--up-fg)}.nemo-glance .gp.dn{background:var(--dn-soft);color:var(--dn-fg)}.nemo-glance .gp.eq{color:var(--fg-3)}
+.nemo-hero h2,.nemo-glance h2{text-transform:none}
+:root[data-theme] .nemo-glance th.n{text-align:right}
+:root[data-theme] .model-accuracy{color:var(--accent)}
+:root[data-theme] .method-note{background:var(--accent-soft);color:var(--fg-2);border:0;border-radius:12px}
 </style>
 </head><body>
 <div class="app"><aside class="side"><a class="brand" href="#summary"><div class="mark"><svg width="22" height="17" viewBox="0 0 32 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12c3-6 9-8.5 14-8.5 5.2 0 8.6 3.6 9.6 8.5-1 4.9-4.4 8.5-9.6 8.5-5 0-11-2.5-14-8.5z"/><path d="M4 12L1 6.5M4 12l-3 5.5"/><path d="M13 4.2c1.6 2.4 2.4 5 2.4 7.8s-.8 5.4-2.4 7.8M19 3.6c-1.2 2.6-1.8 5.4-1.8 8.4s.6 5.8 1.8 8.4"/><path d="M5.5 12h20"/><path d="M15 3.8l1.8-2.3 2.6 1.9"/><circle cx="23.6" cy="9.6" r="1.1" fill="#fff" stroke="none"/></svg></div><div><b>NEMO</b><small>NBA EXPECTED<br>MARKET OUTCOMES</small></div></a><nav aria-label="Main navigation" class="page-nav navs"><div class="navlbl">Awards</div><a class="nav" href="#summary" data-page="summary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Summary</a><a class="nav" href="#results/MVP/2025-26" data-page="results"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Historical Projections</a><a class="nav" href="#projections" data-page="projections"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>2026–27 Projections</a><a class="nav sub" href="#projections/MVP" data-page="projections" data-award="MVP">MVP</a><a class="nav sub" href="#projections/ROY" data-page="projections" data-award="ROY">Rookie of the Year</a><a class="nav sub" href="#projections/DPOY" data-page="projections" data-award="DPOY">Defensive POY</a><a class="nav sub" href="#projections/MIP" data-page="projections" data-award="MIP">Most Improved</a><a class="nav sub" href="#projections/SMOY" data-page="projections" data-award="SMOY">Sixth Man</a><a class="nav sub" href="#projections/CPOY" data-page="projections" data-award="CPOY">Clutch POY</a><a class="nav sub" href="#projections/COY" data-page="projections" data-award="COY">Coach of the Year</a><div class="navlbl">Voting</div><a class="nav" href="#voting/seasons" data-page="ballots"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg>Historical Voting</a><a class="nav sub" href="#voting/seasons" data-page="ballots" data-vtab="seasons">By season</a><a class="nav sub" href="#voting/voters" data-page="ballots" data-vtab="voters">Voter success</a><a class="nav sub" href="#voting/publications" data-page="ballots" data-vtab="publications">Publication success</a><a class="nav sub" href="#voting/tendencies" data-page="ballots" data-vtab="tendencies">Tendencies</a><div class="navlbl">League projections</div><a class="nav" href="#allstars/East" data-page="allstars"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/></svg>Projected All-Stars</a><a class="nav" href="#standings/East" data-page="standings"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16M8 3v18"/></svg>Projected Standings</a><div class="navlbl">Reference</div><a class="nav" href="#methodology" data-page="methodology"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg>Methodology</a><a class="nav" href="#sources" data-page="sources"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>Sources &amp; notes</a></nav><div class="foot"><span class="dotlive"></span><b>Live 2026–27</b><br>7 award models<br>2000–01 to 2025–26</div></aside><main><section class="card head"><h1 id="app-title">NEMO<span class="bar">|</span><span class="vw">Summary</span></h1><div class="projection-toolbar header-refresh" id="header-refresh" hidden><div class="refresh-action"><button type="button" class="primary" id="refresh-projections">Refresh data</button><div id="refresh-progress" class="refresh-progress" hidden><div id="refresh-donut" class="refresh-donut" role="progressbar" aria-label="Data refresh progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="refresh-percent">0%</span></div><span id="refresh-stage" class="refresh-stage" role="status" aria-live="polite">Starting refresh…</span></div></div><button type="button" id="refresh-odds">Refresh odds only</button><button type="button" id="refresh-history">Refresh odds history</button><span class="status" id="projection-status"></span></div><button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">☾ Dark mode</button><div class="pillbar"><span class="lbl">Season</span><div class="clock">2026–27</div><div class="vsep"></div><span class="lbl">Odds as of</span><div class="clock" id="odds-asof">—</div></div></section><section id="summary-page" class="app-page" data-view="summary"><div class="page-heading"><p class="eyebrow">NBA AWARDS RESEARCH</p><h1>Summary</h1><p class="intro">Seven award models: five player awards over 26 seasons, plus Clutch Player of the Year (since 2022–23) and Coach of the Year. See how the numbers compare with the voting.</p></div><div class="stats"><div class="stat"><label>Award models</label><strong>07</strong><small>One fit for each award</small></div><div class="stat"><label>Correct first picks</label><strong>102 / 159</strong><small>Across the seven current models</small></div><div class="stat"><label>Historical seasons</label><strong>26</strong><small>2000–01 through 2025–26</small></div></div>
@@ -1048,7 +1130,7 @@ function syncChartTheme(){
 function applyTheme(theme){
  document.documentElement.dataset.theme=theme;
  const button=document.getElementById('theme-toggle');const dark=theme==='dark';
- button.textContent=dark?'☀ Light mode':'☾ Dark mode';button.setAttribute('aria-pressed',String(dark));button.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+ button.innerHTML='<span class="seg'+(dark?'':' on')+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Light</span><span class="seg'+(dark?' on':'')+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>Dark</span>';button.setAttribute('aria-pressed',String(dark));button.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
  try{localStorage.setItem('nemo-theme',theme);}catch(e){}
  syncChartTheme();
 }
@@ -1384,7 +1466,7 @@ function renderProjections(){
  document.getElementById('projection-method').textContent=data.method+(data.odds?' Market = available Sportsbet, Neds, Polymarket and Kalshi raw implied probabilities averaged with equal weight, with no margin adjustment or field normalisation. Prediction exchanges use the midpoint where spreads are tight, otherwise the bid. Prices move with news and injuries the model cannot see.':'');
  if(data.odds&&data.odds.errors&&data.odds.errors.length){const w=document.createElement('p');w.className='warn-note';w.textContent='Some odds could not be fetched: '+data.odds.errors.join('; ');warnings.append(w);}
  if(data.expectations_proxy){const w=document.createElement('p');w.className='warn-note';w.textContent='Preseason win totals not entered: expected wins use a proxy ('+data.expectations_source.replace('Proxy: ','')+'). This mainly affects Coach of the Year.';warnings.append(w);}
- renderAwardView(data,projAward,grid);
+ renderAwardView(data,projAward,grid);renderGlance();
  if(typeof renderInjuries==='function')renderInjuries();
 }
 function voterLeanCard(v,who){
@@ -1422,6 +1504,46 @@ function voterLeanCard(v,who){
  return sec;
 }
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;}
+function nemoSurname(n){const parts=String(n||'').replace(/\s+(Jr\.|Sr\.|II|III|IV)$/,'').split(' ');return parts.length>1?parts.slice(1).join(' '):parts[0];}
+function nemoHero(data,award,item){
+ const hero=el('section','card nemo-hero');const top=item.top[0],second=item.top[1];const mk=item.market_top&&item.market_top[0];
+ const lead=second?(top.share-second.share)*100:null;const L=el('div');
+ L.append(el('span','eb',(projectionLabels[award]||award)+' · '+data.season.replace('-','–')));
+ const h=el('h2');const b=el('b','',nemoSurname(top.player));h.append(b);
+ if(lead!==null&&lead<4){h.append(document.createTextNode(' edges '+nemoSurname(second.player)));h.append(el('span','','by '+lead.toFixed(1)+' points'));}
+ else{h.append(document.createTextNode(' leads the race'));if(lead!==null)h.append(el('span','','by '+Math.round(lead)+' points'));}
+ L.append(h);
+ const rows=new Map();const key=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+ (item.top||[]).forEach(r=>{if(r.market!=null)rows.set(key(r.player),{name:r.player,model:r.share,market:r.market});});
+ (item.market_top||[]).forEach(r=>{if(r.model_share!=null&&r.market!=null&&!rows.has(key(r.player)))rows.set(key(r.player),{name:r.player,model:r.model_share,market:r.market});});
+ const gaps=[...rows.values()].map(r=>({...r,gap:(r.model-r.market)*100})).sort((a,b)=>Math.abs(b.gap)-Math.abs(a.gap));
+ let text=nemoSurname(top.player)+' has a '+pct(top.share)+' model share'+(second?', '+(lead<4?'just ':'')+'ahead of '+second.player+' ('+pct(second.share)+')':'')+'. ';
+ if(mk){if(key(mk.player)===key(top.player))text+='The market agrees on the leader ('+pct(mk.market)+')';else text+='The market prefers '+mk.player+' ('+pct(mk.market)+'), whom the model ranks '+(mk.model_rank?'#'+mk.model_rank:'outside its pool');
+  const big=gaps.find(g=>Math.abs(g.gap)>=3);text+=big?'; the biggest disagreement is '+nemoSurname(big.name)+', '+(big.gap>0?'+':'−')+Math.abs(big.gap).toFixed(1)+' points model vs market.':'.';}
+ else text+='No market prices yet.';
+ L.append(el('p','',text));
+ const R=el('div','nemo-cells');const cell=(label,value,cls,small)=>{const c=el('div','nemo-cell');c.append(el('span','eb',label),el('span','nemo-big '+(cls||''),value));const s=el('small');if(small)s.innerHTML=small;c.append(s);R.append(c);};
+ cell('Model share',pct(top.share),'acc',second?'Next: '+second.player+' <b>'+pct(second.share)+'</b>':'');
+ cell('Market implied',top.market!=null?pct(top.market):'—','',top.market!=null&&top.share!=null?'Model '+(top.share>=top.market?'+':'−')+'<b>'+Math.abs((top.share-top.market)*100).toFixed(1)+' pts</b> vs market':'Not priced');
+ cell('Market favourite',mk?mk.player:'—','txt',mk?pct(mk.market)+' implied · model '+(mk.model_rank?'#'+mk.model_rank:'not in pool'):'');
+ cell('Candidate pool',String(item.pool_size),'',award==='CPOY'?(String(item.data_as_of||'').startsWith('captured')?item.data_as_of:'clutch data pasted '+new Date(item.data_as_of).toLocaleDateString()):'players screened');
+ hero.append(L,R);return hero;}
+function renderGlance(){
+ const page=document.getElementById('summary-page');if(!page)return;let box=document.getElementById('nemo-glance');
+ if(!projectionData||!projectionData.awards){if(box)box.remove();return;}
+ if(!box){box=document.createElement('section');box.id='nemo-glance';box.className='card nemo-glance';const head=page.querySelector('.page-heading');(head?head:page.firstChild).after(box);}
+ box.replaceChildren();const d=projectionData;
+ const gh=el('div','gh');gh.append(el('h2','',d.season.replace('-','–')+' at a glance'));gh.append(el('span','',d.odds?'Odds as of '+new Date(d.odds.fetched_at).toLocaleDateString(undefined,{day:'numeric',month:'short'}):'No odds yet'));box.append(gh);
+ const t=el('table');const hr=t.createTHead().insertRow();[['Award',''],['Model leader',''],['Model','n'],['Market','n'],['Gap','n']].forEach(([x,c])=>hr.append(el('th',c,x)));
+ const tb=t.createTBody();
+ Object.keys(projectionLabels).forEach(a=>{const it=d.awards[a];if(!it||it.error||!it.top||!it.top.length)return;const r=it.top[0],s=it.top[1];
+  const row=tb.insertRow();row.className='go';row.addEventListener('click',()=>{location.hash='#projections/'+a;});
+  row.insertCell().className='aw';row.cells[0].textContent=a==='SMOY'?'6MOY':a;
+  const nm=row.insertCell();nm.className='nm';const ln=el('a','',r.player);ln.href='#projections/'+a;nm.append(ln,el('small','',(r.team||'')+(s?' · 2nd '+nemoSurname(s.player):'')));
+  const md=row.insertCell();md.className='n md';md.textContent=pct(r.share);
+  const mt=row.insertCell();mt.className='n';mt.textContent=r.market!=null?pct(r.market):'—';
+  const gp=row.insertCell();gp.className='n';if(r.market!=null){const g=(r.share-r.market)*100;const sp=el('span','gp '+(Math.abs(g)<3?'eq':g>0?'up':'dn'),(g>=0?'▲ ':'▼ ')+Math.abs(g).toFixed(1)+' pts');gp.append(sp);}else gp.textContent='—';});
+ box.append(t);}
 function renderAwardView(data,award,grid){
  const item=data.awards[award];const who=award==='COY'?'Coach':'Player';
  // award picker strip
@@ -1437,15 +1559,15 @@ function renderAwardView(data,award,grid){
  const left=el('div','splitL'),right=el('div','splitR');split.append(left,right);
  // ---- top left: headline + odds movement chart
  const g=el('section','card gcard');left.append(g);
- const bh=el('div','bhead');const t=el('div');t.append(el('h2','',projectionLabels[award]));
- t.append(el('div','sub','Odds movement · model top five vs market · '+data.season.replace('-','–')));bh.append(t);g.append(bh);
+ const bh=el('div','bhead');const t=el('div');t.append(el('h2','','Odds movement'));
+ t.append(el('div','sub','Model top five vs market · '+data.season.replace('-','–')));bh.append(t);g.append(bh);
  const stats=el('div','bstats');const top=item.top[0];const mk=item.market_top&&item.market_top[0];
  const stat=(label,value,small)=>{const d=el('div','bstat');d.append(el('span','lbl',label),el('b','',value));if(small)d.append(el('small','',small));stats.append(d);};
  stat('Model pick',top.player,pct(top.share)+(oddsFmt==='pct'?' model share':' model fair odds'));
  if(mk)stat('Market favourite',mk.player,pct(mk.market)+(oddsFmt==='pct'?' implied':' market'));
  if(mk)stat('Model on market pick',mk.model_rank?'#'+mk.model_rank:'not in pool',mk.model_share!==null?pct(mk.model_share):'');
  stat('Candidate pool',String(item.pool_size),award==='CPOY'?(item.data_as_of.startsWith('captured')?item.data_as_of:'clutch data pasted '+new Date(item.data_as_of).toLocaleDateString()):'players screened');
- g.append(stats);
+ grid.insertBefore(nemoHero(data,award,item),split);
  if(item.eligibility_note)g.append(el('p','mvnote',item.eligibility_note));
  if(item.movement){const mv=movementBlock(award,item.movement);bh.append(mv.querySelector('.picks'));g.append(mv);}else g.append(el('p','na','No odds history yet: press Refresh odds history.'));
  // ---- top right: model top five, transposed (inputs down the side, candidates across)
@@ -1632,5 +1754,15 @@ let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);
 if(!served)setStatus('projection-status','Opened as a file: showing the last saved projections. Run python3 serve.py from nba-award-models/ to refresh in the app.');
 else fetch('projections.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(data=>{if(data){projectionData=data;renderProjections();}}).catch(()=>{});
 renderProjections();
+(function nemoReskinInit(){
+ if(typeof Chart!=='undefined'){Chart.defaults.font.family="'Inter Tight',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif";}
+ const bar=document.getElementById('header-refresh'),odds=document.getElementById('refresh-odds'),hist=document.getElementById('refresh-history');
+ if(bar&&odds&&hist&&!bar.querySelector('.refresh-more')){const d=document.createElement('details');d.className='refresh-more';
+  const s=document.createElement('summary');s.setAttribute('aria-label','More refresh options');s.title='More refresh options';s.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+  const m=document.createElement('div');m.className='menu';m.append(odds,hist);d.append(s,m);
+  const act=bar.querySelector('.refresh-action');act.after(d);
+  m.addEventListener('click',()=>{d.open=false;});document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false;});}
+ renderGlance();
+})();
 window.addEventListener('hashchange',restorePage);restorePage();
 </script></body></html>
