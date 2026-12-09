@@ -170,6 +170,30 @@ def attach_voter_leans(year, awards, stats, teams):
             item['voter_lean'] = dict(error=f'{type(error).__name__}: {error}')
 
 
+HISTORY_TOP = 15
+HISTORY_FIELDS = ['generated_at', 'award', 'rank', 'name', 'team', 'share', 'source']
+
+
+def model_history_path(year):
+    return ROOT / f'data/current/{year}/model_history.csv'
+
+
+def record_model_history(year, awards, generated_at):
+    """Append this run's model shares (each award's top HISTORY_TOP) to model_history.csv, so the
+    model's share can be charted over time next to the market. Must run before attach_odds drops _ranking."""
+    import csv
+    path = model_history_path(year)
+    new = not path.exists()
+    with path.open('a', newline='') as handle:
+        writer = csv.DictWriter(handle, fieldnames=HISTORY_FIELDS)
+        if new:
+            writer.writeheader()
+        for award, item in awards.items():
+            for row in (item.get('_ranking') or [])[:HISTORY_TOP]:
+                writer.writerow(dict(generated_at=generated_at, award=award, rank=row['rank'], name=row['player'],
+                                     team=row.get('team', ''), share=round(row['share'], 6), source='refresh'))
+
+
 def attach_odds(year, awards):
     """Merge the latest fetch_odds.py snapshot: a market price on each model row, and the market's own top five."""
     path = ROOT / f'data/current/{year}/odds.json'
@@ -251,6 +275,32 @@ def attach_teams(year, awards):
                     row['team'] = team
 
 
+def model_history_by_day(year, award, axis):
+    """model_history.csv on the movement axis: per player (by name_key) the last saved model share of each day,
+    and the axis indices whose value came from a backfilled copy (scored by older model code)."""
+    import csv
+    from fetch_odds import name_key
+    path = model_history_path(year)
+    if not path.exists():
+        return {}
+    index = {day: i for i, day in enumerate(axis)}
+    latest = {}
+    for row in csv.DictReader(path.open()):
+        i = index.get(row['generated_at'][:10])
+        if row['award'] != award or i is None:
+            continue
+        key = (name_key(row['name']), i)
+        if key not in latest or row['generated_at'] >= latest[key][0]:
+            latest[key] = (row['generated_at'], float(row['share']), row['source'] != 'refresh')
+    out = {}
+    for (name, i), (_, share, approx) in latest.items():
+        values, rough = out.setdefault(name, ([None] * len(axis), []))
+        values[i] = round(share, 4)
+        if approx:
+            rough.append(i)
+    return {k: (v, sorted(r)) for k, (v, r) in out.items()}
+
+
 def attach_movement(year, awards):
     """Daily odds movement from fetch_odds_history.py, as aligned arrays per player and source.
 
@@ -279,8 +329,10 @@ def attach_movement(year, awards):
         names = sorted({s for p in source['players'] for s in p['sources']}, key=lambda s: ['sportsbet', 'neds', 'sportsbooks', 'polymarket', 'kalshi'].index(s) if s in ['sportsbet', 'neds', 'sportsbooks', 'polymarket', 'kalshi'] else 99)
         filled = []
         for p in source['players']:
-            series = {}
+            series, seen = {}, {}
             for s, points in p['sources'].items():
+                if points:
+                    seen[s] = [i for i, day in enumerate(axis) if day in points]
                 if not points:
                     continue
                 start, end, last, out = min(points), max(points), None, []
@@ -290,20 +342,28 @@ def attach_movement(year, awards):
                 series[s] = out
             # the model's spelling (Dončić, not the exchanges' Doncic) when the player is in its pool
             model_names = {name_key(r['player']): r['player'] for r in item.get('_ranking', [])}
-            filled.append((model_names.get(name_key(p['name']), p['name']), series))
+            seen['combined'] = sorted({i for k, v in seen.items() if k in CONSENSUS_SOURCES for i in v})
+            filled.append((model_names.get(name_key(p['name']), p['name']), series, seen))
         combined = []
         for i in range(len(axis)):
             raw = []
-            for _, series in filled:
+            for _, series, _ in filled:
                 vals = [v[i] for s, v in series.items() if s in CONSENSUS_SOURCES and v[i] is not None]
                 raw.append(sum(vals) / len(vals) if vals else None)
             combined.append(raw)
         rows = []
-        for j, (name, series) in enumerate(filled):
+        history = model_history_by_day(year, award, axis)
+        for j, (name, series, seen) in enumerate(filled):
             comb = [combined[i][j] for i in range(len(axis))]
             if source.get('snapshot_date') in axis:
-                comb[axis.index(source['snapshot_date'])] = source.get('snapshot_market', {}).get(name_key(name))
-            rows.append(dict(player=name, combined=comb, **{k: series.get(k) for k in names}))
+                snap = axis.index(source['snapshot_date'])
+                comb[snap] = source.get('snapshot_market', {}).get(name_key(name))
+                if comb[snap] is not None and snap not in seen['combined']:
+                    seen['combined'] = sorted(seen['combined'] + [snap])
+            row = dict(player=name, combined=comb, **{k: series.get(k) for k in names}, seen=seen)
+            if name_key(name) in history:
+                row['model'], row['model_approx'] = history[name_key(name)]
+            rows.append(row)
         last = lambda r: next((v for v in reversed(r['combined']) if v is not None), 0)
         leaders = set()
         for i in range(len(axis)):
@@ -399,6 +459,11 @@ def main(year):
     awards['CPOY'] = clutch(year)
     awards['COY'] = coach(year)
     attach_voter_leans(year, awards, stats, teams)
+    generated_at = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    try:
+        record_model_history(year, awards, generated_at)
+    except Exception as error:  # history is a side record; it must never block a projection
+        print(f'model history not saved: {type(error).__name__}: {error}')
     movement = attach_movement(year, awards)  # before attach_odds, which drops the internal rankings
     odds = attach_odds(year, awards)
     for item in awards.values():
@@ -406,7 +471,7 @@ def main(year):
     manifest_path = ROOT / f'data/current/{year}/raw/manifest.json'
     manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
     projections = dict(
-        season=current_season.season_label(year), generated_at=datetime.now(timezone.utc).isoformat(timespec='seconds'),
+        season=current_season.season_label(year), generated_at=generated_at,
         team_games=dict(min=int(teams.games_to_date.min()), max=int(teams.games_to_date.max())),
         team_wins_sources={k: sorted(teams.Tm[teams.team_wins_source == k]) for k in teams.team_wins_source.unique()},
         sources={name: dict(url=item['url'], fetched_at=item['fetched_at']) for name, item in manifest.items()},

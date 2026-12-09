@@ -1,202 +1,247 @@
 {
- "fetched_at": "2026-11-25T07:54:00+00:00",
+ "fetched_at": "2026-12-07T01:02:44+00:00",
  "method": "python3 fetch_team_wins.py [--year 2027]",
  "errors": [],
  "teams": {
   "ATL": {
    "page": "https://www.oddschecker.com/us/basketball/nba/atlanta-hawks/regular-season-wins",
-   "sigma": 5.18,
+   "sigma": 4.9,
    "quotes": [
     {
-     "book": "10bet",
-     "line": 43.5,
-     "over": 1.87,
-     "under": 1.95,
-     "p_over": 0.5105,
-     "two_sided": true,
-     "expected": 43.64
-    },
-    {
      "book": "BetMGM",
-     "line": 43.5,
-     "over": 2.05,
-     "under": 1.77,
-     "p_over": 0.4634,
+     "line": 44.5,
+     "over": 1.77,
+     "under": 2.05,
+     "p_over": 0.5366,
      "two_sided": true,
-     "expected": 43.02
+     "expected": 44.95
     },
     {
      "book": "BetRivers",
-     "line": 43.5,
-     "over": 1.87,
-     "under": 1.87,
-     "p_over": 0.5,
+     "line": 44.5,
+     "over": 1.72,
+     "under": 2.05,
+     "p_over": 0.5438,
      "two_sided": true,
-     "expected": 43.5
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 43.5,
-     "over": 1.8333334,
-     "under": 1.8,
-     "p_over": 0.4954,
-     "two_sided": true,
-     "expected": 43.44
+     "expected": 45.04
     },
     {
      "book": "Betfair Sportsbook",
      "line": 44.5,
-     "over": 2.1,
-     "under": 1.6153846,
-     "p_over": 0.4348,
+     "over": 1.6666666,
+     "under": 2.0,
+     "p_over": 0.5455,
      "two_sided": true,
-     "expected": 43.65
+     "expected": 45.06
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 46.5,
+     "over": 2.1,
+     "under": 1.5714285,
+     "p_over": 0.428,
+     "two_sided": true,
+     "expected": 45.61
     },
     {
      "book": "Borgata",
-     "line": 43.5,
+     "line": 44.5,
+     "over": 1.77,
+     "under": 2.05,
+     "p_over": 0.5366,
+     "two_sided": true,
+     "expected": 44.95
+    },
+    {
+     "book": "Paddy Power",
+     "line": 44.5,
+     "over": 1.6666666,
+     "under": 2.0,
+     "p_over": 0.5455,
+     "two_sided": true,
+     "expected": 45.06
+    },
+    {
+     "book": "Paddy Power",
+     "line": 46.5,
+     "over": 2.1,
+     "under": 1.5714285,
+     "p_over": 0.428,
+     "two_sided": true,
+     "expected": 45.61
+    },
+    {
+     "book": "QuinnBet",
+     "line": 44.5,
+     "over": 1.72,
+     "under": 2.05,
+     "p_over": 0.5438,
+     "two_sided": true,
+     "expected": 45.04
+    },
+    {
+     "book": "Sky Bet",
+     "line": 44.5,
+     "over": 1.6666666,
+     "under": 2.0,
+     "p_over": 0.5455,
+     "two_sided": true,
+     "expected": 45.06
+    },
+    {
+     "book": "Sky Bet",
+     "line": 46.5,
+     "over": 2.1,
+     "under": 1.5714285,
+     "p_over": 0.428,
+     "two_sided": true,
+     "expected": 45.61
+    },
+    {
+     "book": "bet365",
+     "line": 44.5,
+     "over": 1.714,
+     "under": 2.1,
+     "p_over": 0.5506,
+     "two_sided": true,
+     "expected": 45.12
+    },
+    {
+     "book": "bet365 US",
+     "line": 44.5,
+     "over": 1.714,
+     "under": 2.1,
+     "p_over": 0.5506,
+     "two_sided": true,
+     "expected": 45.12
+    }
+   ],
+   "line": 44.5,
+   "us_books": 4,
+   "quality": "two-sided",
+   "expected_wins": 45.06,
+   "books": 9
+  },
+  "BOS": {
+   "page": "https://www.oddschecker.com/us/basketball/nba/boston-celtics/regular-season-wins",
+   "sigma": 4.84,
+   "quotes": [
+    {
+     "book": "BetMGM",
+     "line": 55.5,
      "over": 2.05,
      "under": 1.77,
      "p_over": 0.4634,
      "two_sided": true,
-     "expected": 43.02
+     "expected": 55.05
     },
     {
-     "book": "Caesars",
-     "line": 43.5,
-     "over": 1.83,
+     "book": "BetRivers",
+     "line": 54.5,
+     "over": 1.76,
      "under": 2.0,
-     "p_over": 0.5222,
+     "p_over": 0.5319,
      "two_sided": true,
-     "expected": 43.79
+     "expected": 54.89
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 53.5,
+     "over": 1.5333333,
+     "under": 2.25,
+     "p_over": 0.5947,
+     "two_sided": true,
+     "expected": 54.66
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 54.5,
+     "over": 1.7272727,
+     "under": 1.9090909,
+     "p_over": 0.525,
+     "two_sided": true,
+     "expected": 54.8
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 55.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 54.95
+    },
+    {
+     "book": "Borgata",
+     "line": 55.5,
+     "over": 2.05,
+     "under": 1.77,
+     "p_over": 0.4634,
+     "two_sided": true,
+     "expected": 55.05
     },
     {
      "book": "Paddy Power",
-     "line": 43.5,
-     "over": 1.8333334,
-     "under": 1.8,
-     "p_over": 0.4954,
+     "line": 53.5,
+     "over": 1.5333333,
+     "under": 2.25,
+     "p_over": 0.5947,
      "two_sided": true,
-     "expected": 43.44
+     "expected": 54.66
     },
     {
      "book": "Paddy Power",
-     "line": 44.5,
-     "over": 2.1,
-     "under": 1.6153846,
-     "p_over": 0.4348,
+     "line": 54.5,
+     "over": 1.7272727,
+     "under": 1.9090909,
+     "p_over": 0.525,
      "two_sided": true,
-     "expected": 43.65
+     "expected": 54.8
+    },
+    {
+     "book": "Paddy Power",
+     "line": 55.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 54.95
     },
     {
      "book": "QuinnBet",
-     "line": 43.5,
-     "over": 1.87,
-     "under": 1.95,
-     "p_over": 0.5105,
+     "line": 54.5,
+     "over": 1.76,
+     "under": 2.0,
+     "p_over": 0.5319,
      "two_sided": true,
-     "expected": 43.64
+     "expected": 54.89
     },
     {
      "book": "Sky Bet",
-     "line": 43.5,
-     "over": 1.8333334,
-     "under": 1.8,
-     "p_over": 0.4954,
-     "two_sided": true,
-     "expected": 43.44
-    },
-    {
-     "book": "Sky Bet",
-     "line": 44.5,
-     "over": 2.1,
-     "under": 1.6153846,
-     "p_over": 0.4348,
-     "two_sided": true,
-     "expected": 43.65
-    },
-    {
-     "book": "bet365",
-     "line": 43.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
-     "two_sided": true,
-     "expected": 43.64
-    },
-    {
-     "book": "bet365 US",
-     "line": 43.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
-     "two_sided": true,
-     "expected": 43.64
-    }
-   ],
-   "line": 43.5,
-   "us_books": 5,
-   "quality": "two-sided",
-   "expected_wins": 43.64,
-   "books": 11
-  },
-  "BOS": {
-   "page": "https://www.oddschecker.com/us/basketball/nba/boston-celtics/regular-season-wins",
-   "sigma": 5.12,
-   "quotes": [
-    {
-     "book": "Betfair Sportsbook",
-     "line": 54.5,
+     "line": 53.5,
      "over": 1.5333333,
-     "under": 2.3,
-     "p_over": 0.6,
+     "under": 2.25,
+     "p_over": 0.5947,
      "two_sided": true,
-     "expected": 55.8
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 55.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
-     "two_sided": true,
-     "expected": 55.82
-    },
-    {
-     "book": "Paddy Power",
-     "line": 54.5,
-     "over": 1.5333333,
-     "under": 2.3,
-     "p_over": 0.6,
-     "two_sided": true,
-     "expected": 55.8
-    },
-    {
-     "book": "Paddy Power",
-     "line": 55.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
-     "two_sided": true,
-     "expected": 55.82
+     "expected": 54.66
     },
     {
      "book": "Sky Bet",
      "line": 54.5,
-     "over": 1.5333333,
-     "under": 2.3,
-     "p_over": 0.6,
-     "two_sided": true,
-     "expected": 55.8
-    },
-    {
-     "book": "Sky Bet",
-     "line": 55.5,
      "over": 1.7272727,
      "under": 1.9090909,
      "p_over": 0.525,
      "two_sided": true,
-     "expected": 55.82
+     "expected": 54.8
+    },
+    {
+     "book": "Sky Bet",
+     "line": 55.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 54.95
     },
     {
      "book": "bet365",
@@ -205,660 +250,543 @@
      "under": 1.952,
      "p_over": 0.5109,
      "two_sided": true,
-     "expected": 50.64
+     "expected": 50.63
+    },
+    {
+     "book": "bet365",
+     "line": 55.5,
+     "over": 2.0,
+     "under": 1.769,
+     "p_over": 0.4694,
+     "two_sided": true,
+     "expected": 55.13
+    },
+    {
+     "book": "bet365 US",
+     "line": 55.5,
+     "over": 2.0,
+     "under": 1.769,
+     "p_over": 0.4694,
+     "two_sided": true,
+     "expected": 55.13
     }
    ],
    "line": 54.5,
-   "us_books": 0,
+   "us_books": 4,
    "quality": "two-sided",
-   "expected_wins": 55.8,
-   "books": 4
+   "expected_wins": 54.89,
+   "books": 9
   },
   "BRK": {
    "page": "https://www.oddschecker.com/us/basketball/nba/brooklyn-nets/regular-season-wins",
-   "sigma": 5.23,
+   "sigma": 4.96,
    "quotes": [
     {
-     "book": "BetMGM",
-     "line": 22.5,
-     "over": 1.83,
-     "under": 2.0,
-     "p_over": 0.5222,
-     "two_sided": true,
-     "expected": 22.79
-    },
-    {
-     "book": "BetRivers",
-     "line": 22.5,
-     "over": 1.83,
-     "under": 1.91,
-     "p_over": 0.5107,
-     "two_sided": true,
-     "expected": 22.64
-    },
-    {
      "book": "Betfair Sportsbook",
-     "line": 21.5,
-     "over": 1.6153846,
-     "under": 2.1,
-     "p_over": 0.5652,
-     "two_sided": true,
-     "expected": 22.36
-    },
-    {
-     "book": "Borgata",
-     "line": 22.5,
-     "over": 1.83,
-     "under": 2.0,
-     "p_over": 0.5222,
-     "two_sided": true,
-     "expected": 22.79
-    },
-    {
-     "book": "Caesars",
-     "line": 22.5,
-     "over": 1.77,
-     "under": 2.05,
-     "p_over": 0.5366,
-     "two_sided": true,
-     "expected": 22.98
-    },
-    {
-     "book": "Paddy Power",
-     "line": 21.5,
-     "over": 1.6153846,
-     "under": 2.1,
-     "p_over": 0.5652,
-     "two_sided": true,
-     "expected": 22.36
-    },
-    {
-     "book": "QuinnBet",
-     "line": 22.5,
-     "over": 1.83,
-     "under": 2.0,
-     "p_over": 0.5222,
-     "two_sided": true,
-     "expected": 22.79
-    },
-    {
-     "book": "Sky Bet",
-     "line": 21.5,
-     "over": 1.6153846,
-     "under": 2.1,
-     "p_over": 0.5652,
-     "two_sided": true,
-     "expected": 22.36
-    },
-    {
-     "book": "bet365",
-     "line": 22.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
-     "two_sided": true,
-     "expected": 22.64
-    },
-    {
-     "book": "bet365 US",
-     "line": 22.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
-     "two_sided": true,
-     "expected": 22.64
-    }
-   ],
-   "line": 22.5,
-   "us_books": 5,
-   "quality": "two-sided",
-   "expected_wins": 22.64,
-   "books": 10
-  },
-  "CHO": {
-   "page": "https://www.oddschecker.com/us/basketball/nba/charlotte-hornets/regular-season-wins",
-   "sigma": 5.23,
-   "quotes": [
-    {
-     "book": "BetMGM",
-     "line": 31.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 31.5
-    },
-    {
-     "book": "BetRivers",
-     "line": 32.5,
-     "over": 2.0,
-     "under": 1.76,
-     "p_over": 0.4681,
-     "two_sided": true,
-     "expected": 32.08
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 31.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
-     "two_sided": true,
-     "expected": 31.83
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 32.5,
-     "over": 2.0,
-     "under": 1.6666666,
-     "p_over": 0.4545,
-     "two_sided": true,
-     "expected": 31.9
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 33.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
-     "two_sided": true,
-     "expected": 32.17
-    },
-    {
-     "book": "Borgata",
-     "line": 31.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 31.5
-    },
-    {
-     "book": "Caesars",
-     "line": 31.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 31.5
-    },
-    {
-     "book": "Paddy Power",
-     "line": 31.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
-     "two_sided": true,
-     "expected": 31.83
-    },
-    {
-     "book": "Paddy Power",
-     "line": 32.5,
-     "over": 2.0,
-     "under": 1.6666666,
-     "p_over": 0.4545,
-     "two_sided": true,
-     "expected": 31.9
-    },
-    {
-     "book": "Paddy Power",
-     "line": 33.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
-     "two_sided": true,
-     "expected": 32.17
-    },
-    {
-     "book": "QuinnBet",
-     "line": 32.5,
-     "over": 2.05,
-     "under": 1.75,
-     "p_over": 0.4605,
-     "two_sided": true,
-     "expected": 31.98
-    },
-    {
-     "book": "Sky Bet",
-     "line": 31.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
-     "two_sided": true,
-     "expected": 31.83
-    },
-    {
-     "book": "Sky Bet",
-     "line": 32.5,
-     "over": 2.0,
-     "under": 1.6666666,
-     "p_over": 0.4545,
-     "two_sided": true,
-     "expected": 31.9
-    },
-    {
-     "book": "Sky Bet",
-     "line": 33.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
-     "two_sided": true,
-     "expected": 32.17
-    },
-    {
-     "book": "bet365",
-     "line": 32.5,
-     "over": 2.0,
-     "under": 1.769,
-     "p_over": 0.4694,
-     "two_sided": true,
-     "expected": 32.1
-    },
-    {
-     "book": "bet365 US",
-     "line": 32.5,
-     "over": 2.0,
-     "under": 1.769,
-     "p_over": 0.4694,
-     "two_sided": true,
-     "expected": 32.1
-    }
-   ],
-   "line": 32.5,
-   "us_books": 5,
-   "quality": "two-sided",
-   "expected_wins": 31.9,
-   "books": 10
-  },
-  "CHI": {
-   "page": "https://www.oddschecker.com/us/basketball/nba/chicago-bulls/regular-season-wins",
-   "sigma": 5.18,
-   "quotes": [
-    {
-     "book": "BetMGM",
-     "line": 27.5,
-     "over": 2.05,
-     "under": 1.77,
-     "p_over": 0.4634,
-     "two_sided": true,
-     "expected": 27.02
-    },
-    {
-     "book": "BetRivers",
      "line": 25.5,
-     "over": 1.95,
-     "under": 1.8,
-     "p_over": 0.48,
+     "over": 2.2,
+     "under": 1.5333333,
+     "p_over": 0.4107,
      "two_sided": true,
-     "expected": 25.24
-    },
-    {
-     "book": "Borgata",
-     "line": 27.5,
-     "over": 2.05,
-     "under": 1.77,
-     "p_over": 0.4634,
-     "two_sided": true,
-     "expected": 27.02
+     "expected": 24.38
     },
     {
      "book": "Paddy Power",
-     "line": 27.5,
+     "line": 25.5,
+     "over": 2.3,
+     "under": 1.5333333,
+     "p_over": 0.4,
+     "two_sided": true,
+     "expected": 24.24
+    },
+    {
+     "book": "Sky Bet",
+     "line": 25.5,
      "over": 2.2,
      "under": 1.5714285,
      "p_over": 0.4167,
      "two_sided": true,
-     "expected": 26.41
+     "expected": 24.46
     }
    ],
-   "line": 27.5,
-   "us_books": 3,
+   "line": 25.5,
+   "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 26.71,
-   "books": 4
+   "expected_wins": 24.38,
+   "books": 3
   },
-  "CLE": {
-   "page": "https://www.oddschecker.com/us/basketball/nba/cleveland-cavaliers/regular-season-wins",
-   "sigma": 5.12,
+  "CHO": {
+   "page": "https://www.oddschecker.com/us/basketball/nba/charlotte-hornets/regular-season-wins",
+   "sigma": 5.01,
+   "quotes": [
+    {
+     "book": "Betfair Sportsbook",
+     "line": 30.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 29.93
+    },
+    {
+     "book": "Paddy Power",
+     "line": 30.5,
+     "over": 1.9090909,
+     "under": 1.6666666,
+     "p_over": 0.4661,
+     "two_sided": true,
+     "expected": 30.07
+    },
+    {
+     "book": "Paddy Power",
+     "line": 31.5,
+     "over": 2.3,
+     "under": 1.5333333,
+     "p_over": 0.4,
+     "two_sided": true,
+     "expected": 30.23
+    },
+    {
+     "book": "Sky Bet",
+     "line": 30.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 29.93
+    }
+   ],
+   "line": 30.5,
+   "us_books": 0,
+   "quality": "two-sided",
+   "expected_wins": 30.0,
+   "books": 3
+  },
+  "CHI": {
+   "page": "https://www.oddschecker.com/us/basketball/nba/chicago-bulls/regular-season-wins",
+   "sigma": 4.96,
    "quotes": [
     {
      "book": "BetMGM",
-     "line": 46.5,
+     "line": 28.5,
      "over": 2.0,
-     "under": 1.77,
-     "p_over": 0.4695,
+     "under": 1.83,
+     "p_over": 0.4778,
      "two_sided": true,
-     "expected": 46.11
+     "expected": 28.22
     },
     {
      "book": "BetRivers",
-     "line": 45.5,
-     "over": 1.8,
-     "under": 1.95,
-     "p_over": 0.52,
+     "line": 28.5,
+     "over": 2.05,
+     "under": 1.72,
+     "p_over": 0.4562,
      "two_sided": true,
-     "expected": 45.76
+     "expected": 27.96
     },
     {
      "book": "Betfair Sportsbook",
-     "line": 45.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
+     "line": 27.5,
+     "over": 1.7272727,
+     "under": 1.9090909,
+     "p_over": 0.525,
      "two_sided": true,
-     "expected": 46.08
+     "expected": 27.81
     },
     {
      "book": "Betfair Sportsbook",
-     "line": 46.5,
-     "over": 1.8333334,
-     "under": 1.7272727,
-     "p_over": 0.4851,
+     "line": 28.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 46.31
+     "expected": 27.93
     },
     {
      "book": "Borgata",
-     "line": 46.5,
+     "line": 28.5,
      "over": 2.0,
-     "under": 1.77,
-     "p_over": 0.4695,
+     "under": 1.83,
+     "p_over": 0.4778,
      "two_sided": true,
-     "expected": 46.11
-    },
-    {
-     "book": "Caesars",
-     "line": 45.5,
-     "over": 1.83,
-     "under": 2.0,
-     "p_over": 0.5222,
-     "two_sided": true,
-     "expected": 45.79
+     "expected": 28.22
     },
     {
      "book": "Paddy Power",
-     "line": 45.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
+     "line": 27.5,
+     "over": 1.7272727,
+     "under": 1.9090909,
+     "p_over": 0.525,
      "two_sided": true,
-     "expected": 46.08
+     "expected": 27.81
     },
     {
      "book": "Paddy Power",
-     "line": 46.5,
-     "over": 1.8333334,
-     "under": 1.7272727,
-     "p_over": 0.4851,
+     "line": 28.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 46.31
+     "expected": 27.93
     },
     {
      "book": "QuinnBet",
-     "line": 45.5,
-     "over": 1.8,
-     "under": 2.05,
-     "p_over": 0.5325,
+     "line": 28.5,
+     "over": 2.05,
+     "under": 1.72,
+     "p_over": 0.4562,
      "two_sided": true,
-     "expected": 45.92
+     "expected": 27.96
     },
     {
      "book": "Sky Bet",
-     "line": 45.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
+     "line": 27.5,
+     "over": 1.7272727,
+     "under": 1.9090909,
+     "p_over": 0.525,
      "two_sided": true,
-     "expected": 46.08
+     "expected": 27.81
     },
     {
      "book": "Sky Bet",
-     "line": 46.5,
-     "over": 1.8333334,
-     "under": 1.7272727,
-     "p_over": 0.4851,
+     "line": 28.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 46.31
+     "expected": 27.93
     },
     {
      "book": "bet365",
-     "line": 45.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
+     "line": 28.5,
+     "over": 2.05,
+     "under": 1.74,
+     "p_over": 0.4591,
      "two_sided": true,
-     "expected": 45.64
+     "expected": 27.99
     },
     {
      "book": "bet365 US",
-     "line": 45.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
+     "line": 28.5,
+     "over": 2.05,
+     "under": 1.74,
+     "p_over": 0.4591,
      "two_sided": true,
-     "expected": 45.64
+     "expected": 27.99
+    }
+   ],
+   "line": 28.5,
+   "us_books": 4,
+   "quality": "two-sided",
+   "expected_wins": 27.95,
+   "books": 9
+  },
+  "CLE": {
+   "page": "https://www.oddschecker.com/us/basketball/nba/cleveland-cavaliers/regular-season-wins",
+   "sigma": 4.9,
+   "quotes": [
+    {
+     "book": "Betfair Sportsbook",
+     "line": 45.5,
+     "over": 2.2,
+     "under": 1.5714285,
+     "p_over": 0.4167,
+     "two_sided": true,
+     "expected": 44.47
+    },
+    {
+     "book": "Paddy Power",
+     "line": 45.5,
+     "over": 2.2,
+     "under": 1.5714285,
+     "p_over": 0.4167,
+     "two_sided": true,
+     "expected": 44.47
+    },
+    {
+     "book": "Sky Bet",
+     "line": 45.5,
+     "over": 2.2,
+     "under": 1.5714285,
+     "p_over": 0.4167,
+     "two_sided": true,
+     "expected": 44.47
     }
    ],
    "line": 45.5,
-   "us_books": 5,
+   "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 46.08,
-   "books": 10
+   "expected_wins": 44.47,
+   "books": 3
   },
   "DAL": {
    "page": "https://www.oddschecker.com/us/basketball/nba/dallas-mavericks/regular-season-wins",
-   "sigma": 5.12,
+   "sigma": 4.9,
    "quotes": [
     {
+     "book": "BetMGM",
+     "line": 40.5,
+     "over": 1.91,
+     "under": 1.91,
+     "p_over": 0.5,
+     "two_sided": true,
+     "expected": 40.5
+    },
+    {
+     "book": "BetRivers",
+     "line": 40.5,
+     "over": 1.91,
+     "under": 1.83,
+     "p_over": 0.4893,
+     "two_sided": true,
+     "expected": 40.37
+    },
+    {
      "book": "Betfair Sportsbook",
      "line": 39.5,
-     "over": 1.5714285,
+     "over": 1.6153846,
      "under": 2.1,
-     "p_over": 0.572,
+     "p_over": 0.5652,
      "two_sided": true,
-     "expected": 40.43
+     "expected": 40.3
     },
     {
      "book": "Betfair Sportsbook",
      "line": 40.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
+     "over": 1.8333334,
+     "under": 1.8333334,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 40.82
+     "expected": 40.5
     },
     {
      "book": "Betfair Sportsbook",
      "line": 41.5,
-     "over": 2.0,
-     "under": 1.6666666,
-     "p_over": 0.4545,
+     "over": 2.1,
+     "under": 1.6153846,
+     "p_over": 0.4348,
      "two_sided": true,
-     "expected": 40.92
+     "expected": 40.7
     },
     {
-     "book": "Betfair Sportsbook",
-     "line": 42.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
+     "book": "Borgata",
+     "line": 40.5,
+     "over": 1.91,
+     "under": 1.91,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 41.2
+     "expected": 40.5
     },
     {
      "book": "Paddy Power",
      "line": 39.5,
-     "over": 1.5714285,
-     "under": 2.1,
-     "p_over": 0.572,
+     "over": 1.6153846,
+     "under": 2.0,
+     "p_over": 0.5532,
      "two_sided": true,
-     "expected": 40.43
+     "expected": 40.16
     },
     {
      "book": "Paddy Power",
      "line": 40.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
+     "over": 1.8333334,
+     "under": 1.8,
+     "p_over": 0.4954,
      "two_sided": true,
-     "expected": 40.82
+     "expected": 40.44
     },
     {
      "book": "Paddy Power",
      "line": 41.5,
-     "over": 2.0,
-     "under": 1.6666666,
-     "p_over": 0.4545,
+     "over": 2.1,
+     "under": 1.6153846,
+     "p_over": 0.4348,
      "two_sided": true,
-     "expected": 40.92
+     "expected": 40.7
     },
     {
-     "book": "Paddy Power",
-     "line": 42.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
+     "book": "QuinnBet",
+     "line": 40.5,
+     "over": 1.91,
+     "under": 1.83,
+     "p_over": 0.4893,
      "two_sided": true,
-     "expected": 41.2
+     "expected": 40.37
     },
     {
      "book": "Sky Bet",
      "line": 39.5,
-     "over": 1.5714285,
-     "under": 2.1,
-     "p_over": 0.572,
+     "over": 1.6153846,
+     "under": 2.0,
+     "p_over": 0.5532,
      "two_sided": true,
-     "expected": 40.43
+     "expected": 40.16
     },
     {
      "book": "Sky Bet",
      "line": 40.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
+     "over": 1.8333334,
+     "under": 1.8333334,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 40.82
+     "expected": 40.5
     },
     {
      "book": "Sky Bet",
      "line": 41.5,
-     "over": 2.0,
-     "under": 1.6666666,
-     "p_over": 0.4545,
+     "over": 2.1,
+     "under": 1.6153846,
+     "p_over": 0.4348,
      "two_sided": true,
-     "expected": 40.92
+     "expected": 40.7
     },
     {
-     "book": "Sky Bet",
-     "line": 42.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
+     "book": "bet365",
+     "line": 40.5,
+     "over": 1.909,
+     "under": 1.909,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 41.2
+     "expected": 40.5
+    },
+    {
+     "book": "bet365 US",
+     "line": 40.5,
+     "over": 1.909,
+     "under": 1.909,
+     "p_over": 0.5,
+     "two_sided": true,
+     "expected": 40.5
     }
    ],
-   "line": 41.0,
-   "us_books": 0,
+   "line": 40.5,
+   "us_books": 4,
    "quality": "two-sided",
-   "expected_wins": 40.87,
-   "books": 3
+   "expected_wins": 40.5,
+   "books": 9
   },
   "DEN": {
    "page": "https://www.oddschecker.com/us/basketball/nba/denver-nuggets/regular-season-wins",
-   "sigma": 5.23,
+   "sigma": 5.01,
    "quotes": [
     {
-     "book": "Betfair Sportsbook",
+     "book": "BetMGM",
      "line": 48.5,
-     "over": 1.5714285,
-     "under": 2.2,
-     "p_over": 0.5833,
+     "over": 1.91,
+     "under": 1.91,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 49.6
+     "expected": 48.5
+    },
+    {
+     "book": "BetRivers",
+     "line": 48.5,
+     "over": 2.05,
+     "under": 1.72,
+     "p_over": 0.4562,
+     "two_sided": true,
+     "expected": 47.95
     },
     {
      "book": "Betfair Sportsbook",
-     "line": 49.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
+     "line": 48.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 49.83
+     "expected": 47.93
+    },
+    {
+     "book": "Borgata",
+     "line": 48.5,
+     "over": 1.91,
+     "under": 1.91,
+     "p_over": 0.5,
+     "two_sided": true,
+     "expected": 48.5
     },
     {
      "book": "Paddy Power",
      "line": 48.5,
-     "over": 1.5714285,
-     "under": 2.2,
-     "p_over": 0.5833,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 49.6
+     "expected": 47.93
     },
     {
-     "book": "Paddy Power",
-     "line": 49.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
+     "book": "QuinnBet",
+     "line": 48.5,
+     "over": 2.05,
+     "under": 1.72,
+     "p_over": 0.4562,
      "two_sided": true,
-     "expected": 49.83
+     "expected": 47.95
     },
     {
      "book": "Sky Bet",
      "line": 48.5,
-     "over": 1.5714285,
-     "under": 2.2,
-     "p_over": 0.5833,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 49.6
-    },
-    {
-     "book": "Sky Bet",
-     "line": 49.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
-     "two_sided": true,
-     "expected": 49.83
+     "expected": 47.93
     }
    ],
-   "line": 49.0,
-   "us_books": 0,
+   "line": 48.5,
+   "us_books": 3,
    "quality": "two-sided",
-   "expected_wins": 49.72,
-   "books": 3
+   "expected_wins": 47.95,
+   "books": 7
   },
   "DET": {
    "page": "https://www.oddschecker.com/us/basketball/nba/detroit-pistons/regular-season-wins",
-   "sigma": 5.18,
+   "sigma": 4.9,
    "quotes": [
+    {
+     "book": "BetMGM",
+     "line": 51.5,
+     "over": 1.91,
+     "under": 1.91,
+     "p_over": 0.5,
+     "two_sided": true,
+     "expected": 51.5
+    },
     {
      "book": "Betfair Sportsbook",
      "line": 51.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
+     "over": 1.8,
+     "under": 1.8333334,
+     "p_over": 0.5046,
      "two_sided": true,
-     "expected": 52.09
+     "expected": 51.56
+    },
+    {
+     "book": "Borgata",
+     "line": 51.5,
+     "over": 1.91,
+     "under": 1.91,
+     "p_over": 0.5,
+     "two_sided": true,
+     "expected": 51.5
     },
     {
      "book": "Paddy Power",
      "line": 51.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
+     "over": 1.8,
+     "under": 1.8333334,
+     "p_over": 0.5046,
      "two_sided": true,
-     "expected": 52.09
+     "expected": 51.56
     },
     {
      "book": "Sky Bet",
      "line": 51.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
+     "over": 1.8,
+     "under": 1.8333334,
+     "p_over": 0.5046,
      "two_sided": true,
-     "expected": 52.09
+     "expected": 51.56
     },
     {
      "book": "bet365",
@@ -867,45 +795,63 @@
      "under": 1.769,
      "p_over": 0.4694,
      "two_sided": true,
-     "expected": 49.1
+     "expected": 49.12
+    },
+    {
+     "book": "bet365",
+     "line": 51.5,
+     "over": 1.869,
+     "under": 1.952,
+     "p_over": 0.5109,
+     "two_sided": true,
+     "expected": 51.63
+    },
+    {
+     "book": "bet365 US",
+     "line": 51.5,
+     "over": 1.869,
+     "under": 1.952,
+     "p_over": 0.5109,
+     "two_sided": true,
+     "expected": 51.63
     }
    ],
    "line": 51.5,
-   "us_books": 0,
+   "us_books": 3,
    "quality": "two-sided",
-   "expected_wins": 52.09,
-   "books": 4
+   "expected_wins": 51.56,
+   "books": 7
   },
   "GSW": {
    "page": "https://www.oddschecker.com/us/basketball/nba/golden-state-warriors/regular-season-wins",
-   "sigma": 5.18,
+   "sigma": 4.96,
    "quotes": [
     {
      "book": "10bet",
      "line": 41.5,
-     "over": 1.833,
+     "over": 1.87,
+     "under": 1.95,
+     "p_over": 0.5105,
+     "two_sided": true,
+     "expected": 41.63
+    },
+    {
+     "book": "BetMGM",
+     "line": 41.5,
+     "over": 1.83,
      "under": 2.0,
-     "p_over": 0.5218,
+     "p_over": 0.5222,
      "two_sided": true,
      "expected": 41.78
     },
     {
-     "book": "BetMGM",
-     "line": 41.5,
-     "over": 1.83,
-     "under": 2.0,
-     "p_over": 0.5222,
-     "two_sided": true,
-     "expected": 41.79
-    },
-    {
      "book": "BetRivers",
      "line": 41.5,
-     "over": 1.83,
-     "under": 1.91,
-     "p_over": 0.5107,
+     "over": 1.87,
+     "under": 1.87,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 41.64
+     "expected": 41.5
     },
     {
      "book": "Betfair Sportsbook",
@@ -914,7 +860,7 @@
      "under": 2.1,
      "p_over": 0.572,
      "two_sided": true,
-     "expected": 41.44
+     "expected": 41.4
     },
     {
      "book": "Betfair Sportsbook",
@@ -923,7 +869,7 @@
      "under": 1.9090909,
      "p_over": 0.525,
      "two_sided": true,
-     "expected": 41.82
+     "expected": 41.81
     },
     {
      "book": "Betfair Sportsbook",
@@ -932,7 +878,7 @@
      "under": 1.6666666,
      "p_over": 0.4545,
      "two_sided": true,
-     "expected": 41.91
+     "expected": 41.93
     },
     {
      "book": "Borgata",
@@ -941,16 +887,7 @@
      "under": 2.0,
      "p_over": 0.5222,
      "two_sided": true,
-     "expected": 41.79
-    },
-    {
-     "book": "Caesars",
-     "line": 41.5,
-     "over": 1.95,
-     "under": 1.87,
-     "p_over": 0.4895,
-     "two_sided": true,
-     "expected": 41.36
+     "expected": 41.78
     },
     {
      "book": "Paddy Power",
@@ -959,16 +896,16 @@
      "under": 2.1,
      "p_over": 0.572,
      "two_sided": true,
-     "expected": 41.44
+     "expected": 41.4
     },
     {
      "book": "Paddy Power",
      "line": 41.5,
-     "over": 1.7272727,
+     "over": 1.8,
      "under": 1.9090909,
-     "p_over": 0.525,
+     "p_over": 0.5147,
      "two_sided": true,
-     "expected": 41.82
+     "expected": 41.68
     },
     {
      "book": "Paddy Power",
@@ -977,16 +914,16 @@
      "under": 1.6666666,
      "p_over": 0.4545,
      "two_sided": true,
-     "expected": 41.91
+     "expected": 41.93
     },
     {
      "book": "QuinnBet",
      "line": 41.5,
-     "over": 1.83,
-     "under": 2.0,
-     "p_over": 0.5222,
+     "over": 1.87,
+     "under": 1.87,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 41.79
+     "expected": 41.5
     },
     {
      "book": "Sky Bet",
@@ -995,16 +932,16 @@
      "under": 2.1,
      "p_over": 0.572,
      "two_sided": true,
-     "expected": 41.44
+     "expected": 41.4
     },
     {
      "book": "Sky Bet",
      "line": 41.5,
      "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
+     "under": 1.8333334,
+     "p_over": 0.5149,
      "two_sided": true,
-     "expected": 41.82
+     "expected": 41.69
     },
     {
      "book": "Sky Bet",
@@ -1013,135 +950,90 @@
      "under": 1.6666666,
      "p_over": 0.4545,
      "two_sided": true,
-     "expected": 41.91
+     "expected": 41.93
     },
     {
      "book": "bet365",
      "line": 41.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
+     "over": 1.909,
+     "under": 1.909,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 41.64
+     "expected": 41.5
     },
     {
      "book": "bet365 US",
      "line": 41.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
+     "over": 1.909,
+     "under": 1.909,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 41.64
+     "expected": 41.5
     }
    ],
    "line": 41.5,
-   "us_books": 5,
+   "us_books": 4,
    "quality": "two-sided",
-   "expected_wins": 41.79,
-   "books": 11
+   "expected_wins": 41.66,
+   "books": 10
   },
   "HOU": {
    "page": "https://www.oddschecker.com/us/basketball/nba/houston-rockets/regular-season-wins",
-   "sigma": 5.12,
+   "sigma": 4.84,
    "quotes": [
     {
-     "book": "BetMGM",
-     "line": 55.5,
-     "over": 1.83,
-     "under": 2.0,
-     "p_over": 0.5222,
-     "two_sided": true,
-     "expected": 55.79
-    },
-    {
-     "book": "BetRivers",
-     "line": 55.5,
-     "over": 1.83,
-     "under": 1.91,
-     "p_over": 0.5107,
-     "two_sided": true,
-     "expected": 55.64
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 55.5,
-     "over": 1.6153846,
-     "under": 2.0,
-     "p_over": 0.5532,
-     "two_sided": true,
-     "expected": 56.19
-    },
-    {
      "book": "Betfair Sportsbook",
      "line": 57.5,
-     "over": 2.1,
-     "under": 1.5714285,
-     "p_over": 0.428,
+     "over": 1.7272727,
+     "under": 1.9090909,
+     "p_over": 0.525,
      "two_sided": true,
-     "expected": 56.57
+     "expected": 57.8
     },
     {
-     "book": "Borgata",
-     "line": 55.5,
-     "over": 1.83,
-     "under": 2.0,
-     "p_over": 0.5222,
+     "book": "Betfair Sportsbook",
+     "line": 58.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 55.79
-    },
-    {
-     "book": "Caesars",
-     "line": 55.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 55.5
-    },
-    {
-     "book": "Paddy Power",
-     "line": 55.5,
-     "over": 1.6153846,
-     "under": 2.0,
-     "p_over": 0.5532,
-     "two_sided": true,
-     "expected": 56.19
+     "expected": 57.95
     },
     {
      "book": "Paddy Power",
      "line": 57.5,
-     "over": 2.1,
-     "under": 1.5714285,
-     "p_over": 0.428,
+     "over": 1.7272727,
+     "under": 1.8333334,
+     "p_over": 0.5149,
      "two_sided": true,
-     "expected": 56.57
+     "expected": 57.68
     },
     {
-     "book": "QuinnBet",
-     "line": 55.5,
-     "over": 1.83,
-     "under": 2.0,
-     "p_over": 0.5222,
+     "book": "Paddy Power",
+     "line": 58.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 55.79
-    },
-    {
-     "book": "Sky Bet",
-     "line": 55.5,
-     "over": 1.6153846,
-     "under": 2.0,
-     "p_over": 0.5532,
-     "two_sided": true,
-     "expected": 56.19
+     "expected": 57.95
     },
     {
      "book": "Sky Bet",
      "line": 57.5,
-     "over": 2.1,
-     "under": 1.5714285,
-     "p_over": 0.428,
+     "over": 1.7272727,
+     "under": 1.9090909,
+     "p_over": 0.525,
      "two_sided": true,
-     "expected": 56.57
+     "expected": 57.8
+    },
+    {
+     "book": "Sky Bet",
+     "line": 58.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 57.95
     },
     {
      "book": "bet365",
@@ -1150,37 +1042,145 @@
      "under": 2.0,
      "p_over": 0.5306,
      "two_sided": true,
-     "expected": 46.89
-    },
-    {
-     "book": "bet365",
-     "line": 55.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
-     "two_sided": true,
-     "expected": 55.64
-    },
-    {
-     "book": "bet365 US",
-     "line": 55.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
-     "two_sided": true,
-     "expected": 55.64
+     "expected": 46.87
     }
    ],
-   "line": 55.5,
-   "us_books": 5,
+   "line": 57.5,
+   "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 55.79,
-   "books": 10
+   "expected_wins": 57.8,
+   "books": 4
   },
   "IND": {
    "page": "https://www.oddschecker.com/us/basketball/nba/indiana-pacers/regular-season-wins",
-   "sigma": 5.12,
+   "sigma": 4.9,
    "quotes": [
+    {
+     "book": "BetMGM",
+     "line": 39.5,
+     "over": 1.95,
+     "under": 1.87,
+     "p_over": 0.4895,
+     "two_sided": true,
+     "expected": 39.37
+    },
+    {
+     "book": "BetRivers",
+     "line": 39.5,
+     "over": 2.0,
+     "under": 1.76,
+     "p_over": 0.4681,
+     "two_sided": true,
+     "expected": 39.11
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 37.5,
+     "over": 1.5333333,
+     "under": 2.25,
+     "p_over": 0.5947,
+     "two_sided": true,
+     "expected": 38.67
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 39.5,
+     "over": 1.8333334,
+     "under": 1.7272727,
+     "p_over": 0.4851,
+     "two_sided": true,
+     "expected": 39.32
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 40.5,
+     "over": 2.2,
+     "under": 1.5714285,
+     "p_over": 0.4167,
+     "two_sided": true,
+     "expected": 39.47
+    },
+    {
+     "book": "Borgata",
+     "line": 39.5,
+     "over": 1.95,
+     "under": 1.87,
+     "p_over": 0.4895,
+     "two_sided": true,
+     "expected": 39.37
+    },
+    {
+     "book": "Paddy Power",
+     "line": 37.5,
+     "over": 1.5333333,
+     "under": 2.25,
+     "p_over": 0.5947,
+     "two_sided": true,
+     "expected": 38.67
+    },
+    {
+     "book": "Paddy Power",
+     "line": 39.5,
+     "over": 1.9090909,
+     "under": 1.7272727,
+     "p_over": 0.475,
+     "two_sided": true,
+     "expected": 39.19
+    },
+    {
+     "book": "Paddy Power",
+     "line": 40.5,
+     "over": 2.2,
+     "under": 1.5714285,
+     "p_over": 0.4167,
+     "two_sided": true,
+     "expected": 39.47
+    },
+    {
+     "book": "QuinnBet",
+     "line": 39.5,
+     "over": 2.0,
+     "under": 1.76,
+     "p_over": 0.4681,
+     "two_sided": true,
+     "expected": 39.11
+    },
+    {
+     "book": "Sky Bet",
+     "line": 37.5,
+     "over": 1.5333333,
+     "under": 2.25,
+     "p_over": 0.5947,
+     "two_sided": true,
+     "expected": 38.67
+    },
+    {
+     "book": "Sky Bet",
+     "line": 39.5,
+     "over": 1.9090909,
+     "under": 1.7272727,
+     "p_over": 0.475,
+     "two_sided": true,
+     "expected": 39.19
+    },
+    {
+     "book": "Sky Bet",
+     "line": 40.5,
+     "over": 2.2,
+     "under": 1.5714285,
+     "p_over": 0.4167,
+     "two_sided": true,
+     "expected": 39.47
+    },
+    {
+     "book": "bet365",
+     "line": 39.5,
+     "over": 2.0,
+     "under": 1.769,
+     "p_over": 0.4694,
+     "two_sided": true,
+     "expected": 39.12
+    },
     {
      "book": "bet365",
      "line": 43.5,
@@ -1188,18 +1188,27 @@
      "under": 2.05,
      "p_over": 0.5409,
      "two_sided": true,
-     "expected": 44.03
+     "expected": 44.0
+    },
+    {
+     "book": "bet365 US",
+     "line": 39.5,
+     "over": 2.0,
+     "under": 1.769,
+     "p_over": 0.4694,
+     "two_sided": true,
+     "expected": 39.12
     }
    ],
-   "line": 43.5,
-   "us_books": 0,
+   "line": 39.5,
+   "us_books": 4,
    "quality": "two-sided",
-   "expected_wins": 44.03,
-   "books": 1
+   "expected_wins": 39.19,
+   "books": 9
   },
   "LAC": {
    "page": "https://www.oddschecker.com/us/basketball/nba/los-angeles-clippers/regular-season-wins",
-   "sigma": 5.23,
+   "sigma": 4.96,
    "quotes": [
     {
      "book": "bet365",
@@ -1208,155 +1217,155 @@
      "under": 1.74,
      "p_over": 0.4591,
      "two_sided": true,
-     "expected": 29.96
+     "expected": 29.99
     }
    ],
    "line": 30.5,
    "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 29.96,
+   "expected_wins": 29.99,
    "books": 1
   },
   "LAL": {
    "page": "https://www.oddschecker.com/us/basketball/nba/los-angeles-lakers/regular-season-wins",
-   "sigma": 5.12,
+   "sigma": 4.9,
    "quotes": [
     {
-     "book": "BetMGM",
-     "line": 52.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
+     "book": "Betfair Sportsbook",
+     "line": 51.5,
+     "over": 1.5714285,
+     "under": 2.1,
+     "p_over": 0.572,
      "two_sided": true,
-     "expected": 52.5
-    },
-    {
-     "book": "BetRivers",
-     "line": 52.5,
-     "over": 1.95,
-     "under": 1.8,
-     "p_over": 0.48,
-     "two_sided": true,
-     "expected": 52.24
+     "expected": 52.39
     },
     {
      "book": "Betfair Sportsbook",
-     "line": 51.5,
-     "over": 1.6153846,
-     "under": 2.1,
-     "p_over": 0.5652,
+     "line": 52.5,
+     "over": 1.7272727,
+     "under": 1.8333334,
+     "p_over": 0.5149,
      "two_sided": true,
-     "expected": 52.34
+     "expected": 52.68
     },
     {
      "book": "Betfair Sportsbook",
      "line": 53.5,
      "over": 2.0,
-     "under": 1.6153846,
-     "p_over": 0.4468,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 52.81
-    },
-    {
-     "book": "Borgata",
-     "line": 52.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 52.5
-    },
-    {
-     "book": "Caesars",
-     "line": 52.5,
-     "over": 1.95,
-     "under": 1.87,
-     "p_over": 0.4895,
-     "two_sided": true,
-     "expected": 52.37
+     "expected": 52.94
     },
     {
      "book": "Paddy Power",
      "line": 51.5,
-     "over": 1.6153846,
+     "over": 1.5714285,
      "under": 2.1,
-     "p_over": 0.5652,
+     "p_over": 0.572,
      "two_sided": true,
-     "expected": 52.34
+     "expected": 52.39
+    },
+    {
+     "book": "Paddy Power",
+     "line": 52.5,
+     "over": 1.7272727,
+     "under": 1.8333334,
+     "p_over": 0.5149,
+     "two_sided": true,
+     "expected": 52.68
     },
     {
      "book": "Paddy Power",
      "line": 53.5,
      "over": 2.0,
-     "under": 1.6153846,
-     "p_over": 0.4468,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 52.81
+     "expected": 52.94
     },
     {
      "book": "QuinnBet",
      "line": 52.5,
-     "over": 2.0,
-     "under": 1.83,
-     "p_over": 0.4778,
+     "over": 1.87,
+     "under": 1.87,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 52.21
+     "expected": 52.5
     },
     {
      "book": "Sky Bet",
      "line": 51.5,
-     "over": 1.6153846,
+     "over": 1.5714285,
      "under": 2.1,
-     "p_over": 0.5652,
+     "p_over": 0.572,
      "two_sided": true,
-     "expected": 52.34
+     "expected": 52.39
+    },
+    {
+     "book": "Sky Bet",
+     "line": 52.5,
+     "over": 1.7272727,
+     "under": 1.8333334,
+     "p_over": 0.5149,
+     "two_sided": true,
+     "expected": 52.68
     },
     {
      "book": "Sky Bet",
      "line": 53.5,
      "over": 2.0,
-     "under": 1.6153846,
-     "p_over": 0.4468,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 52.81
+     "expected": 52.94
     },
     {
      "book": "bet365",
      "line": 52.5,
-     "over": 1.952,
-     "under": 1.869,
-     "p_over": 0.4891,
+     "over": 1.909,
+     "under": 1.909,
+     "p_over": 0.5,
      "two_sided": true,
-     "expected": 52.36
-    },
-    {
-     "book": "bet365 US",
-     "line": 52.5,
-     "over": 1.952,
-     "under": 1.869,
-     "p_over": 0.4891,
-     "two_sided": true,
-     "expected": 52.36
+     "expected": 52.5
     }
    ],
    "line": 52.5,
-   "us_books": 5,
+   "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 52.36,
-   "books": 10
+   "expected_wins": 52.68,
+   "books": 5
   },
   "MEM": {
    "page": "https://www.oddschecker.com/us/basketball/nba/memphis-grizzlies/regular-season-wins",
-   "sigma": 5.12,
+   "sigma": 4.79,
    "quotes": [
     {
-     "book": "QuinnBet",
-     "line": 28.5,
-     "over": 1.87,
-     "under": 1.95,
-     "p_over": 0.5105,
+     "book": "Betfair Sportsbook",
+     "line": 40.5,
+     "over": 1.5333333,
+     "under": 2.25,
+     "p_over": 0.5947,
      "two_sided": true,
-     "expected": 28.63
+     "expected": 41.65
+    },
+    {
+     "book": "Paddy Power",
+     "line": 40.5,
+     "over": 1.5333333,
+     "under": 2.25,
+     "p_over": 0.5947,
+     "two_sided": true,
+     "expected": 41.65
+    },
+    {
+     "book": "Sky Bet",
+     "line": 40.5,
+     "over": 1.5333333,
+     "under": 2.25,
+     "p_over": 0.5947,
+     "two_sided": true,
+     "expected": 41.65
     },
     {
      "book": "bet365",
@@ -1365,740 +1374,533 @@
      "under": 2.0,
      "p_over": 0.5306,
      "two_sided": true,
-     "expected": 28.89
+     "expected": 28.87
     }
    ],
-   "line": 28.5,
+   "line": 40.5,
    "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 28.76,
-   "books": 2
+   "expected_wins": 41.65,
+   "books": 4
   },
   "MIA": {
    "page": "https://www.oddschecker.com/us/basketball/nba/miami-heat/regular-season-wins",
-   "sigma": 5.23,
+   "sigma": 4.96,
    "quotes": [
     {
      "book": "10bet",
-     "line": 46.5,
-     "over": 2.0,
-     "under": 1.833,
-     "p_over": 0.4782,
+     "line": 48.5,
+     "over": 1.8,
+     "under": 2.0,
+     "p_over": 0.5263,
      "two_sided": true,
-     "expected": 46.21
+     "expected": 48.83
     },
     {
      "book": "BetMGM",
-     "line": 46.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
+     "line": 48.5,
+     "over": 1.83,
+     "under": 2.0,
+     "p_over": 0.5222,
      "two_sided": true,
-     "expected": 46.5
+     "expected": 48.78
     },
     {
      "book": "BetRivers",
-     "line": 46.5,
-     "over": 1.91,
-     "under": 1.83,
-     "p_over": 0.4893,
+     "line": 48.5,
+     "over": 1.83,
+     "under": 1.91,
+     "p_over": 0.5107,
      "two_sided": true,
-     "expected": 46.36
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 45.5,
-     "over": 1.5714285,
-     "under": 2.2,
-     "p_over": 0.5833,
-     "two_sided": true,
-     "expected": 46.6
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 46.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
-     "two_sided": true,
-     "expected": 46.83
+     "expected": 48.63
     },
     {
      "book": "Betfair Sportsbook",
      "line": 47.5,
-     "over": 1.9090909,
-     "under": 1.6666666,
-     "p_over": 0.4661,
-     "two_sided": true,
-     "expected": 47.05
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 48.5,
-     "over": 2.2,
-     "under": 1.5333333,
-     "p_over": 0.4107,
-     "two_sided": true,
-     "expected": 47.32
-    },
-    {
-     "book": "Borgata",
-     "line": 46.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 46.5
-    },
-    {
-     "book": "Caesars",
-     "line": 46.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 46.5
-    },
-    {
-     "book": "Paddy Power",
-     "line": 45.5,
-     "over": 1.5714285,
-     "under": 2.2,
-     "p_over": 0.5833,
-     "two_sided": true,
-     "expected": 46.6
-    },
-    {
-     "book": "Paddy Power",
-     "line": 46.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
-     "two_sided": true,
-     "expected": 46.83
-    },
-    {
-     "book": "Paddy Power",
-     "line": 47.5,
-     "over": 1.9090909,
-     "under": 1.6666666,
-     "p_over": 0.4661,
-     "two_sided": true,
-     "expected": 47.05
-    },
-    {
-     "book": "Paddy Power",
-     "line": 48.5,
-     "over": 2.2,
-     "under": 1.5333333,
-     "p_over": 0.4107,
-     "two_sided": true,
-     "expected": 47.32
-    },
-    {
-     "book": "QuinnBet",
-     "line": 46.5,
-     "over": 2.0,
-     "under": 1.83,
-     "p_over": 0.4778,
-     "two_sided": true,
-     "expected": 46.21
-    },
-    {
-     "book": "Sky Bet",
-     "line": 45.5,
-     "over": 1.5714285,
-     "under": 2.2,
-     "p_over": 0.5833,
-     "two_sided": true,
-     "expected": 46.6
-    },
-    {
-     "book": "Sky Bet",
-     "line": 46.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
-     "two_sided": true,
-     "expected": 46.83
-    },
-    {
-     "book": "Sky Bet",
-     "line": 47.5,
-     "over": 1.9090909,
-     "under": 1.6666666,
-     "p_over": 0.4661,
-     "two_sided": true,
-     "expected": 47.05
-    },
-    {
-     "book": "Sky Bet",
-     "line": 48.5,
-     "over": 2.2,
-     "under": 1.5333333,
-     "p_over": 0.4107,
-     "two_sided": true,
-     "expected": 47.32
-    },
-    {
-     "book": "bet365",
-     "line": 46.5,
-     "over": 1.952,
-     "under": 1.869,
-     "p_over": 0.4891,
-     "two_sided": true,
-     "expected": 46.36
-    },
-    {
-     "book": "bet365 US",
-     "line": 46.5,
-     "over": 1.952,
-     "under": 1.869,
-     "p_over": 0.4891,
-     "two_sided": true,
-     "expected": 46.36
-    }
-   ],
-   "line": 46.5,
-   "us_books": 5,
-   "quality": "two-sided",
-   "expected_wins": 46.6,
-   "books": 11
-  },
-  "MIL": {
-   "page": "https://www.oddschecker.com/us/basketball/nba/milwaukee-bucks/regular-season-wins",
-   "sigma": 5.12,
-   "quotes": [
-    {
-     "book": "BetMGM",
-     "line": 24.5,
-     "over": 2.0,
-     "under": 1.77,
-     "p_over": 0.4695,
-     "two_sided": true,
-     "expected": 24.11
-    },
-    {
-     "book": "BetRivers",
-     "line": 25.5,
-     "over": 1.87,
-     "under": 1.87,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 25.5
-    },
-    {
-     "book": "Borgata",
-     "line": 24.5,
-     "over": 2.0,
-     "under": 1.77,
-     "p_over": 0.4695,
-     "two_sided": true,
-     "expected": 24.11
-    },
-    {
-     "book": "Caesars",
-     "line": 25.5,
-     "over": 1.95,
-     "under": 1.87,
-     "p_over": 0.4895,
-     "two_sided": true,
-     "expected": 25.37
-    },
-    {
-     "book": "DraftKings",
-     "line": 25.5,
-     "over": 1.9,
-     "under": 1.9,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 25.5
-    },
-    {
-     "book": "Fanatics",
-     "line": 24.5,
-     "over": 1.769230769,
-     "under": 2.0,
-     "p_over": 0.5306,
-     "two_sided": true,
-     "expected": 24.89
-    },
-    {
-     "book": "bet365 US",
-     "line": 25.5,
-     "over": 1.869,
-     "under": 1.952,
-     "p_over": 0.5109,
-     "two_sided": true,
-     "expected": 25.64
-    }
-   ],
-   "line": 25.5,
-   "us_books": 7,
-   "quality": "last quote before suspension",
-   "expected_wins": 25.37,
-   "books": 7
-  },
-  "MIN": {
-   "page": "https://www.oddschecker.com/us/basketball/nba/minnesota-timberwolves/regular-season-wins",
-   "sigma": 5.12,
-   "quotes": [
-    {
-     "book": "10bet",
-     "line": 50.5,
-     "over": 1.87,
-     "under": 1.95,
-     "p_over": 0.5105,
-     "two_sided": true,
-     "expected": 50.63
-    },
-    {
-     "book": "BetMGM",
-     "line": 50.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 50.5
-    },
-    {
-     "book": "BetRivers",
-     "line": 50.5,
-     "over": 1.87,
-     "under": 1.87,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 50.5
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 50.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
-     "two_sided": true,
-     "expected": 51.08
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 51.5,
-     "over": 1.8333334,
-     "under": 1.8,
-     "p_over": 0.4954,
-     "two_sided": true,
-     "expected": 51.44
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 52.5,
-     "over": 2.1,
-     "under": 1.5714285,
-     "p_over": 0.428,
-     "two_sided": true,
-     "expected": 51.57
-    },
-    {
-     "book": "Borgata",
-     "line": 50.5,
-     "over": 1.91,
-     "under": 1.91,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 50.5
-    },
-    {
-     "book": "Caesars",
-     "line": 50.5,
-     "over": 1.77,
-     "under": 2.1,
-     "p_over": 0.5426,
-     "two_sided": true,
-     "expected": 51.05
-    },
-    {
-     "book": "Paddy Power",
-     "line": 49.5,
-     "over": 1.5333333,
-     "under": 2.3,
-     "p_over": 0.6,
-     "two_sided": true,
-     "expected": 50.8
-    },
-    {
-     "book": "Paddy Power",
-     "line": 50.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
-     "two_sided": true,
-     "expected": 51.08
-    },
-    {
-     "book": "Paddy Power",
-     "line": 51.5,
-     "over": 1.8333334,
-     "under": 1.8,
-     "p_over": 0.4954,
-     "two_sided": true,
-     "expected": 51.44
-    },
-    {
-     "book": "Paddy Power",
-     "line": 52.5,
-     "over": 2.1,
-     "under": 1.5714285,
-     "p_over": 0.428,
-     "two_sided": true,
-     "expected": 51.57
-    },
-    {
-     "book": "QuinnBet",
-     "line": 50.5,
-     "over": 1.87,
-     "under": 1.95,
-     "p_over": 0.5105,
-     "two_sided": true,
-     "expected": 50.63
-    },
-    {
-     "book": "Sky Bet",
-     "line": 50.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
-     "two_sided": true,
-     "expected": 51.08
-    },
-    {
-     "book": "Sky Bet",
-     "line": 51.5,
-     "over": 1.8333334,
-     "under": 1.8,
-     "p_over": 0.4954,
-     "two_sided": true,
-     "expected": 51.44
-    },
-    {
-     "book": "Sky Bet",
-     "line": 52.5,
-     "over": 2.1,
-     "under": 1.5714285,
-     "p_over": 0.428,
-     "two_sided": true,
-     "expected": 51.57
-    },
-    {
-     "book": "bet365",
-     "line": 50.5,
-     "over": 1.909,
-     "under": 1.909,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 50.5
-    },
-    {
-     "book": "bet365 US",
-     "line": 50.5,
-     "over": 1.909,
-     "under": 1.909,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 50.5
-    }
-   ],
-   "line": 50.5,
-   "us_books": 5,
-   "quality": "two-sided",
-   "expected_wins": 51.06,
-   "books": 11
-  },
-  "NOP": {
-   "page": "https://www.oddschecker.com/us/basketball/nba/new-orleans-pelicans/regular-season-wins",
-   "sigma": 5.07,
-   "quotes": [
-    {
-     "book": "Betfair Sportsbook",
-     "line": 23.5,
-     "over": 1.6153846,
-     "under": 2.1,
-     "p_over": 0.5652,
-     "two_sided": true,
-     "expected": 24.33
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 24.5,
-     "over": 1.8333334,
-     "under": 1.8333334,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 24.5
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 25.5,
-     "over": 2.1,
-     "under": 1.6153846,
-     "p_over": 0.4348,
-     "two_sided": true,
-     "expected": 24.67
-    },
-    {
-     "book": "Paddy Power",
-     "line": 23.5,
      "over": 1.5714285,
      "under": 2.1,
      "p_over": 0.572,
      "two_sided": true,
-     "expected": 24.42
-    },
-    {
-     "book": "Paddy Power",
-     "line": 24.5,
-     "over": 1.8333334,
-     "under": 1.8333334,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 24.5
-    },
-    {
-     "book": "Paddy Power",
-     "line": 25.5,
-     "over": 2.1,
-     "under": 1.6153846,
-     "p_over": 0.4348,
-     "two_sided": true,
-     "expected": 24.67
-    },
-    {
-     "book": "Sky Bet",
-     "line": 23.5,
-     "over": 1.6153846,
-     "under": 2.1,
-     "p_over": 0.5652,
-     "two_sided": true,
-     "expected": 24.33
-    },
-    {
-     "book": "Sky Bet",
-     "line": 24.5,
-     "over": 1.8333334,
-     "under": 1.8333334,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 24.5
-    },
-    {
-     "book": "Sky Bet",
-     "line": 25.5,
-     "over": 2.1,
-     "under": 1.6153846,
-     "p_over": 0.4348,
-     "two_sided": true,
-     "expected": 24.67
-    }
-   ],
-   "line": 24.5,
-   "us_books": 0,
-   "quality": "two-sided",
-   "expected_wins": 24.5,
-   "books": 3
-  },
-  "NYK": {
-   "page": "https://www.oddschecker.com/us/basketball/nba/new-york-knicks/regular-season-wins",
-   "sigma": 5.18,
-   "quotes": [
-    {
-     "book": "10bet",
-     "line": 53.5,
-     "over": 2.05,
-     "under": 1.769,
-     "p_over": 0.4632,
-     "two_sided": true,
-     "expected": 53.02
-    },
-    {
-     "book": "BetMGM",
-     "line": 53.5,
-     "over": 2.0,
-     "under": 1.83,
-     "p_over": 0.4778,
-     "two_sided": true,
-     "expected": 53.21
-    },
-    {
-     "book": "BetRivers",
-     "line": 53.5,
-     "over": 2.0,
-     "under": 1.76,
-     "p_over": 0.4681,
-     "two_sided": true,
-     "expected": 53.09
+     "expected": 48.4
     },
     {
      "book": "Betfair Sportsbook",
-     "line": 53.5,
+     "line": 48.5,
      "over": 1.7272727,
      "under": 1.9090909,
      "p_over": 0.525,
      "two_sided": true,
-     "expected": 53.82
+     "expected": 48.81
     },
     {
      "book": "Betfair Sportsbook",
-     "line": 54.5,
+     "line": 49.5,
      "over": 2.0,
      "under": 1.6666666,
      "p_over": 0.4545,
      "two_sided": true,
-     "expected": 53.91
+     "expected": 48.93
     },
     {
      "book": "Betfair Sportsbook",
-     "line": 55.5,
+     "line": 50.5,
      "over": 2.3,
      "under": 1.5333333,
      "p_over": 0.4,
      "two_sided": true,
-     "expected": 54.19
+     "expected": 49.24
     },
     {
      "book": "Borgata",
-     "line": 53.5,
-     "over": 2.0,
-     "under": 1.83,
-     "p_over": 0.4778,
+     "line": 48.5,
+     "over": 1.83,
+     "under": 2.0,
+     "p_over": 0.5222,
      "two_sided": true,
-     "expected": 53.21
-    },
-    {
-     "book": "Caesars",
-     "line": 53.5,
-     "over": 2.0,
-     "under": 1.83,
-     "p_over": 0.4778,
-     "two_sided": true,
-     "expected": 53.21
+     "expected": 48.78
     },
     {
      "book": "Paddy Power",
-     "line": 53.5,
+     "line": 47.5,
+     "over": 1.5714285,
+     "under": 2.1,
+     "p_over": 0.572,
+     "two_sided": true,
+     "expected": 48.4
+    },
+    {
+     "book": "Paddy Power",
+     "line": 48.5,
      "over": 1.7272727,
      "under": 1.9090909,
      "p_over": 0.525,
      "two_sided": true,
-     "expected": 53.82
+     "expected": 48.81
     },
     {
      "book": "Paddy Power",
-     "line": 54.5,
+     "line": 49.5,
      "over": 2.0,
      "under": 1.6666666,
      "p_over": 0.4545,
      "two_sided": true,
-     "expected": 53.91
+     "expected": 48.93
     },
     {
      "book": "Paddy Power",
-     "line": 55.5,
+     "line": 50.5,
      "over": 2.3,
      "under": 1.5333333,
      "p_over": 0.4,
      "two_sided": true,
-     "expected": 54.19
+     "expected": 49.24
+    },
+    {
+     "book": "QuinnBet",
+     "line": 48.5,
+     "over": 1.83,
+     "under": 1.91,
+     "p_over": 0.5107,
+     "two_sided": true,
+     "expected": 48.63
+    },
+    {
+     "book": "Sky Bet",
+     "line": 47.5,
+     "over": 1.5714285,
+     "under": 2.1,
+     "p_over": 0.572,
+     "two_sided": true,
+     "expected": 48.4
+    },
+    {
+     "book": "Sky Bet",
+     "line": 48.5,
+     "over": 1.7272727,
+     "under": 1.9090909,
+     "p_over": 0.525,
+     "two_sided": true,
+     "expected": 48.81
+    },
+    {
+     "book": "Sky Bet",
+     "line": 49.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 48.93
+    },
+    {
+     "book": "Sky Bet",
+     "line": 50.5,
+     "over": 2.3,
+     "under": 1.5333333,
+     "p_over": 0.4,
+     "two_sided": true,
+     "expected": 49.24
+    },
+    {
+     "book": "bet365",
+     "line": 48.5,
+     "over": 1.769,
+     "under": 2.0,
+     "p_over": 0.5306,
+     "two_sided": true,
+     "expected": 48.88
+    },
+    {
+     "book": "bet365 US",
+     "line": 48.5,
+     "over": 1.769,
+     "under": 2.0,
+     "p_over": 0.5306,
+     "two_sided": true,
+     "expected": 48.88
+    }
+   ],
+   "line": 48.5,
+   "us_books": 4,
+   "quality": "two-sided",
+   "expected_wins": 48.81,
+   "books": 10
+  },
+  "MIL": {
+   "page": "https://www.oddschecker.com/us/basketball/nba/milwaukee-bucks/regular-season-wins",
+   "sigma": 4.79,
+   "quotes": [
+    {
+     "book": "BetMGM",
+     "line": 24.5,
+     "over": 2.0,
+     "under": 1.77,
+     "p_over": 0.4695,
+     "two_sided": true,
+     "expected": 24.13
+    },
+    {
+     "book": "Borgata",
+     "line": 24.5,
+     "over": 2.0,
+     "under": 1.77,
+     "p_over": 0.4695,
+     "two_sided": true,
+     "expected": 24.13
+    }
+   ],
+   "line": 24.5,
+   "us_books": 2,
+   "quality": "last quote before suspension",
+   "expected_wins": 24.13,
+   "books": 2
+  },
+  "MIN": {
+   "page": "https://www.oddschecker.com/us/basketball/nba/minnesota-timberwolves/regular-season-wins",
+   "sigma": 4.84,
+   "quotes": [
+    {
+     "book": "Betfair Sportsbook",
+     "line": 52.5,
+     "over": 1.5714285,
+     "under": 2.1,
+     "p_over": 0.572,
+     "two_sided": true,
+     "expected": 53.38
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 53.5,
+     "over": 1.8,
+     "under": 1.8333334,
+     "p_over": 0.5046,
+     "two_sided": true,
+     "expected": 53.56
+    },
+    {
+     "book": "Paddy Power",
+     "line": 52.5,
+     "over": 1.5714285,
+     "under": 2.1,
+     "p_over": 0.572,
+     "two_sided": true,
+     "expected": 53.38
+    },
+    {
+     "book": "Paddy Power",
+     "line": 53.5,
+     "over": 1.8,
+     "under": 1.8333334,
+     "p_over": 0.5046,
+     "two_sided": true,
+     "expected": 53.56
     },
     {
      "book": "QuinnBet",
      "line": 53.5,
-     "over": 2.05,
-     "under": 1.75,
-     "p_over": 0.4605,
+     "over": 1.83,
+     "under": 1.91,
+     "p_over": 0.5107,
      "two_sided": true,
-     "expected": 52.99
+     "expected": 53.63
+    },
+    {
+     "book": "Sky Bet",
+     "line": 52.5,
+     "over": 1.5714285,
+     "under": 2.1,
+     "p_over": 0.572,
+     "two_sided": true,
+     "expected": 53.38
     },
     {
      "book": "Sky Bet",
      "line": 53.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
+     "over": 1.8,
+     "under": 1.8333334,
+     "p_over": 0.5046,
      "two_sided": true,
-     "expected": 53.82
-    },
-    {
-     "book": "Sky Bet",
-     "line": 54.5,
-     "over": 2.0,
-     "under": 1.6666666,
-     "p_over": 0.4545,
-     "two_sided": true,
-     "expected": 53.91
-    },
-    {
-     "book": "Sky Bet",
-     "line": 55.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
-     "two_sided": true,
-     "expected": 54.19
+     "expected": 53.56
     },
     {
      "book": "bet365",
      "line": 53.5,
-     "over": 2.0,
-     "under": 1.769,
-     "p_over": 0.4694,
+     "over": 1.869,
+     "under": 1.952,
+     "p_over": 0.5109,
      "two_sided": true,
-     "expected": 53.1
-    },
-    {
-     "book": "bet365 US",
-     "line": 53.5,
-     "over": 2.0,
-     "under": 1.769,
-     "p_over": 0.4694,
-     "two_sided": true,
-     "expected": 53.1
+     "expected": 53.63
     }
    ],
    "line": 53.5,
-   "us_books": 5,
+   "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 53.82,
-   "books": 11
+   "expected_wins": 53.56,
+   "books": 5
   },
-  "OKC": {
-   "page": "https://www.oddschecker.com/us/basketball/nba/oklahoma-city-thunder/regular-season-wins",
-   "sigma": 5.12,
+  "NOP": {
+   "page": "https://www.oddschecker.com/us/basketball/nba/new-orleans-pelicans/regular-season-wins",
+   "sigma": 4.84,
    "quotes": [
     {
+     "book": "BetMGM",
+     "line": 24.5,
+     "over": 1.83,
+     "under": 2.0,
+     "p_over": 0.5222,
+     "two_sided": true,
+     "expected": 24.77
+    },
+    {
+     "book": "BetRivers",
+     "line": 24.5,
+     "over": 1.76,
+     "under": 2.0,
+     "p_over": 0.5319,
+     "two_sided": true,
+     "expected": 24.89
+    },
+    {
      "book": "Betfair Sportsbook",
-     "line": 54.5,
-     "over": 2.7,
-     "under": null,
-     "p_over": 0.3544,
-     "two_sided": false,
-     "expected": 52.59
+     "line": 23.5,
+     "over": 1.5333333,
+     "under": 2.3,
+     "p_over": 0.6,
+     "two_sided": true,
+     "expected": 24.73
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 24.5,
+     "over": 1.7272727,
+     "under": 1.9090909,
+     "p_over": 0.525,
+     "two_sided": true,
+     "expected": 24.8
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 25.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 24.95
+    },
+    {
+     "book": "Borgata",
+     "line": 24.5,
+     "over": 1.83,
+     "under": 2.0,
+     "p_over": 0.5222,
+     "two_sided": true,
+     "expected": 24.77
     },
     {
      "book": "Paddy Power",
-     "line": 54.5,
-     "over": 2.7,
-     "under": null,
-     "p_over": 0.3544,
-     "two_sided": false,
-     "expected": 52.59
+     "line": 23.5,
+     "over": 1.5333333,
+     "under": 2.3,
+     "p_over": 0.6,
+     "two_sided": true,
+     "expected": 24.73
+    },
+    {
+     "book": "Paddy Power",
+     "line": 24.5,
+     "over": 1.7272727,
+     "under": 2.0,
+     "p_over": 0.5366,
+     "two_sided": true,
+     "expected": 24.94
+    },
+    {
+     "book": "Paddy Power",
+     "line": 25.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 24.95
+    },
+    {
+     "book": "QuinnBet",
+     "line": 24.5,
+     "over": 1.76,
+     "under": 2.0,
+     "p_over": 0.5319,
+     "two_sided": true,
+     "expected": 24.89
     },
     {
      "book": "Sky Bet",
-     "line": 54.5,
-     "over": 2.7,
-     "under": null,
-     "p_over": 0.3544,
-     "two_sided": false,
-     "expected": 52.59
+     "line": 23.5,
+     "over": 1.5333333,
+     "under": 2.3,
+     "p_over": 0.6,
+     "two_sided": true,
+     "expected": 24.73
     },
+    {
+     "book": "Sky Bet",
+     "line": 24.5,
+     "over": 1.7272727,
+     "under": 1.9090909,
+     "p_over": 0.525,
+     "two_sided": true,
+     "expected": 24.8
+    },
+    {
+     "book": "Sky Bet",
+     "line": 25.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 24.95
+    },
+    {
+     "book": "bet365",
+     "line": 24.5,
+     "over": 1.769,
+     "under": 2.0,
+     "p_over": 0.5306,
+     "two_sided": true,
+     "expected": 24.87
+    },
+    {
+     "book": "bet365 US",
+     "line": 24.5,
+     "over": 1.769,
+     "under": 2.0,
+     "p_over": 0.5306,
+     "two_sided": true,
+     "expected": 24.87
+    }
+   ],
+   "line": 24.5,
+   "us_books": 4,
+   "quality": "two-sided",
+   "expected_wins": 24.87,
+   "books": 9
+  },
+  "NYK": {
+   "page": "https://www.oddschecker.com/us/basketball/nba/new-york-knicks/regular-season-wins",
+   "sigma": 4.9,
+   "quotes": [
+    {
+     "book": "Betfair Sportsbook",
+     "line": 49.5,
+     "over": 1.5714285,
+     "under": 2.1,
+     "p_over": 0.572,
+     "two_sided": true,
+     "expected": 50.39
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 50.5,
+     "over": 1.8,
+     "under": 1.8333334,
+     "p_over": 0.5046,
+     "two_sided": true,
+     "expected": 50.56
+    },
+    {
+     "book": "Paddy Power",
+     "line": 49.5,
+     "over": 1.5714285,
+     "under": 2.1,
+     "p_over": 0.572,
+     "two_sided": true,
+     "expected": 50.39
+    },
+    {
+     "book": "Paddy Power",
+     "line": 50.5,
+     "over": 1.8,
+     "under": 1.8333334,
+     "p_over": 0.5046,
+     "two_sided": true,
+     "expected": 50.56
+    },
+    {
+     "book": "Sky Bet",
+     "line": 49.5,
+     "over": 1.5714285,
+     "under": 2.1,
+     "p_over": 0.572,
+     "two_sided": true,
+     "expected": 50.39
+    },
+    {
+     "book": "Sky Bet",
+     "line": 50.5,
+     "over": 1.8,
+     "under": 1.8333334,
+     "p_over": 0.5046,
+     "two_sided": true,
+     "expected": 50.56
+    },
+    {
+     "book": "bet365",
+     "line": 50.5,
+     "over": 1.869,
+     "under": 1.952,
+     "p_over": 0.5109,
+     "two_sided": true,
+     "expected": 50.63
+    }
+   ],
+   "line": 50.5,
+   "us_books": 0,
+   "quality": "two-sided",
+   "expected_wins": 50.56,
+   "books": 4
+  },
+  "OKC": {
+   "page": "https://www.oddschecker.com/us/basketball/nba/oklahoma-city-thunder/regular-season-wins",
+   "sigma": 4.9,
+   "quotes": [
     {
      "book": "bet365",
      "line": 61.5,
@@ -2106,301 +1908,202 @@
      "under": null,
      "p_over": 0.5409,
      "two_sided": false,
-     "expected": 62.03
+     "expected": 62.0
     }
    ],
-   "line": 54.5,
+   "line": 61.5,
    "us_books": 0,
    "quality": "one-sided (assumed margin)",
-   "expected_wins": 52.59,
-   "books": 4
+   "expected_wins": 62.0,
+   "books": 1
   },
   "ORL": {
    "page": "https://www.oddschecker.com/us/basketball/nba/orlando-magic/regular-season-wins",
-   "sigma": 5.18,
+   "sigma": 5.01,
    "quotes": [
     {
      "book": "Betfair Sportsbook",
-     "line": 40.5,
+     "line": 42.5,
      "over": 1.8,
      "under": 1.8333334,
      "p_over": 0.5046,
      "two_sided": true,
-     "expected": 40.56
+     "expected": 42.56
     },
     {
      "book": "Betfair Sportsbook",
-     "line": 42.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
-     "two_sided": true,
-     "expected": 41.19
-    },
-    {
-     "book": "Paddy Power",
-     "line": 40.5,
-     "over": 1.7272727,
-     "under": 1.9090909,
-     "p_over": 0.525,
-     "two_sided": true,
-     "expected": 40.82
-    },
-    {
-     "book": "Paddy Power",
-     "line": 42.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
-     "two_sided": true,
-     "expected": 41.19
-    },
-    {
-     "book": "QuinnBet",
      "line": 43.5,
-     "over": 1.87,
-     "under": 1.95,
-     "p_over": 0.5105,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
      "two_sided": true,
-     "expected": 43.64
+     "expected": 42.93
     },
     {
-     "book": "Sky Bet",
+     "book": "Paddy Power",
      "line": 40.5,
+     "over": 1.5333333,
+     "under": 2.5,
+     "p_over": 0.6198,
+     "two_sided": true,
+     "expected": 42.03
+    },
+    {
+     "book": "Paddy Power",
+     "line": 42.5,
      "over": 1.8,
      "under": 1.8333334,
      "p_over": 0.5046,
      "two_sided": true,
-     "expected": 40.56
+     "expected": 42.56
+    },
+    {
+     "book": "Paddy Power",
+     "line": 43.5,
+     "over": 2.0,
+     "under": 1.6666666,
+     "p_over": 0.4545,
+     "two_sided": true,
+     "expected": 42.93
+    },
+    {
+     "book": "QuinnBet",
+     "line": 42.5,
+     "over": 1.83,
+     "under": 1.91,
+     "p_over": 0.5107,
+     "two_sided": true,
+     "expected": 42.63
     },
     {
      "book": "Sky Bet",
      "line": 42.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
+     "over": 1.8,
+     "under": 1.6666666,
+     "p_over": 0.4808,
      "two_sided": true,
-     "expected": 41.19
+     "expected": 42.26
+    },
+    {
+     "book": "Sky Bet",
+     "line": 43.5,
+     "over": 2.25,
+     "under": 1.6666666,
+     "p_over": 0.4255,
+     "two_sided": true,
+     "expected": 42.56
+    },
+    {
+     "book": "bet365",
+     "line": 42.5,
+     "over": 1.869,
+     "under": 1.952,
+     "p_over": 0.5109,
+     "two_sided": true,
+     "expected": 42.64
     }
    ],
    "line": 42.5,
    "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 41.19,
-   "books": 4
+   "expected_wins": 42.56,
+   "books": 5
   },
   "PHI": {
    "page": "https://www.oddschecker.com/us/basketball/nba/philadelphia-76ers/regular-season-wins",
-   "sigma": 5.12,
+   "sigma": 4.79,
    "quotes": [
     {
      "book": "Betfair Sportsbook",
-     "line": 51.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
-     "two_sided": true,
-     "expected": 52.08
-    },
-    {
-     "book": "Betfair Sportsbook",
      "line": 52.5,
-     "over": 1.8333334,
-     "under": 1.8,
-     "p_over": 0.4954,
+     "over": 1.6153846,
+     "under": 2.1,
+     "p_over": 0.5652,
      "two_sided": true,
-     "expected": 52.44
-    },
-    {
-     "book": "Paddy Power",
-     "line": 51.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
-     "two_sided": true,
-     "expected": 52.08
+     "expected": 53.29
     },
     {
      "book": "Paddy Power",
      "line": 52.5,
-     "over": 1.8333334,
-     "under": 1.8,
-     "p_over": 0.4954,
+     "over": 1.6153846,
+     "under": 2.1,
+     "p_over": 0.5652,
      "two_sided": true,
-     "expected": 52.44
-    },
-    {
-     "book": "Sky Bet",
-     "line": 51.5,
-     "over": 1.6666666,
-     "under": 2.0,
-     "p_over": 0.5455,
-     "two_sided": true,
-     "expected": 52.08
+     "expected": 53.29
     },
     {
      "book": "Sky Bet",
      "line": 52.5,
-     "over": 1.8333334,
-     "under": 1.8,
-     "p_over": 0.4954,
+     "over": 1.6153846,
+     "under": 2.1,
+     "p_over": 0.5652,
      "two_sided": true,
-     "expected": 52.44
+     "expected": 53.29
     }
    ],
-   "line": 52.0,
+   "line": 52.5,
    "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 52.26,
+   "expected_wins": 53.29,
    "books": 3
   },
   "PHO": {
    "page": "https://www.oddschecker.com/us/basketball/nba/phoenix-suns/regular-season-wins",
-   "sigma": 5.23,
+   "sigma": 4.9,
    "quotes": [
     {
-     "book": "BetMGM",
-     "line": 38.5,
-     "over": 2.0,
-     "under": 1.83,
-     "p_over": 0.4778,
+     "book": "Betfair Sportsbook",
+     "line": 35.5,
+     "over": 1.6153846,
+     "under": 2.2,
+     "p_over": 0.5766,
      "two_sided": true,
-     "expected": 38.21
-    },
-    {
-     "book": "BetRivers",
-     "line": 38.5,
-     "over": 1.95,
-     "under": 1.8,
-     "p_over": 0.48,
-     "two_sided": true,
-     "expected": 38.24
+     "expected": 36.45
     },
     {
      "book": "Betfair Sportsbook",
      "line": 37.5,
+     "over": 2.1,
+     "under": 1.6153846,
+     "p_over": 0.4348,
+     "two_sided": true,
+     "expected": 36.7
+    },
+    {
+     "book": "Paddy Power",
+     "line": 35.5,
      "over": 1.6153846,
      "under": 2.1,
      "p_over": 0.5652,
      "two_sided": true,
-     "expected": 38.36
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 38.5,
-     "over": 1.8,
-     "under": 1.8333334,
-     "p_over": 0.5046,
-     "two_sided": true,
-     "expected": 38.56
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 39.5,
-     "over": 2.0,
-     "under": 1.6666666,
-     "p_over": 0.4545,
-     "two_sided": true,
-     "expected": 38.9
-    },
-    {
-     "book": "Borgata",
-     "line": 38.5,
-     "over": 2.0,
-     "under": 1.83,
-     "p_over": 0.4778,
-     "two_sided": true,
-     "expected": 38.21
-    },
-    {
-     "book": "Caesars",
-     "line": 38.5,
-     "over": 1.95,
-     "under": 1.87,
-     "p_over": 0.4895,
-     "two_sided": true,
-     "expected": 38.36
+     "expected": 36.3
     },
     {
      "book": "Paddy Power",
      "line": 37.5,
+     "over": 2.1,
+     "under": 1.6153846,
+     "p_over": 0.4348,
+     "two_sided": true,
+     "expected": 36.7
+    },
+    {
+     "book": "Sky Bet",
+     "line": 35.5,
      "over": 1.6153846,
      "under": 2.1,
      "p_over": 0.5652,
      "two_sided": true,
-     "expected": 38.36
-    },
-    {
-     "book": "Paddy Power",
-     "line": 38.5,
-     "over": 1.8,
-     "under": 1.8333334,
-     "p_over": 0.5046,
-     "two_sided": true,
-     "expected": 38.56
-    },
-    {
-     "book": "Paddy Power",
-     "line": 39.5,
-     "over": 2.0,
-     "under": 1.6666666,
-     "p_over": 0.4545,
-     "two_sided": true,
-     "expected": 38.9
-    },
-    {
-     "book": "QuinnBet",
-     "line": 38.5,
-     "over": 2.0,
-     "under": 1.83,
-     "p_over": 0.4778,
-     "two_sided": true,
-     "expected": 38.21
-    },
-    {
-     "book": "QuinnBet",
-     "line": 40.5,
-     "over": 2.0,
-     "under": 1.83,
-     "p_over": 0.4778,
-     "two_sided": true,
-     "expected": 40.21
+     "expected": 36.3
     },
     {
      "book": "Sky Bet",
      "line": 37.5,
-     "over": 1.6153846,
-     "under": 2.1,
-     "p_over": 0.5652,
+     "over": 2.1,
+     "under": 1.6153846,
+     "p_over": 0.4348,
      "two_sided": true,
-     "expected": 38.36
-    },
-    {
-     "book": "Sky Bet",
-     "line": 38.5,
-     "over": 1.8,
-     "under": 1.8333334,
-     "p_over": 0.5046,
-     "two_sided": true,
-     "expected": 38.56
-    },
-    {
-     "book": "Sky Bet",
-     "line": 39.5,
-     "over": 2.0,
-     "under": 1.6666666,
-     "p_over": 0.4545,
-     "two_sided": true,
-     "expected": 38.9
-    },
-    {
-     "book": "bet365",
-     "line": 37.5,
-     "over": 1.769,
-     "under": 2.0,
-     "p_over": 0.5306,
-     "two_sided": true,
-     "expected": 37.9
+     "expected": 36.7
     },
     {
      "book": "bet365",
@@ -2409,28 +2112,46 @@
      "under": 2.0,
      "p_over": 0.5306,
      "two_sided": true,
-     "expected": 38.9
-    },
-    {
-     "book": "bet365 US",
-     "line": 37.5,
-     "over": 1.769,
-     "under": 2.0,
-     "p_over": 0.5306,
-     "two_sided": true,
-     "expected": 37.9
+     "expected": 38.88
     }
    ],
-   "line": 38.5,
-   "us_books": 5,
+   "line": 37.5,
+   "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 38.36,
-   "books": 10
+   "expected_wins": 36.7,
+   "books": 4
   },
   "POR": {
    "page": "https://www.oddschecker.com/us/basketball/nba/portland-trail-blazers/regular-season-wins",
-   "sigma": 5.18,
+   "sigma": 4.84,
    "quotes": [
+    {
+     "book": "Betfair Sportsbook",
+     "line": 48.5,
+     "over": 1.5714285,
+     "under": 2.2,
+     "p_over": 0.5833,
+     "two_sided": true,
+     "expected": 49.52
+    },
+    {
+     "book": "Paddy Power",
+     "line": 48.5,
+     "over": 1.5714285,
+     "under": 2.2,
+     "p_over": 0.5833,
+     "two_sided": true,
+     "expected": 49.52
+    },
+    {
+     "book": "Sky Bet",
+     "line": 48.5,
+     "over": 1.5714285,
+     "under": 2.2,
+     "p_over": 0.5833,
+     "two_sided": true,
+     "expected": 49.52
+    },
     {
      "book": "bet365",
      "line": 42.5,
@@ -2441,79 +2162,16 @@
      "expected": 42.5
     }
    ],
-   "line": 42.5,
+   "line": 48.5,
    "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 42.5,
-   "books": 1
+   "expected_wins": 49.52,
+   "books": 4
   },
   "SAC": {
    "page": "https://www.oddschecker.com/us/basketball/nba/sacramento-kings/regular-season-wins",
-   "sigma": 5.18,
+   "sigma": 4.96,
    "quotes": [
-    {
-     "book": "Betfair Sportsbook",
-     "line": 17.5,
-     "over": 1.9090909,
-     "under": 1.7272727,
-     "p_over": 0.475,
-     "two_sided": true,
-     "expected": 17.18
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 18.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
-     "two_sided": true,
-     "expected": 17.19
-    },
-    {
-     "book": "Paddy Power",
-     "line": 17.5,
-     "over": 1.9090909,
-     "under": 1.7272727,
-     "p_over": 0.475,
-     "two_sided": true,
-     "expected": 17.18
-    },
-    {
-     "book": "Paddy Power",
-     "line": 18.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
-     "two_sided": true,
-     "expected": 17.19
-    },
-    {
-     "book": "QuinnBet",
-     "line": 20.5,
-     "over": 1.91,
-     "under": 1.87,
-     "p_over": 0.4947,
-     "two_sided": true,
-     "expected": 20.43
-    },
-    {
-     "book": "Sky Bet",
-     "line": 17.5,
-     "over": 1.9090909,
-     "under": 1.7272727,
-     "p_over": 0.475,
-     "two_sided": true,
-     "expected": 17.18
-    },
-    {
-     "book": "Sky Bet",
-     "line": 18.5,
-     "over": 2.3,
-     "under": 1.5333333,
-     "p_over": 0.4,
-     "two_sided": true,
-     "expected": 17.19
-    },
     {
      "book": "bet365",
      "line": 21.5,
@@ -2521,54 +2179,36 @@
      "under": 1.869,
      "p_over": 0.4891,
      "two_sided": true,
-     "expected": 21.36
+     "expected": 21.37
     }
    ],
-   "line": 18.5,
+   "line": 21.5,
    "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 17.19,
-   "books": 5
+   "expected_wins": 21.37,
+   "books": 1
   },
   "SAS": {
    "page": "https://www.oddschecker.com/us/basketball/nba/san-antonio-spurs/regular-season-wins",
-   "sigma": 5.12,
+   "sigma": 4.79,
    "quotes": [
-    {
-     "book": "10bet",
-     "line": 60.5,
-     "over": 1.833,
-     "under": null,
-     "p_over": 0.5221,
-     "two_sided": false,
-     "expected": 60.78
-    },
     {
      "book": "BetMGM",
      "line": 60.5,
-     "over": 1.83,
+     "over": 1.77,
      "under": null,
-     "p_over": 0.5229,
+     "p_over": 0.5406,
      "two_sided": false,
-     "expected": 60.79
+     "expected": 60.99
     },
     {
      "book": "BetRivers",
      "line": 60.5,
-     "over": 1.83,
+     "over": 1.72,
      "under": null,
-     "p_over": 0.5229,
+     "p_over": 0.5564,
      "two_sided": false,
-     "expected": 60.79
-    },
-    {
-     "book": "Betfair Sportsbook",
-     "line": 58.5,
-     "over": null,
-     "under": 2.875,
-     "p_over": 0.6672,
-     "two_sided": false,
-     "expected": 60.71
+     "expected": 61.18
     },
     {
      "book": "Betfair Sportsbook",
@@ -2577,7 +2217,7 @@
      "under": 2.4,
      "p_over": 0.6013,
      "two_sided": false,
-     "expected": 60.81
+     "expected": 60.73
     },
     {
      "book": "Betfair Sportsbook",
@@ -2586,43 +2226,25 @@
      "under": null,
      "p_over": 0.5742,
      "two_sided": false,
-     "expected": 61.46
+     "expected": 61.39
     },
     {
      "book": "Betfair Sportsbook",
      "line": 61.5,
-     "over": 1.8333334,
+     "over": 1.9090909,
      "under": null,
-     "p_over": 0.522,
+     "p_over": 0.5013,
      "two_sided": false,
-     "expected": 61.78
+     "expected": 61.52
     },
     {
      "book": "Borgata",
      "line": 60.5,
-     "over": 1.83,
+     "over": 1.77,
      "under": null,
-     "p_over": 0.5229,
+     "p_over": 0.5406,
      "two_sided": false,
-     "expected": 60.79
-    },
-    {
-     "book": "Caesars",
-     "line": 60.5,
-     "over": 1.8,
-     "under": null,
-     "p_over": 0.5316,
-     "two_sided": false,
-     "expected": 60.91
-    },
-    {
-     "book": "Paddy Power",
-     "line": 58.5,
-     "over": null,
-     "under": 2.875,
-     "p_over": 0.6672,
-     "two_sided": false,
-     "expected": 60.71
+     "expected": 60.99
     },
     {
      "book": "Paddy Power",
@@ -2631,7 +2253,7 @@
      "under": 2.4,
      "p_over": 0.6013,
      "two_sided": false,
-     "expected": 60.81
+     "expected": 60.73
     },
     {
      "book": "Paddy Power",
@@ -2640,34 +2262,25 @@
      "under": null,
      "p_over": 0.5742,
      "two_sided": false,
-     "expected": 61.46
+     "expected": 61.39
     },
     {
      "book": "Paddy Power",
      "line": 61.5,
-     "over": 1.8333334,
+     "over": 1.9090909,
      "under": null,
-     "p_over": 0.522,
+     "p_over": 0.5013,
      "two_sided": false,
-     "expected": 61.78
+     "expected": 61.52
     },
     {
      "book": "QuinnBet",
      "line": 60.5,
-     "over": 1.83,
+     "over": 1.72,
      "under": null,
-     "p_over": 0.5229,
+     "p_over": 0.5564,
      "two_sided": false,
-     "expected": 60.79
-    },
-    {
-     "book": "Sky Bet",
-     "line": 58.5,
-     "over": null,
-     "under": 2.875,
-     "p_over": 0.6672,
-     "two_sided": false,
-     "expected": 60.71
+     "expected": 61.18
     },
     {
      "book": "Sky Bet",
@@ -2676,7 +2289,7 @@
      "under": 2.4,
      "p_over": 0.6013,
      "two_sided": false,
-     "expected": 60.81
+     "expected": 60.73
     },
     {
      "book": "Sky Bet",
@@ -2685,148 +2298,148 @@
      "under": null,
      "p_over": 0.5742,
      "two_sided": false,
-     "expected": 61.46
+     "expected": 61.39
     },
     {
      "book": "Sky Bet",
      "line": 61.5,
-     "over": 1.8333334,
+     "over": 1.9090909,
      "under": null,
-     "p_over": 0.522,
+     "p_over": 0.5013,
      "two_sided": false,
-     "expected": 61.78
+     "expected": 61.52
     },
     {
      "book": "bet365",
-     "line": 60.5,
-     "over": 1.869,
+     "line": 61.5,
+     "over": 2.0,
      "under": null,
-     "p_over": 0.512,
+     "p_over": 0.4785,
      "two_sided": false,
-     "expected": 60.65
+     "expected": 61.24
     },
     {
      "book": "bet365 US",
-     "line": 60.5,
-     "over": 1.869,
+     "line": 61.5,
+     "over": 2.0,
      "under": null,
-     "p_over": 0.512,
+     "p_over": 0.4785,
      "two_sided": false,
-     "expected": 60.65
+     "expected": 61.24
     }
    ],
    "line": 60.5,
-   "us_books": 5,
+   "us_books": 4,
    "quality": "one-sided (assumed margin)",
-   "expected_wins": 60.8,
-   "books": 11
+   "expected_wins": 61.24,
+   "books": 9
   },
   "TOR": {
    "page": "https://www.oddschecker.com/us/basketball/nba/toronto-raptors/regular-season-wins",
-   "sigma": 5.18,
+   "sigma": 4.96,
    "quotes": [
     {
      "book": "Betfair Sportsbook",
      "line": 45.5,
-     "over": 2.7,
+     "over": 2.4,
      "under": null,
-     "p_over": 0.3544,
+     "p_over": 0.3987,
      "two_sided": false,
-     "expected": 43.57
+     "expected": 44.23
+    },
+    {
+     "book": "Betfair Sportsbook",
+     "line": 46.5,
+     "over": 2.875,
+     "under": null,
+     "p_over": 0.3328,
+     "two_sided": false,
+     "expected": 44.36
     },
     {
      "book": "Paddy Power",
      "line": 45.5,
-     "over": 2.7,
+     "over": 2.4,
      "under": null,
-     "p_over": 0.3544,
+     "p_over": 0.3987,
      "two_sided": false,
-     "expected": 43.57
+     "expected": 44.23
+    },
+    {
+     "book": "Paddy Power",
+     "line": 46.5,
+     "over": 2.875,
+     "under": null,
+     "p_over": 0.3328,
+     "two_sided": false,
+     "expected": 44.36
     },
     {
      "book": "Sky Bet",
      "line": 45.5,
-     "over": 2.7,
+     "over": 2.4,
      "under": null,
-     "p_over": 0.3544,
+     "p_over": 0.3987,
      "two_sided": false,
-     "expected": 43.57
+     "expected": 44.23
+    },
+    {
+     "book": "Sky Bet",
+     "line": 46.5,
+     "over": 2.875,
+     "under": null,
+     "p_over": 0.3328,
+     "two_sided": false,
+     "expected": 44.36
     }
    ],
-   "line": 45.5,
+   "line": 46.0,
    "us_books": 0,
    "quality": "one-sided (assumed margin)",
-   "expected_wins": 43.57,
+   "expected_wins": 44.3,
    "books": 3
   },
   "UTA": {
    "page": "https://www.oddschecker.com/us/basketball/nba/utah-jazz/regular-season-wins",
-   "sigma": 5.07,
+   "sigma": 4.79,
    "quotes": [
     {
-     "book": "BetMGM",
+     "book": "Betfair Sportsbook",
      "line": 28.5,
-     "over": 2.1,
-     "under": 1.77,
-     "p_over": 0.4574,
-     "two_sided": true,
-     "expected": 27.96
+     "over": 2.5,
+     "under": null,
+     "p_over": 0.3828,
+     "two_sided": false,
+     "expected": 27.07
     },
     {
-     "book": "BetRivers",
+     "book": "Paddy Power",
      "line": 28.5,
-     "over": 1.87,
-     "under": 1.87,
-     "p_over": 0.5,
-     "two_sided": true,
-     "expected": 28.5
+     "over": 2.5,
+     "under": null,
+     "p_over": 0.3828,
+     "two_sided": false,
+     "expected": 27.07
     },
     {
-     "book": "Borgata",
+     "book": "Sky Bet",
      "line": 28.5,
-     "over": 2.1,
-     "under": 1.77,
-     "p_over": 0.4574,
-     "two_sided": true,
-     "expected": 27.96
-    },
-    {
-     "book": "Caesars",
-     "line": 28.5,
-     "over": 2.05,
-     "under": 1.8,
-     "p_over": 0.4675,
-     "two_sided": true,
-     "expected": 28.09
-    },
-    {
-     "book": "DraftKings",
-     "line": 36.5,
-     "over": 1.95,
-     "under": 1.86,
-     "p_over": 0.4882,
-     "two_sided": true,
-     "expected": 36.35
-    },
-    {
-     "book": "bet365 US",
-     "line": 28.5,
-     "over": 2.1,
-     "under": 1.714,
-     "p_over": 0.4494,
-     "two_sided": true,
-     "expected": 27.86
+     "over": 2.5,
+     "under": null,
+     "p_over": 0.3828,
+     "two_sided": false,
+     "expected": 27.07
     }
    ],
    "line": 28.5,
-   "us_books": 6,
-   "quality": "last quote before suspension",
-   "expected_wins": 28.02,
-   "books": 6
+   "us_books": 0,
+   "quality": "one-sided (assumed margin)",
+   "expected_wins": 27.07,
+   "books": 3
   },
   "WAS": {
    "page": "https://www.oddschecker.com/us/basketball/nba/washington-wizards/regular-season-wins",
-   "sigma": 5.07,
+   "sigma": 4.9,
    "quotes": [
     {
      "book": "bet365",
@@ -2835,13 +2448,13 @@
      "under": 1.769,
      "p_over": 0.4694,
      "two_sided": true,
-     "expected": 35.11
+     "expected": 35.12
     }
    ],
    "line": 35.5,
    "us_books": 0,
    "quality": "two-sided",
-   "expected_wins": 35.11,
+   "expected_wins": 35.12,
    "books": 1
   }
  }
