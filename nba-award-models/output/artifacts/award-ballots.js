@@ -225,17 +225,75 @@
     for (const [key, {name}] of counts) if (!rows.some(row => nameKey(row.name) === key)) rows.push({rank: null, name, points: null});
     const firstPoints = ballots[0]?.[4]?.[0];
     const max = ballots.length && firstPoints ? ballots.length * firstPoints : Math.max(...rows.map(row => row.points || 0));
-    const labels = ['Rank', AWARDS[race.award] === 'Coach of the Year' ? 'Coach' : 'Candidate', 'Points',
-      ballots.length ? 'Share of max points' : 'Points vs winner',
-      ...Array.from({length: slots}, (_, index) => ordinal(index + 1))];
-    const body = rows.map(row => {
-      const name = el('span', match(row.name) && search.value.trim() ? 'hit' : '', row.name);
+    const box = el('div', 'nemo-vbars');
+    for (const row of rows) {
+      const line = el('div');
+      const name = el('span', 'nm' + (match(row.name) && search.value.trim() ? ' hit' : ''), row.name);
       if (nameKey(row.name) === nameKey(race.winner)) name.classList.add('race-winner');
-      const share = row.points == null || !max ? '—' : bar(row.points / max, percent(row.points / max));
-      const slotCells = (counts.get(nameKey(row.name))?.slots || Array(slots).fill(0)).map(count => count || '');
-      return [row.rank ?? '—', name, row.points == null ? '—' : row.points.toLocaleString(), share, ...slotCells];
-    });
-    return table('', labels, body, 'vote-distribution');
+      if (row.rank) name.title = ordinal(row.rank) + ' · ' + (row.points == null || !max ? '' : percent(row.points / max) + ' of max points');
+      const stack = el('span', 'nemo-stack');
+      if (ballots.length) {
+        const slotsFor = counts.get(nameKey(row.name))?.slots || [];
+        slotsFor.forEach((count, index) => {
+          if (!count) return;
+          const seg = el('i', 'p' + Math.min(index, 4), count / ballots.length >= .05 ? String(count) : '');
+          seg.style.width = (100 * count / ballots.length) + '%';
+          seg.title = count + ' ' + ordinal(index + 1) + '-place vote' + (count === 1 ? '' : 's');
+          stack.append(seg);
+        });
+      } else if (row.points != null && max) {
+        const seg = el('i', 'p0', '');
+        seg.style.width = (100 * row.points / max) + '%';
+        stack.append(seg);
+      }
+      line.append(name, stack, el('span', 'pts', row.points == null ? '—' : row.points.toLocaleString()));
+      box.append(line);
+    }
+    return box;
+  }
+
+  function placeLegend(race) {
+    const slots = Math.max(0, ...race.ballots.map(ballot => ballot[3].length));
+    const legend = el('div', 'nemo-legend nemo-vleg');
+    for (let index = 0; index < Math.min(slots, 5); index++) {
+      const item = el('span');
+      item.append(el('i', 'p' + index), document.createTextNode(ordinal(index + 1)));
+      legend.append(item);
+    }
+    return legend;
+  }
+
+  function dissenters(race) {
+    return race.ballots.filter(([, voter, , picks]) => !fanVote(voter) && picks.length && nameKey(picks[0]) !== nameKey(race.winner));
+  }
+
+  function dissentLine(race) {
+    const list = dissenters(race);
+    if (!list.length) return el('p', 'nemo-dis', 'Unanimous: every first-place vote went to ' + race.winner + '.');
+    const by = new Map();
+    for (const [, , , picks] of list) by.set(picks[0], (by.get(picks[0]) || 0) + 1);
+    const line = el('p', 'nemo-dis');
+    line.append(el('b', '', list.length + ' first-place vote' + (list.length === 1 ? '' : 's')), document.createTextNode(' went elsewhere: '
+      + [...by].sort((a, b) => b[1] - a[1]).map(([name, count]) => name + ' ' + count).join(', ')));
+    return line;
+  }
+
+  function dissentCard(race) {
+    const list = dissenters(race);
+    const card = el('section', 'vote-race nemo-dissent');
+    const head = el('div', 'vote-race-head');
+    const title = el('div');
+    title.append(el('p', 'eyebrow', list.length + ' voter' + (list.length === 1 ? '' : 's')), el('h2', '', 'Broke from the pack'));
+    head.append(title);
+    card.append(head, el('p', 'text-small', list.length ? 'First-place votes not for ' + race.winner + '.' : 'Every voter put ' + race.winner + ' first.'));
+    for (const [id, voter, outlet, picks] of list) {
+      const row = el('div', 'row');
+      const who = el('div');
+      who.append(link(voter, 'voters', id), el('small', '', outlet || ''));
+      row.append(who, el('span', 'pk', picks[0]));
+      card.append(row);
+    }
+    return card;
   }
 
   function ballotTable(race) {
@@ -276,7 +334,9 @@
       if (race.ballots.length && race.points_match === false) {
         card.append(el('p', 'text-small flag-note', 'Archived ballots differ slightly from the published totals for this race.'));
       }
+      if (race.ballots.length) card.append(placeLegend(race));
       card.append(distribution(race));
+      if (race.ballots.length) card.append(dissentLine(race));
       if (race.ballots.length) {
         const details = el('details', 'race-ballots');
         details.append(el('summary', '', 'Individual ballots (' + race.ballots.length + ')'));
@@ -288,7 +348,11 @@
       grid.append(card);
     }
     if (!selected.length) grid.append(el('p', 'na', 'No races for this award in ' + dash(year) + '.'));
-    content.append(grid);
+    if (selected.length === 1 && selected[0].ballots.length) {
+      const split = el('div', 'vote-split');
+      split.append(grid, dissentCard(selected[0]));
+      content.append(split);
+    } else content.append(grid);
   }
 
   /* ---------- leaderboards ---------- */
