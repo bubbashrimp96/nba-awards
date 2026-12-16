@@ -6,7 +6,7 @@
   const awardBar = page.querySelector('.voting-awards');
   const seasonBar = page.querySelector('.voting-seasons');
   const form = page.querySelector('form');
-  const { search, minimum } = form.elements;
+  const { search, minimum, lastVoted, minSeasons } = form.elements;
   const AWARDS = {MVP: 'Most Valuable Player', ROY: 'Rookie of the Year', DPOY: 'Defensive Player of the Year',
     MIP: 'Most Improved Player', SMOY: 'Sixth Man of the Year', CPOY: 'Clutch Player of the Year', COY: 'Coach of the Year'};
   const TABS = [['seasons', 'By season'], ['voters', 'Voters'], ['publications', 'Publications'], ['tendencies', 'Tendencies']];
@@ -50,6 +50,7 @@
     sort: {voters: ['difference', -1], publications: ['difference', -1]}};
   let candidates, candidateRequest;
   let races, ballotSeasons = [], allSeasons = [];
+  let careers = {voters: new Map(), publications: new Map()};
   let stopChart = () => {};
 
   function match(value) {
@@ -204,6 +205,9 @@
     }
     const summary = state.tab !== 'seasons';
     minimum.closest('label').hidden = !summary || !!state.id;
+    const career = state.tab === 'voters' || state.tab === 'publications';
+    lastVoted.closest('label').hidden = !career || !!state.id;
+    minSeasons.closest('label').hidden = !career || !!state.id;
     search.placeholder = state.tab === 'seasons' ? 'Find a player, voter or publication'
       : state.tab === 'publications' ? 'Find a publication' : 'Find a voter or publication';
     if (state.tab === 'tendencies') minimum.closest('label').hidden = false;
@@ -360,12 +364,21 @@
     const key = byOutlet ? 'publications' : 'voters';
     const groups = summarize(subset, byOutlet);
     const minBallots = Number(minimum.value) || 1;
+    for (const group of groups) {
+      const career = [...(careers[key].get(group.id) || group.seasons)].sort();
+      group.lastSeason = career.at(-1) || null;
+      group.seasonCount = career.length;
+    }
+    const since = lastVoted.value, minCount = Number(minSeasons.value) || 1;
     const shown = groups.filter(group => group.ballots >= minBallots
+      && (!since || (group.lastSeason && group.lastSeason >= since)) && group.seasonCount >= minCount
       && (match(group.label) || (!byOutlet && [...group.peers].some(match))));
     const columns = [
       ['label', byOutlet ? 'Publication' : 'Voter', group => link(group.label, key, group.id)],
       ['peers', byOutlet ? 'Voters' : 'Publication', group => byOutlet ? group.peers.size : [...group.peers].join(', ') || '—'],
       ['ballots', 'Ballots', group => group.ballots],
+      ['lastSeason', 'Last voted', group => group.lastSeason ? dash(group.lastSeason) : '—'],
+      ['seasonCount', 'Seasons voted', group => group.seasonCount],
       ['winRate', 'Picked winner', group => bar(group.winRate, rate(group.wins, group.ballots))],
       ['panelRate', 'Panel', group => percent(group.panelRate)],
       ['difference', 'Vs panel', group => signed(group.difference, gap(group.difference))],
@@ -418,7 +431,7 @@
       });
     });
     wrapper.append(grid);
-    if (!shown.length) wrapper.append(el('p', 'na', 'Nothing matches these filters. Try a lower minimum.'));
+    if (!shown.length) wrapper.append(el('p', 'na', 'Nothing matches these filters. Try a lower minimum or an earlier last season.'));
     return {wrapper, count: shown.length, total: groups.length};
   }
 
@@ -974,6 +987,16 @@
         races = data;
         allSeasons = [...new Set(races.map(race => race.season))].sort().reverse();
         ballotSeasons = [...new Set(races.filter(race => race.ballots.length).map(race => race.season))].sort().reverse();
+        // Career span across every award and season in the archive, independent of the award/season filters.
+        for (const race of races) for (const [id, voter, outlet, picks] of race.ballots) {
+          if (fanVote(voter) || !picks.length) continue;
+          for (const [map, key] of [[careers.voters, id], [careers.publications, outlet]]) {
+            if (!key) continue;
+            if (!map.has(key)) map.set(key, new Set());
+            map.get(key).add(race.season);
+          }
+        }
+        lastVoted.replaceChildren(new Option('Any season', ''), ...ballotSeasons.map(year => new Option('In ' + dash(year) + ' or later', year)));
       }).catch(() => {
         status.textContent = 'The ballot archive could not be loaded. Open the app through its local server and reload.';
         request = null;

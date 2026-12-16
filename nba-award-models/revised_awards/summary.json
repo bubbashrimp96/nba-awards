@@ -37,9 +37,9 @@
   },
   "SMOY": {
     "seasons": 26,
-    "correct": 17,
-    "top3": 25,
-    "mean_log_loss": 0.8715395647247328,
+    "correct": 19,
+    "top3": 26,
+    "mean_log_loss": 0.8702124028249419,
     "baseline_correct": 14,
     "baseline_top3": 20,
     "baseline_log_loss": 1.524565880551696

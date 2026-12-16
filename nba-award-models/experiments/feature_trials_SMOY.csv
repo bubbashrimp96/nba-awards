@@ -1,0 +1,3 @@
+trial,top1,top3,log_loss,median_ll,top1_2011,ll_2011
+live (seed),18/26,26/26,0.776,0.685,12/16,0.685
+team wins instead of seed,20/26,26/26,0.767,0.502,14/16,0.645

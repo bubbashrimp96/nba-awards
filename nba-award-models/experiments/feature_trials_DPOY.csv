@@ -1,0 +1,7 @@
+trial,top1,top3,log_loss,median_ll,top1_2011,ll_2011
+live,17/26,18/26,1.576,0.961,10/16,1.546
++ on/off,17/26,18/26,1.607,0.998,10/16,1.556
++ position-relative BLK/STL,14/26,18/26,1.612,1.135,10/16,1.547
++ position-relative all,16/26,18/26,1.599,1.046,10/16,1.542
++ guard/centre flags,17/26,18/26,1.583,0.858,10/16,1.549
++ on/off + position-relative BLK/STL,13/26,18/26,1.637,1.163,10/16,1.556

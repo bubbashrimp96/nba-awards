@@ -8,6 +8,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 import argparse, json, re, sys
 import numpy as np
+import injury_risk  # before current_season.install(): keeps the unpatched CSV reader for injury history
 
 ROOT = Path(__file__).resolve().parent
 PAGE = ROOT / 'output/artifacts/nba-award-models-browser.html'
@@ -15,6 +16,9 @@ OUTPUT = ROOT / 'output/artifacts/projections.json'
 TOP = 5
 MARKET_TOP = 10
 MIN_PPG = {'MIP': 13.0, 'SMOY': 11.5}
+# MIP is a breakout award: no winner since 1986 had been an All-Star, and none had a quality (mean PPG/BPM
+# percentile) above 0.894 in either of the two seasons before. Players already at 0.95+ are out of the pool.
+MIP_MAX_PRIOR_QUALITY = 0.95
 
 
 DISPLAY_SWAP = {'availability_exponential': 'games_below_threshold', 'ppg_rank_exponential': 'ppg_rank', 'ws48_rank_exponential': 'ws48_rank',
@@ -48,9 +52,12 @@ def number(value):
     return value if np.isfinite(value) else None
 
 
-def top_rows(frame, scores, columns, name_column='Player Name', extra=None):
+def top_rows(frame, scores, columns, name_column='Player Name', extra=None, shares=None):
     from scipy.special import softmax
-    shares = softmax(scores)
+    if shares is None:
+        shares = softmax(scores)
+    else:
+        scores = shares  # rank by the simulated share
     order = np.argsort(-scores, kind='stable')[:TOP]
     rows = []
     for rank, index in enumerate(order, 1):
@@ -80,6 +87,7 @@ def player_awards(year, stats):
     from revised_award_core import load_namespace, features_for
     models = json.loads((ROOT / 'revised_awards/models.json').read_text())
     result = {}
+    availability = None
     for award in ('MVP', 'ROY', 'DPOY', 'MIP', 'SMOY'):
         model = models[award]
         ns = load_namespace(award)
@@ -98,20 +106,51 @@ def player_awards(year, stats):
             if frame.empty:
                 result[award] = dict(error=f'No {award} candidates averaging at least {MIN_PPG[award]:g} PPG yet')
                 continue
+        if award == 'MIP':
+            from revised_award_core import player_quality
+            quality = player_quality().sort_values(['PlayerID', 'year'])
+            quality['quality_2_back'] = quality.groupby('PlayerID').quality.shift(2)
+            back = quality[quality.year == year].set_index('PlayerID').quality_2_back
+            established = np.fmax(frame.quality_prior.to_numpy(float), frame.PlayerID.map(back).to_numpy(float))
+            keep = ~(established >= MIP_MAX_PRIOR_QUALITY)
+            excluded = frame.loc[~keep, 'Player Name'].tolist()
+            frame, scores = frame.loc[keep].copy(), scores[keep]
+        if availability is None:
+            availability = injury_risk.Availability(year, stats)
+        shares = None
+        if award in injury_risk.RULE_AWARDS:
+            import current_season
+            from revised_award_core import availability_curve
+            shares, p65 = injury_risk.simulated_shares(award, group, frame, model['coefficients'], columns, availability,
+                                                       set(current_season.SCALED), availability_curve)
+            risk = dict(zip(frame.PlayerID, 1 - p65))
+        else:
+            risk = availability.risk(frame.PlayerID.to_numpy())
         def games(row):
             values=dict(games_to_date=number(played.get(row['PlayerID'])))
+            values['injury_risk']=float(risk[row['PlayerID']])
             if award=='SMOY':values['games_started_to_date']=number(started.get(row['PlayerID']))
             return values
         shown = display_columns(columns)
         if award=='SMOY':shown.insert(shown.index('games_to_date')+1,'games_started_to_date')
-        rows, pool, ranking = top_rows(frame, scores, shown, extra=games)
+        shown.insert(shown.index('games_to_date')+1,'injury_risk')
+        rows, pool, ranking = top_rows(frame, scores, shown, extra=games, shares=shares)
         result[award] = dict(top=rows, pool_size=pool, features=columns, columns=shown, _ranking=ranking)
         if award in MIN_PPG:
             result[award]['eligibility_note'] = f'{"6MOY" if award == "SMOY" else award} eligibility: at least {MIN_PPG[award]:g} PPG this season. Historical comparisons apply the same cutoff using the original prior-season fitted weights.'
+        if award == 'MIP':
+            result[award]['eligibility_note'] += (f' Already-established players are excluded: quality (mean PPG/BPM percentile) of {MIP_MAX_PRIOR_QUALITY:g}+ in either of the two previous seasons'
+                                                  f' (no winner since 1986 was above 0.894). Excluded now: {", ".join(excluded) or "none"}.')
+        if award in injury_risk.RULE_AWARDS:
+            result[award]['injury_note'] = (f'Injury risk = chance of finishing below {injury_risk.RULE_GAMES} games. Shares average {injury_risk.SIMULATIONS:,} simulated rest-of-season availabilities '
+                                            f'(each player\'s last {injury_risk.HISTORY} seasons plus games played so far); a player is ineligible in any simulation below {injury_risk.RULE_GAMES} games.')
+        else:
+            result[award]['injury_note'] = (f'Injury risk = chance of finishing below {injury_risk.RULE_GAMES} games, from each player\'s last {injury_risk.HISTORY} seasons plus games played so far. '
+                                            f'Shown for reference only: {"6MOY" if award == "SMOY" else award} has no games minimum, so it does not change the shares.')
     return result
 
 
-def clutch(year):
+def clutch(year, stats=None):
     import build_clutch
     model = json.loads((ROOT / 'clutch_model/model.json').read_text())
     data = build_clutch.candidates()
@@ -119,10 +158,23 @@ def clutch(year):
     if frame.empty:
         return dict(error='No clutch stats for this season yet — paste them from NBA.com')
     scores = np.einsum('ij,j->i', build_clutch.design(frame), np.array(model['coefficients']))
-    rows, pool, ranking = top_rows(frame, scores, CLUTCH_COLUMNS, name_column='player',
-                          extra=lambda row: dict(clutch_record=f'{int(row.w)}-{int(row.l)}', games_to_date=int(row.gp)))
+    columns = list(CLUTCH_COLUMNS)
+    risk = {}
+    if stats is not None:
+        from fetch_odds import name_key
+        ids = stats.assign(k=stats['Player Name'].map(name_key)).drop_duplicates('k').set_index('k').PlayerID
+        matched = frame.player.map(name_key).map(ids)
+        found = matched.dropna()
+        values = injury_risk.Availability(year, stats).risk(found.to_numpy())
+        risk = {frame.player[i]: float(values[pid]) for i, pid in found.items()}
+        columns.insert(columns.index('gp') + 1, 'injury_risk')
+    rows, pool, ranking = top_rows(frame, scores, columns, name_column='player',
+                          extra=lambda row: dict(clutch_record=f'{int(row.w)}-{int(row.l)}', games_to_date=int(row.gp),
+                                                 **({'injury_risk': risk.get(row.player)} if stats is not None else {})))
     meta = json.loads((ROOT / 'data/clutch/current_meta.json').read_text()) if (ROOT / 'data/clutch/current_meta.json').exists() else {}
-    return dict(top=rows, pool_size=pool, features=model['features'], columns=CLUTCH_COLUMNS, _ranking=ranking, data_as_of=meta.get('pasted_at', 'captured 2026-11-12 from nba.com'))
+    return dict(top=rows, pool_size=pool, features=model['features'], columns=columns, _ranking=ranking, data_as_of=meta.get('pasted_at', 'captured 2026-11-12 from nba.com'),
+                injury_note=(f'Injury risk = chance of finishing below {injury_risk.RULE_GAMES} games (season games, not clutch games), from each player\'s last {injury_risk.HISTORY} seasons plus games played so far. '
+                             'Shown for reference: the clutch model does not apply the 65-game rule to its shares yet.') if stats is not None else None)
 
 
 def coach(year):
@@ -456,8 +508,10 @@ def main(year):
     if team_totals.exists():league_standings['market_fetched_at']=json.loads(team_totals.read_text()).get('fetched_at')
     all_stars=build_allstars(stats,teams,team_names,current_teams)
     awards = player_awards(year, stats)
-    awards['CPOY'] = clutch(year)
+    awards['CPOY'] = clutch(year, stats)
     awards['COY'] = coach(year)
+    import calibration
+    calibration.apply(awards, float(teams.games_to_date.mean()))
     attach_voter_leans(year, awards, stats, teams)
     generated_at = datetime.now(timezone.utc).isoformat(timespec='seconds')
     try:
@@ -481,7 +535,7 @@ def main(year):
                'less any absence entered on this page (team games inside the entered dates on the 2026–27 schedule; the rest at the player’s current participation rate). '
                'Projected team wins = the betting market’s expected final wins from sportsbook over/under win totals (lean priced in); '
                'league and conference positions and seeds rank teams by those wins. '
-               'Scored with each award’s final model fitted on all completed seasons. Shares are model shares within the candidate pool, not calibrated odds.',
+               'Scored with each award’s final model fitted on all completed seasons. Shares are tempered to the in-season backtest (calibration.py) where that improved accuracy at this stage of the season; Clutch POY is uncalibrated.',
         odds=odds, movement=movement, awards=awards, conference_standings=league_standings, all_stars=all_stars,
         injuries=injury_rows(year, stats), players=player_list(stats, year), calendar=team_calendar(year, teams))
     attach_teams(year, awards)

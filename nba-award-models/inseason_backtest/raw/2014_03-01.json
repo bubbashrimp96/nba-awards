@@ -1,0 +1,3105 @@
+[
+ {
+  "season": "2013-14",
+  "year": 2014,
+  "snapshot": "03-01",
+  "cutoff": "2014-03-01",
+  "min_team_games": 55,
+  "mean_team_games": 58.0,
+  "award": "MVP",
+  "predicted": "Kevin Durant",
+  "predicted_share": 0.9035811086245656,
+  "actual": "Kevin Durant",
+  "winner_rank": 1,
+  "winner_share": 0.9035811086245656,
+  "top1": 1,
+  "top3": 1,
+  "winner_in_pool": 1,
+  "log_loss": 0.10138940139682816,
+  "pool": 184,
+  "simulated_65": 0,
+  "shares": [
+   [
+    "Kevin Durant",
+    0.903581
+   ],
+   [
+    "LeBron James",
+    0.0829342
+   ],
+   [
+    "Paul George",
+    0.0064686
+   ],
+   [
+    "Stephen Curry",
+    0.00206213
+   ],
+   [
+    "Damian Lillard",
+    0.00172952
+   ],
+   [
+    "LaMarcus Aldridge",
+    0.00117535
+   ],
+   [
+    "James Harden",
+    0.000773301
+   ],
+   [
+    "Blake Griffin",
+    0.000567353
+   ],
+   [
+    "Goran Dragi\u0107",
+    0.000169615
+   ],
+   [
+    "Kyle Lowry",
+    0.000128775
+   ],
+   [
+    "Kevin Love",
+    0.000117159
+   ],
+   [
+    "Dwight Howard",
+    4.50213e-05
+   ],
+   [
+    "Dirk Nowitzki",
+    4.12626e-05
+   ],
+   [
+    "Lance Stephenson",
+    3.97481e-05
+   ],
+   [
+    "Tony Parker",
+    3.52446e-05
+   ],
+   [
+    "Chris Bosh",
+    3.12131e-05
+   ],
+   [
+    "Serge Ibaka",
+    2.60601e-05
+   ],
+   [
+    "Dwyane Wade",
+    1.62188e-05
+   ],
+   [
+    "Tim Duncan",
+    1.3796e-05
+   ],
+   [
+    "David West",
+    1.24918e-05
+   ],
+   [
+    "John Wall",
+    1.2063e-05
+   ],
+   [
+    "Wesley Matthews",
+    8.269e-06
+   ],
+   [
+    "DeMar DeRozan",
+    4.79137e-06
+   ],
+   [
+    "David Lee",
+    3.42446e-06
+   ],
+   [
+    "Mike Conley",
+    1.2343e-06
+   ],
+   [
+    "Chandler Parsons",
+    6.10013e-07
+   ],
+   [
+    "Jamal Crawford",
+    5.69209e-07
+   ],
+   [
+    "Carmelo Anthony",
+    2.6722e-07
+   ],
+   [
+    "Al Jefferson",
+    1.70713e-07
+   ],
+   [
+    "Nicolas Batum",
+    1.21855e-07
+   ],
+   [
+    "Ty Lawson",
+    7.55242e-08
+   ],
+   [
+    "Anthony Davis",
+    6.75634e-08
+   ],
+   [
+    "Nikola Pekovi\u0107",
+    6.55941e-08
+   ],
+   [
+    "Trevor Ariza",
+    4.4308e-08
+   ],
+   [
+    "Isaiah Thomas",
+    2.39847e-08
+   ],
+   [
+    "Kyrie Irving",
+    1.9991e-08
+   ],
+   [
+    "DeMarcus Cousins",
+    1.84342e-08
+   ],
+   [
+    "Paul Millsap",
+    1.59513e-08
+   ],
+   [
+    "Manu Gin\u00f3bili",
+    6.22495e-09
+   ],
+   [
+    "Kevin Martin",
+    1.94246e-09
+   ],
+   [
+    "Markieff Morris",
+    1.76765e-09
+   ],
+   [
+    "Joakim Noah",
+    1.62988e-09
+   ],
+   [
+    "Andre Drummond",
+    4.86514e-10
+   ],
+   [
+    "Marcin Gortat",
+    4.11915e-10
+   ],
+   [
+    "Marco Belinelli",
+    1.96813e-11
+   ],
+   [
+    "Taj Gibson",
+    1.35882e-11
+   ],
+   [
+    "Jimmy Butler",
+    5.48209e-12
+   ],
+   [
+    "Kawhi Leonard",
+    3.98922e-12
+   ],
+   [
+    "Luol Deng",
+    1.6005e-12
+   ],
+   [
+    "Deron Williams",
+    8.52062e-13
+   ],
+   [
+    "Arron Afflalo",
+    7.62636e-13
+   ],
+   [
+    "Roy Hibbert",
+    6.51311e-13
+   ],
+   [
+    "Jos\u00e9 Calder\u00f3n",
+    1.88153e-14
+   ],
+   [
+    "Kyle Korver",
+    1.03013e-14
+   ],
+   [
+    "George Hill",
+    1.0041e-14
+   ],
+   [
+    "Greg Monroe",
+    3.52969e-15
+   ],
+   [
+    "Terrence Jones",
+    2.48646e-15
+   ],
+   [
+    "Channing Frye",
+    1.30871e-15
+   ],
+   [
+    "Vince Carter",
+    6.88478e-16
+   ],
+   [
+    "Klay Thompson",
+    5.27664e-16
+   ],
+   [
+    "Kemba Walker",
+    2.89142e-16
+   ],
+   [
+    "Gerald Green",
+    2.62875e-16
+   ],
+   [
+    "Zach Randolph",
+    3.40163e-17
+   ],
+   [
+    "Andray Blatche",
+    1.23565e-17
+   ],
+   [
+    "Derrick Favors",
+    1.04218e-17
+   ],
+   [
+    "Robin Lopez",
+    5.02346e-18
+   ],
+   [
+    "Jared Sullinger",
+    5.51503e-19
+   ],
+   [
+    "Nen\u00ea",
+    2.13248e-19
+   ],
+   [
+    "Rudy Gay",
+    2.13221e-19
+   ],
+   [
+    "Mike Dunleavy",
+    7.90736e-20
+   ],
+   [
+    "Paul Pierce",
+    7.7804e-20
+   ],
+   [
+    "D.J. Augustin",
+    3.03625e-21
+   ],
+   [
+    "Kenneth Faried",
+    5.72738e-22
+   ],
+   [
+    "Brandon Jennings",
+    4.23173e-22
+   ],
+   [
+    "DeMarre Carroll",
+    3.44122e-22
+   ],
+   [
+    "Tristan Thompson",
+    4.21802e-23
+   ],
+   [
+    "Jeremy Lin",
+    6.18486e-24
+   ],
+   [
+    "Brandon Bass",
+    7.37715e-26
+   ],
+   [
+    "DeAndre Jordan",
+    3.29681e-26
+   ],
+   [
+    "Amir Johnson",
+    2.72444e-26
+   ],
+   [
+    "Monta Ellis",
+    1.40972e-26
+   ],
+   [
+    "Wilson Chandler",
+    5.34065e-27
+   ],
+   [
+    "Martell Webster",
+    3.67411e-28
+   ],
+   [
+    "Reggie Jackson",
+    1.45897e-29
+   ],
+   [
+    "Darren Collison",
+    3.1683e-31
+   ],
+   [
+    "Jonas Valan\u010di\u016bnas",
+    7.90867e-32
+   ],
+   [
+    "Pau Gasol",
+    2.49258e-32
+   ],
+   [
+    "Jodie Meeks",
+    1.06747e-32
+   ],
+   [
+    "Carlos Boozer",
+    4.08449e-33
+   ],
+   [
+    "Corey Brewer",
+    5.01677e-34
+   ],
+   [
+    "J.J. Hickson",
+    2.97927e-34
+   ],
+   [
+    "John Henson",
+    2.80193e-36
+   ],
+   [
+    "Patty Mills",
+    6.46577e-37
+   ],
+   [
+    "Terrence Ross",
+    6.03521e-37
+   ],
+   [
+    "Jeff Teague",
+    7.04777e-38
+   ],
+   [
+    "Shawn Marion",
+    3.0673e-39
+   ],
+   [
+    "Jordan Crawford",
+    7.23105e-41
+   ],
+   [
+    "Courtney Lee",
+    2.18335e-42
+   ],
+   [
+    "Thaddeus Young",
+    4.36387e-45
+   ],
+   [
+    "Ramon Sessions",
+    1.78548e-45
+   ],
+   [
+    "Spencer Hawes",
+    8.35058e-46
+   ],
+   [
+    "Randy Foye",
+    4.13727e-46
+   ],
+   [
+    "Marvin Williams",
+    1.35107e-47
+   ],
+   [
+    "Alec Burks",
+    1.83713e-48
+   ],
+   [
+    "Mario Chalmers",
+    9.609e-49
+   ],
+   [
+    "Marcus Morris",
+    7.3833e-49
+   ],
+   [
+    "Bradley Beal",
+    1.08387e-49
+   ],
+   [
+    "Boris Diaw",
+    1.39551e-53
+   ],
+   [
+    "Eric Gordon",
+    3.25305e-55
+   ],
+   [
+    "Joe Johnson",
+    6.34203e-56
+   ],
+   [
+    "Gerald Henderson",
+    5.4959e-59
+   ],
+   [
+    "Jeremy Lamb",
+    1.65983e-60
+   ],
+   [
+    "Harrison Barnes",
+    3.46677e-64
+   ],
+   [
+    "Andre Iguodala",
+    2.92969e-65
+   ],
+   [
+    "Gordon Hayward",
+    3.90408e-68
+   ],
+   [
+    "Jameer Nelson",
+    8.69932e-69
+   ],
+   [
+    "P.J. Tucker",
+    1.76201e-79
+   ],
+   [
+    "Rodney Stuckey",
+    9.07431e-82
+   ],
+   [
+    "Jeff Green",
+    1.94658e-83
+   ],
+   [
+    "Khris Middleton",
+    2.69392e-84
+   ],
+   [
+    "Kyle Singler",
+    1.71173e-85
+   ],
+   [
+    "Brandon Knight",
+    4.74465e-87
+   ],
+   [
+    "Ray Allen",
+    1.4179e-89
+   ],
+   [
+    "Ricky Rubio",
+    2.94564e-91
+   ],
+   [
+    "Lou Williams",
+    8.80304e-92
+   ],
+   [
+    "Nick Young",
+    3.5965e-93
+   ],
+   [
+    "Tim Hardaway Jr.",
+    1.87019e-94
+   ],
+   [
+    "Andrea Bargnani",
+    3.12101e-98
+   ],
+   [
+    "Anderson Varej\u00e3o",
+    2.18002e-100
+   ],
+   [
+    "Richard Jefferson",
+    6.96502e-101
+   ],
+   [
+    "Tyreke Evans",
+    1.73529e-101
+   ],
+   [
+    "Glen Davis",
+    2.40242e-105
+   ],
+   [
+    "Enes Freedom",
+    2.61142e-109
+   ],
+   [
+    "Kirk Hinrich",
+    3.65814e-111
+   ],
+   [
+    "Derrick Williams",
+    1.89427e-111
+   ],
+   [
+    "Patrick Patterson",
+    9.11941e-119
+   ],
+   [
+    "Miles Plumlee",
+    7.8469e-123
+   ],
+   [
+    "Timofey Mozgov",
+    6.10491e-126
+   ],
+   [
+    "Brian Roberts",
+    1.55827e-139
+   ],
+   [
+    "Josh Smith",
+    1.96408e-141
+   ],
+   [
+    "Wesley Johnson",
+    2.13691e-149
+   ],
+   [
+    "Josh McRoberts",
+    5.65617e-157
+   ],
+   [
+    "Mo Williams",
+    3.54296e-169
+   ],
+   [
+    "Avery Bradley",
+    2.74837e-176
+   ],
+   [
+    "Danny Green",
+    2.17589e-184
+   ],
+   [
+    "Jordan Hill",
+    7.9875e-187
+   ],
+   [
+    "J.R. Smith",
+    5.99464e-190
+   ],
+   [
+    "Andrew Bogut",
+    1.04679e-190
+   ],
+   [
+    "Jerryd Bayless",
+    9.92641e-191
+   ],
+   [
+    "Ersan \u0130lyasova",
+    1.16038e-199
+   ],
+   [
+    "Trey Burke",
+    3.32289e-203
+   ],
+   [
+    "James Anderson",
+    2.95359e-208
+   ],
+   [
+    "Greivis V\u00e1squez",
+    8.95656e-210
+   ],
+   [
+    "Victor Oladipo",
+    4.02914e-216
+   ],
+   [
+    "Raymond Felton",
+    3.3426e-216
+   ],
+   [
+    "Michael Carter-Williams",
+    7.21788e-223
+   ],
+   [
+    "Evan Turner",
+    7.44387e-229
+   ],
+   [
+    "Dion Waiters",
+    1.18605e-239
+   ],
+   [
+    "O.J. Mayo",
+    7.13697e-253
+   ],
+   [
+    "Tony Wroten",
+    1.34648e-268
+   ],
+   [
+    "Jarrett Jack",
+    5.20399e-282
+   ],
+   [
+    "Jason Thompson",
+    4.43393e-315
+   ],
+   [
+    "Alan Anderson",
+    1.56908e-317
+   ],
+   [
+    "Shaun Livingston",
+    2.5501e-319
+   ],
+   [
+    "Al-Farouq Aminu",
+    0.0
+   ],
+   [
+    "Giannis Antetokounmpo",
+    0.0
+   ],
+   [
+    "Shane Battier",
+    0.0
+   ],
+   [
+    "Kentavious Caldwell-Pope",
+    0.0
+   ],
+   [
+    "Norris Cole",
+    0.0
+   ],
+   [
+    "Dante Cunningham",
+    0.0
+   ],
+   [
+    "Samuel Dalembert",
+    0.0
+   ],
+   [
+    "Jared Dudley",
+    0.0
+   ],
+   [
+    "Kevin Garnett",
+    0.0
+   ],
+   [
+    "Draymond Green",
+    0.0
+   ],
+   [
+    "Maurice Harkless",
+    0.0
+   ],
+   [
+    "Ben McLemore",
+    0.0
+   ],
+   [
+    "Mike Miller",
+    0.0
+   ],
+   [
+    "Tayshaun Prince",
+    0.0
+   ],
+   [
+    "John Salmons",
+    0.0
+   ],
+   [
+    "Thabo Sefolosha",
+    0.0
+   ],
+   [
+    "Iman Shumpert",
+    0.0
+   ],
+   [
+    "Hollis Thompson",
+    0.0
+   ],
+   [
+    "Marcus Thornton",
+    0.0
+   ],
+   [
+    "Gerald Wallace",
+    0.0
+   ]
+  ]
+ },
+ {
+  "season": "2013-14",
+  "year": 2014,
+  "snapshot": "03-01",
+  "cutoff": "2014-03-01",
+  "min_team_games": 55,
+  "mean_team_games": 58.0,
+  "award": "ROY",
+  "predicted": "Michael Carter-Williams",
+  "predicted_share": 0.8841725721354775,
+  "actual": "Michael Carter-Williams",
+  "winner_rank": 1,
+  "winner_share": 0.8841725721354775,
+  "top1": 1,
+  "top3": 1,
+  "winner_in_pool": 1,
+  "log_loss": 0.12310301804909529,
+  "pool": 45,
+  "simulated_65": 0,
+  "shares": [
+   [
+    "Michael Carter-Williams",
+    0.884173
+   ],
+   [
+    "Trey Burke",
+    0.0861764
+   ],
+   [
+    "Victor Oladipo",
+    0.0274132
+   ],
+   [
+    "Kelly Olynyk",
+    0.000822791
+   ],
+   [
+    "Nate Wolters",
+    0.00045798
+   ],
+   [
+    "Tim Hardaway Jr.",
+    0.000279339
+   ],
+   [
+    "Giannis Antetokounmpo",
+    0.000257167
+   ],
+   [
+    "Cody Zeller",
+    9.94044e-05
+   ],
+   [
+    "Mason Plumlee",
+    5.94827e-05
+   ],
+   [
+    "Tony Snell",
+    4.18181e-05
+   ],
+   [
+    "Ben McLemore",
+    3.74644e-05
+   ],
+   [
+    "Hollis Thompson",
+    3.58479e-05
+   ],
+   [
+    "Steven Adams",
+    3.35402e-05
+   ],
+   [
+    "Ryan Kelly",
+    2.98451e-05
+   ],
+   [
+    "Kentavious Caldwell-Pope",
+    2.4307e-05
+   ],
+   [
+    "Nick Calathes",
+    2.12662e-05
+   ],
+   [
+    "Matthew Dellavedova",
+    1.28637e-05
+   ],
+   [
+    "Anthony Bennett",
+    3.90594e-06
+   ],
+   [
+    "Miroslav Raduljica",
+    3.84264e-06
+   ],
+   [
+    "V\u00edtor Luiz Faverani",
+    3.62048e-06
+   ],
+   [
+    "Phil Pressey",
+    3.35187e-06
+   ],
+   [
+    "Pero Anti\u0107",
+    3.12619e-06
+   ],
+   [
+    "Robbie Hummel",
+    2.09127e-06
+   ],
+   [
+    "Archie Goodwin",
+    1.13949e-06
+   ],
+   [
+    "Shane Larkin",
+    9.82681e-07
+   ],
+   [
+    "Gorgui Dieng",
+    7.30582e-07
+   ],
+   [
+    "Brandon Davies",
+    5.63377e-07
+   ],
+   [
+    "Rudy Gobert",
+    5.026e-07
+   ],
+   [
+    "Toure' Murry",
+    3.49612e-07
+   ],
+   [
+    "Jeff Withey",
+    2.17275e-07
+   ],
+   [
+    "Gal Mekel",
+    1.65805e-07
+   ],
+   [
+    "Dennis Schr\u00f6der",
+    5.57342e-08
+   ],
+   [
+    "Reggie Bullock",
+    2.33724e-08
+   ],
+   [
+    "Dionte Christmas",
+    1.32834e-08
+   ],
+   [
+    "Gigi Datome",
+    1.06958e-08
+   ],
+   [
+    "Alex Len",
+    1.00886e-08
+   ],
+   [
+    "Otto Porter Jr.",
+    7.18021e-09
+   ],
+   [
+    "CJ McCollum",
+    3.57188e-09
+   ],
+   [
+    "Lorenzo Brown",
+    2.7278e-09
+   ],
+   [
+    "Shabazz Muhammad",
+    5.7272e-10
+   ],
+   [
+    "Andre Roberson",
+    1.97312e-10
+   ],
+   [
+    "Ray McCallum",
+    3.42091e-11
+   ],
+   [
+    "Jamaal Franklin",
+    3.52202e-12
+   ],
+   [
+    "Sergey Karasev",
+    2.30473e-12
+   ],
+   [
+    "Solomon Hill",
+    1.30576e-12
+   ]
+  ]
+ },
+ {
+  "season": "2013-14",
+  "year": 2014,
+  "snapshot": "03-01",
+  "cutoff": "2014-03-01",
+  "min_team_games": 55,
+  "mean_team_games": 58.0,
+  "award": "DPOY",
+  "predicted": "Roy Hibbert",
+  "predicted_share": 0.29593544309019504,
+  "actual": "Joakim Noah",
+  "winner_rank": 2,
+  "winner_share": 0.20598200401000238,
+  "top1": 0,
+  "top3": 1,
+  "winner_in_pool": 1,
+  "log_loss": 1.5799664731833367,
+  "pool": 398,
+  "simulated_65": 0,
+  "shares": [
+   [
+    "Roy Hibbert",
+    0.295935
+   ],
+   [
+    "Joakim Noah",
+    0.205982
+   ],
+   [
+    "Paul George",
+    0.139101
+   ],
+   [
+    "Andrew Bogut",
+    0.0779049
+   ],
+   [
+    "Tim Duncan",
+    0.0693539
+   ],
+   [
+    "Serge Ibaka",
+    0.0616333
+   ],
+   [
+    "Dwight Howard",
+    0.0355992
+   ],
+   [
+    "DeAndre Jordan",
+    0.0196095
+   ],
+   [
+    "David West",
+    0.00641407
+   ],
+   [
+    "Trevor Ariza",
+    0.00611586
+   ],
+   [
+    "LeBron James",
+    0.00609747
+   ],
+   [
+    "Andre Iguodala",
+    0.00570839
+   ],
+   [
+    "David Lee",
+    0.00421601
+   ],
+   [
+    "Josh Smith",
+    0.00419587
+   ],
+   [
+    "Thabo Sefolosha",
+    0.0040361
+   ],
+   [
+    "Kevin Durant",
+    0.00391939
+   ],
+   [
+    "Kirk Hinrich",
+    0.00364567
+   ],
+   [
+    "Kyle Lowry",
+    0.0035915
+   ],
+   [
+    "Anthony Davis",
+    0.00230065
+   ],
+   [
+    "Jimmy Butler",
+    0.00224266
+   ],
+   [
+    "Lance Stephenson",
+    0.00198296
+   ],
+   [
+    "Chris Andersen",
+    0.00187004
+   ],
+   [
+    "Ian Mahinmi",
+    0.00186392
+   ],
+   [
+    "Draymond Green",
+    0.00171725
+   ],
+   [
+    "George Hill",
+    0.00159978
+   ],
+   [
+    "Anderson Varej\u00e3o",
+    0.00157815
+   ],
+   [
+    "Kevin Garnett",
+    0.00144404
+   ],
+   [
+    "Kendrick Perkins",
+    0.00136127
+   ],
+   [
+    "Taj Gibson",
+    0.0011968
+   ],
+   [
+    "Ricky Rubio",
+    0.00118072
+   ],
+   [
+    "Elton Brand",
+    0.00117103
+   ],
+   [
+    "Al Jefferson",
+    0.00115977
+   ],
+   [
+    "Manu Gin\u00f3bili",
+    0.000989889
+   ],
+   [
+    "Gerald Wallace",
+    0.000971523
+   ],
+   [
+    "Paul Millsap",
+    0.000944487
+   ],
+   [
+    "Mike Conley",
+    0.000941502
+   ],
+   [
+    "Shane Battier",
+    0.000794245
+   ],
+   [
+    "Marcin Gortat",
+    0.000787044
+   ],
+   [
+    "Andre Drummond",
+    0.000702454
+   ],
+   [
+    "Kevin Love",
+    0.000651506
+   ],
+   [
+    "Stephen Curry",
+    0.000646103
+   ],
+   [
+    "John Wall",
+    0.000637942
+   ],
+   [
+    "Mike Dunleavy",
+    0.000601081
+   ],
+   [
+    "Shawn Marion",
+    0.000589852
+   ],
+   [
+    "Samuel Dalembert",
+    0.000572002
+   ],
+   [
+    "Blake Griffin",
+    0.000525532
+   ],
+   [
+    "Carlos Boozer",
+    0.000521546
+   ],
+   [
+    "Danny Green",
+    0.000499408
+   ],
+   [
+    "Kenneth Faried",
+    0.000481496
+   ],
+   [
+    "Tayshaun Prince",
+    0.000431831
+   ],
+   [
+    "Nen\u00ea",
+    0.000429589
+   ],
+   [
+    "Luol Deng",
+    0.000423823
+   ],
+   [
+    "Greg Monroe",
+    0.000396385
+   ],
+   [
+    "Amir Johnson",
+    0.00039529
+   ],
+   [
+    "Chris Bosh",
+    0.000386034
+   ],
+   [
+    "C.J. Watson",
+    0.000381063
+   ],
+   [
+    "DeMarcus Cousins",
+    0.000357891
+   ],
+   [
+    "Josh McRoberts",
+    0.000357305
+   ],
+   [
+    "Klay Thompson",
+    0.000340113
+   ],
+   [
+    "Miles Plumlee",
+    0.000318819
+   ],
+   [
+    "LaMarcus Aldridge",
+    0.00029633
+   ],
+   [
+    "Terrence Jones",
+    0.00026394
+   ],
+   [
+    "Luis Scola",
+    0.000242396
+   ],
+   [
+    "Kemba Walker",
+    0.000221772
+   ],
+   [
+    "Corey Brewer",
+    0.000220285
+   ],
+   [
+    "Bismack Biyombo",
+    0.000196966
+   ],
+   [
+    "DeMar DeRozan",
+    0.000191722
+   ],
+   [
+    "Mario Chalmers",
+    0.000171937
+   ],
+   [
+    "Dante Cunningham",
+    0.000166109
+   ],
+   [
+    "Harrison Barnes",
+    0.000160811
+   ],
+   [
+    "Rudy Gay",
+    0.000151967
+   ],
+   [
+    "Iman Shumpert",
+    0.000149524
+   ],
+   [
+    "Steven Adams",
+    0.000142792
+   ],
+   [
+    "Chandler Parsons",
+    0.000141966
+   ],
+   [
+    "Jonas Valan\u010di\u016bnas",
+    0.000138805
+   ],
+   [
+    "James Harden",
+    0.000135557
+   ],
+   [
+    "Robin Lopez",
+    0.000128437
+   ],
+   [
+    "Reggie Jackson",
+    0.000126094
+   ],
+   [
+    "Nicolas Batum",
+    0.000122993
+   ],
+   [
+    "Kosta Koufos",
+    0.000121229
+   ],
+   [
+    "Victor Oladipo",
+    0.000119632
+   ],
+   [
+    "Boris Diaw",
+    0.000112062
+   ],
+   [
+    "Kawhi Leonard",
+    0.000110638
+   ],
+   [
+    "Dwyane Wade",
+    0.000109205
+   ],
+   [
+    "Channing Frye",
+    0.000107254
+   ],
+   [
+    "Gerald Henderson",
+    0.000106868
+   ],
+   [
+    "Spencer Hawes",
+    0.000106272
+   ],
+   [
+    "Jeremy Lamb",
+    0.000103052
+   ],
+   [
+    "Avery Bradley",
+    9.71312e-05
+   ],
+   [
+    "P.J. Tucker",
+    8.7621e-05
+   ],
+   [
+    "Derrick Favors",
+    8.63523e-05
+   ],
+   [
+    "Zach Randolph",
+    8.21784e-05
+   ],
+   [
+    "Arron Afflalo",
+    8.13965e-05
+   ],
+   [
+    "DeMarre Carroll",
+    8.03757e-05
+   ],
+   [
+    "Pau Gasol",
+    7.68471e-05
+   ],
+   [
+    "Brandon Bass",
+    7.47718e-05
+   ],
+   [
+    "Patty Mills",
+    7.29845e-05
+   ],
+   [
+    "Markieff Morris",
+    7.20344e-05
+   ],
+   [
+    "Terrence Ross",
+    6.64306e-05
+   ],
+   [
+    "Cody Zeller",
+    6.43548e-05
+   ],
+   [
+    "Kris Humphries",
+    6.35465e-05
+   ],
+   [
+    "Marco Belinelli",
+    6.29318e-05
+   ],
+   [
+    "Tony Snell",
+    6.2346e-05
+   ],
+   [
+    "Dirk Nowitzki",
+    5.98259e-05
+   ],
+   [
+    "Kyle Korver",
+    5.83561e-05
+   ],
+   [
+    "Nick Collison",
+    5.53726e-05
+   ],
+   [
+    "Derek Fisher",
+    5.51308e-05
+   ],
+   [
+    "Patrick Patterson",
+    5.1194e-05
+   ],
+   [
+    "Wesley Johnson",
+    5.04364e-05
+   ],
+   [
+    "Norris Cole",
+    4.88926e-05
+   ],
+   [
+    "Nazr Mohammed",
+    4.83423e-05
+   ],
+   [
+    "Paul Pierce",
+    4.60647e-05
+   ],
+   [
+    "Maurice Harkless",
+    4.56155e-05
+   ],
+   [
+    "Rashard Lewis",
+    4.47881e-05
+   ],
+   [
+    "Darren Collison",
+    4.45994e-05
+   ],
+   [
+    "John Henson",
+    4.4579e-05
+   ],
+   [
+    "Gerald Green",
+    4.41136e-05
+   ],
+   [
+    "Monta Ellis",
+    4.39279e-05
+   ],
+   [
+    "Goran Dragi\u0107",
+    4.24891e-05
+   ],
+   [
+    "Kevin Martin",
+    4.23849e-05
+   ],
+   [
+    "J.J. Hickson",
+    4.18836e-05
+   ],
+   [
+    "Bradley Beal",
+    4.14042e-05
+   ],
+   [
+    "Ed Davis",
+    4.00528e-05
+   ],
+   [
+    "Andray Blatche",
+    3.97446e-05
+   ],
+   [
+    "Ray Allen",
+    3.97165e-05
+   ],
+   [
+    "Jeremy Lin",
+    3.92398e-05
+   ],
+   [
+    "Martell Webster",
+    3.81615e-05
+   ],
+   [
+    "Jeff Ayres",
+    3.78089e-05
+   ],
+   [
+    "Marcus Morris",
+    3.75496e-05
+   ],
+   [
+    "Jeff Green",
+    3.74812e-05
+   ],
+   [
+    "Timofey Mozgov",
+    3.72755e-05
+   ],
+   [
+    "Kyle O'Quinn",
+    3.61713e-05
+   ],
+   [
+    "Gordon Hayward",
+    3.58726e-05
+   ],
+   [
+    "Carmelo Anthony",
+    3.50309e-05
+   ],
+   [
+    "Courtney Lee",
+    3.48395e-05
+   ],
+   [
+    "Thaddeus Young",
+    3.47682e-05
+   ],
+   [
+    "Shaun Livingston",
+    3.17967e-05
+   ],
+   [
+    "D.J. Augustin",
+    3.09997e-05
+   ],
+   [
+    "Trevor Booker",
+    3.08132e-05
+   ],
+   [
+    "Garrett Temple",
+    2.96071e-05
+   ],
+   [
+    "Omri Casspi",
+    2.93766e-05
+   ],
+   [
+    "Al-Farouq Aminu",
+    2.86815e-05
+   ],
+   [
+    "Perry Jones",
+    2.80349e-05
+   ],
+   [
+    "Matt Bonner",
+    2.7035e-05
+   ],
+   [
+    "Jared Sullinger",
+    2.69477e-05
+   ],
+   [
+    "DeJuan Blair",
+    2.68145e-05
+   ],
+   [
+    "Kyrie Irving",
+    2.66601e-05
+   ],
+   [
+    "John Salmons",
+    2.56506e-05
+   ],
+   [
+    "Tony Parker",
+    2.52199e-05
+   ],
+   [
+    "Anthony Tolliver",
+    2.46553e-05
+   ],
+   [
+    "Wesley Matthews",
+    2.42938e-05
+   ],
+   [
+    "Nick Calathes",
+    2.38411e-05
+   ],
+   [
+    "Jamal Crawford",
+    2.34901e-05
+   ],
+   [
+    "Ryan Hollins",
+    2.28444e-05
+   ],
+   [
+    "Marreese Speights",
+    2.24958e-05
+   ],
+   [
+    "Jared Dudley",
+    2.21472e-05
+   ],
+   [
+    "Tristan Thompson",
+    2.05146e-05
+   ],
+   [
+    "Jae Crowder",
+    2.046e-05
+   ],
+   [
+    "Alexey Shved",
+    1.9403e-05
+   ],
+   [
+    "Damian Lillard",
+    1.92634e-05
+   ],
+   [
+    "Wilson Chandler",
+    1.83319e-05
+   ],
+   [
+    "Luc Mbah a Moute",
+    1.74655e-05
+   ],
+   [
+    "Jeff Teague",
+    1.65506e-05
+   ],
+   [
+    "Jerryd Bayless",
+    1.63934e-05
+   ],
+   [
+    "Michael Carter-Williams",
+    1.58967e-05
+   ],
+   [
+    "C.J. Miles",
+    1.53885e-05
+   ],
+   [
+    "Jordan Crawford",
+    1.47711e-05
+   ],
+   [
+    "Giannis Antetokounmpo",
+    1.44853e-05
+   ],
+   [
+    "Nikola Pekovi\u0107",
+    1.40986e-05
+   ],
+   [
+    "Phil Pressey",
+    1.40944e-05
+   ],
+   [
+    "Vince Carter",
+    1.39653e-05
+   ],
+   [
+    "Mason Plumlee",
+    1.38711e-05
+   ],
+   [
+    "Derrick Williams",
+    1.38165e-05
+   ],
+   [
+    "Evan Turner",
+    1.33009e-05
+   ],
+   [
+    "Randy Foye",
+    1.3063e-05
+   ],
+   [
+    "Mike Miller",
+    1.29992e-05
+   ],
+   [
+    "Ramon Sessions",
+    1.25536e-05
+   ],
+   [
+    "Jarrett Jack",
+    1.18619e-05
+   ],
+   [
+    "Kelly Olynyk",
+    1.12857e-05
+   ],
+   [
+    "Brandon Jennings",
+    1.10924e-05
+   ],
+   [
+    "Kyle Singler",
+    1.0651e-05
+   ],
+   [
+    "Kentavious Caldwell-Pope",
+    1.0646e-05
+   ],
+   [
+    "Jameer Nelson",
+    1.05892e-05
+   ],
+   [
+    "E'Twaun Moore",
+    1.05172e-05
+   ],
+   [
+    "Chris Paul",
+    1.04683e-05
+   ],
+   [
+    "Jason Thompson",
+    1.03321e-05
+   ],
+   [
+    "Glen Davis",
+    1.01865e-05
+   ],
+   [
+    "Tyreke Evans",
+    9.90305e-06
+   ],
+   [
+    "Lavoy Allen",
+    9.88878e-06
+   ],
+   [
+    "Shelvin Mack",
+    9.7557e-06
+   ],
+   [
+    "Ish Smith",
+    9.75012e-06
+   ],
+   [
+    "Jordan Hill",
+    9.46022e-06
+   ],
+   [
+    "Ty Lawson",
+    9.2695e-06
+   ],
+   [
+    "Jos\u00e9 Calder\u00f3n",
+    9.18346e-06
+   ],
+   [
+    "Marvin Williams",
+    9.02512e-06
+   ],
+   [
+    "Alan Anderson",
+    8.58359e-06
+   ],
+   [
+    "Mo Williams",
+    7.93693e-06
+   ],
+   [
+    "Tyler Zeller",
+    7.78285e-06
+   ],
+   [
+    "Joel Freeland",
+    7.61211e-06
+   ],
+   [
+    "Khris Middleton",
+    7.55245e-06
+   ],
+   [
+    "Jodie Meeks",
+    7.26105e-06
+   ],
+   [
+    "J.J. Barea",
+    7.08984e-06
+   ],
+   [
+    "Thomas Robinson",
+    6.94935e-06
+   ],
+   [
+    "Darrell Arthur",
+    6.61966e-06
+   ],
+   [
+    "J.R. Smith",
+    6.57773e-06
+   ],
+   [
+    "Isaiah Thomas",
+    6.42761e-06
+   ],
+   [
+    "Andrew Nicholson",
+    6.2527e-06
+   ],
+   [
+    "Dion Waiters",
+    6.16811e-06
+   ],
+   [
+    "Mirza Teletovi\u0107",
+    6.15327e-06
+   ],
+   [
+    "Joe Johnson",
+    5.89973e-06
+   ],
+   [
+    "James Anderson",
+    5.7803e-06
+   ],
+   [
+    "Mike Scott",
+    5.43533e-06
+   ],
+   [
+    "Earl Clark",
+    5.3207e-06
+   ],
+   [
+    "Eric Gordon",
+    5.03584e-06
+   ],
+   [
+    "Rodney Stuckey",
+    4.60946e-06
+   ],
+   [
+    "Richard Jefferson",
+    4.42598e-06
+   ],
+   [
+    "Matthew Dellavedova",
+    4.38439e-06
+   ],
+   [
+    "Marcus Thornton",
+    4.2829e-06
+   ],
+   [
+    "Francisco Garc\u00eda",
+    4.20638e-06
+   ],
+   [
+    "Greivis V\u00e1squez",
+    4.18704e-06
+   ],
+   [
+    "Kent Bazemore",
+    4.16457e-06
+   ],
+   [
+    "Alec Burks",
+    3.67934e-06
+   ],
+   [
+    "Enes Freedom",
+    3.67357e-06
+   ],
+   [
+    "Dorell Wright",
+    3.45946e-06
+   ],
+   [
+    "Hollis Thompson",
+    3.40643e-06
+   ],
+   [
+    "Ben McLemore",
+    3.19621e-06
+   ],
+   [
+    "Lou Williams",
+    2.98754e-06
+   ],
+   [
+    "Evan Fournier",
+    2.76986e-06
+   ],
+   [
+    "Brandon Knight",
+    2.72545e-06
+   ],
+   [
+    "Aaron Brooks",
+    2.4796e-06
+   ],
+   [
+    "Nick Young",
+    2.37594e-06
+   ],
+   [
+    "Tony Wroten",
+    2.3193e-06
+   ],
+   [
+    "Nate Wolters",
+    2.20734e-06
+   ],
+   [
+    "Ersan \u0130lyasova",
+    1.8635e-06
+   ],
+   [
+    "Diante Garrett",
+    1.86049e-06
+   ],
+   [
+    "Brian Roberts",
+    1.83094e-06
+   ],
+   [
+    "Anthony Bennett",
+    1.79798e-06
+   ],
+   [
+    "Tim Hardaway Jr.",
+    1.77189e-06
+   ],
+   [
+    "Quincy Acy",
+    1.74943e-06
+   ],
+   [
+    "Cory Joseph",
+    1.63759e-06
+   ],
+   [
+    "Nate Robinson",
+    1.43883e-06
+   ],
+   [
+    "Jeremy Evans",
+    1.43452e-06
+   ],
+   [
+    "Anthony Morrow",
+    1.41886e-06
+   ],
+   [
+    "Trey Burke",
+    1.1342e-06
+   ],
+   [
+    "Nikola Vu\u010devi\u0107",
+    1.125e-06
+   ],
+   [
+    "Matt Barnes",
+    8.9381e-07
+   ],
+   [
+    "O.J. Mayo",
+    7.94874e-07
+   ],
+   [
+    "Alonzo Gee",
+    7.03624e-07
+   ],
+   [
+    "Chuck Hayes",
+    6.32682e-07
+   ],
+   [
+    "Pablo Prigioni",
+    6.08363e-07
+   ],
+   [
+    "Jordan Hamilton",
+    4.46622e-07
+   ],
+   [
+    "Raymond Felton",
+    3.98672e-07
+   ],
+   [
+    "Amar'e Stoudemire",
+    3.9701e-07
+   ],
+   [
+    "Deron Williams",
+    3.74755e-07
+   ],
+   [
+    "Travis Outlaw",
+    3.68248e-07
+   ],
+   [
+    "Patrick Beverley",
+    3.14663e-07
+   ],
+   [
+    "Kevin S\u00e9raphin",
+    3.04879e-07
+   ],
+   [
+    "Tyler Hansbrough",
+    3.04012e-07
+   ],
+   [
+    "Austin Rivers",
+    2.9724e-07
+   ],
+   [
+    "Andrea Bargnani",
+    2.16376e-07
+   ],
+   [
+    "Robert Sacre",
+    1.94317e-07
+   ],
+   [
+    "Archie Goodwin",
+    1.0004e-07
+   ],
+   [
+    "Elliot Williams",
+    8.45717e-08
+   ],
+   [
+    "Michael Beasley",
+    8.41542e-08
+   ],
+   [
+    "Cartier Martin",
+    4.17473e-08
+   ],
+   [
+    "Jimmer Fredette",
+    1.46462e-08
+   ],
+   [
+    "Tiago Splitter",
+    8.08842e-09
+   ],
+   [
+    "Michael Kidd-Gilchrist",
+    5.28192e-09
+   ],
+   [
+    "Orlando Johnson",
+    4.564e-09
+   ],
+   [
+    "Willie Green",
+    4.1222e-09
+   ],
+   [
+    "Will Bynum",
+    2.79749e-09
+   ],
+   [
+    "Jan Vesel\u00fd",
+    2.24395e-09
+   ],
+   [
+    "Jonas Jerebko",
+    1.81419e-09
+   ],
+   [
+    "Tobias Harris",
+    1.13113e-09
+   ],
+   [
+    "Gorgui Dieng",
+    5.06871e-10
+   ],
+   [
+    "Miroslav Raduljica",
+    5.02129e-10
+   ],
+   [
+    "Donatas Motiej\u016bnas",
+    2.36656e-10
+   ],
+   [
+    "Shane Larkin",
+    1.79107e-10
+   ],
+   [
+    "Luke Ridnour",
+    1.65125e-10
+   ],
+   [
+    "Marc Gasol",
+    8.32875e-11
+   ],
+   [
+    "V\u00edtor Luiz Faverani",
+    6.52619e-11
+   ],
+   [
+    "Brandon Davies",
+    3.59293e-11
+   ],
+   [
+    "James Johnson",
+    7.61124e-12
+   ],
+   [
+    "Tyson Chandler",
+    6.85181e-12
+   ],
+   [
+    "Jason Terry",
+    4.40746e-12
+   ],
+   [
+    "Shawne Williams",
+    3.74881e-12
+   ],
+   [
+    "Greg Stiemsma",
+    1.24926e-12
+   ],
+   [
+    "Ryan Kelly",
+    1.21053e-12
+   ],
+   [
+    "John Lucas III",
+    8.03825e-13
+   ],
+   [
+    "Caron Butler",
+    6.97125e-13
+   ],
+   [
+    "Brandan Wright",
+    6.16338e-13
+   ],
+   [
+    "Jon Leuer",
+    3.40837e-13
+   ],
+   [
+    "Ekpe Udoh",
+    1.45316e-13
+   ],
+   [
+    "Robbie Hummel",
+    1.32081e-13
+   ],
+   [
+    "Andre Miller",
+    4.56378e-14
+   ],
+   [
+    "Jrue Holiday",
+    2.82844e-14
+   ],
+   [
+    "Toure' Murry",
+    1.51326e-14
+   ],
+   [
+    "Aron Baynes",
+    1.28152e-14
+   ],
+   [
+    "Alexis Ajin\u00e7a",
+    1.22598e-14
+   ],
+   [
+    "Chris Kaman",
+    2.94985e-15
+   ],
+   [
+    "Reggie Evans",
+    2.91215e-15
+   ],
+   [
+    "Jeff Withey",
+    1.98884e-16
+   ],
+   [
+    "Tony Allen",
+    1.01799e-16
+   ],
+   [
+    "Brandon Rush",
+    5.53479e-17
+   ],
+   [
+    "Kenyon Martin",
+    1.09142e-17
+   ],
+   [
+    "Josh Harrellson",
+    2.35216e-18
+   ],
+   [
+    "Steve Blake",
+    4.39094e-19
+   ],
+   [
+    "Doron Lamb",
+    3.93013e-19
+   ],
+   [
+    "Quincy Miller",
+    1.76325e-19
+   ],
+   [
+    "Rasual Butler",
+    1.53455e-19
+   ],
+   [
+    "Gary Neal",
+    4.14571e-20
+   ],
+   [
+    "Rudy Gobert",
+    2.94559e-20
+   ],
+   [
+    "Jason Smith",
+    2.10549e-20
+   ],
+   [
+    "Steve Novak",
+    2.02739e-20
+   ],
+   [
+    "Jason Maxiell",
+    1.41881e-20
+   ],
+   [
+    "Wayne Ellington",
+    5.48139e-21
+   ],
+   [
+    "Anthony Randolph",
+    4.51927e-21
+   ],
+   [
+    "Toney Douglas",
+    1.02033e-21
+   ],
+   [
+    "Danny Granger",
+    9.84599e-22
+   ],
+   [
+    "Xavier Henry",
+    6.72361e-22
+   ],
+   [
+    "Kendall Marshall",
+    4.01535e-22
+   ],
+   [
+    "Beno Udrih",
+    3.83829e-22
+   ],
+   [
+    "Al Horford",
+    5.66706e-23
+   ],
+   [
+    "Russell Westbrook",
+    4.44424e-25
+   ],
+   [
+    "JJ Redick",
+    1.45616e-25
+   ],
+   [
+    "Aaron Gray",
+    3.47025e-26
+   ],
+   [
+    "Gal Mekel",
+    6.09919e-27
+   ],
+   [
+    "Pero Anti\u0107",
+    1.51835e-27
+   ],
+   [
+    "Byron Mullens",
+    9.32341e-28
+   ],
+   [
+    "Jordan Farmar",
+    7.15024e-28
+   ],
+   [
+    "Zaza Pachulia",
+    6.94639e-28
+   ],
+   [
+    "Andrei Kirilenko",
+    5.29574e-28
+   ],
+   [
+    "Metta World Peace",
+    6.17115e-30
+   ],
+   [
+    "Udonis Haslem",
+    3.17099e-30
+   ],
+   [
+    "Jeff Adrien",
+    1.39336e-30
+   ],
+   [
+    "Marquis Teague",
+    3.15609e-31
+   ],
+   [
+    "Nando De Colo",
+    1.24757e-32
+   ],
+   [
+    "Donald Sloan",
+    1.21937e-32
+   ],
+   [
+    "Reggie Bullock",
+    3.90262e-33
+   ],
+   [
+    "Gustavo Ay\u00f3n",
+    1.43685e-34
+   ],
+   [
+    "Dennis Schr\u00f6der",
+    1.07838e-35
+   ],
+   [
+    "Roger Mason",
+    8.20368e-36
+   ],
+   [
+    "Jermaine O'Neal",
+    3.58572e-37
+   ],
+   [
+    "Dionte Christmas",
+    9.09145e-38
+   ],
+   [
+    "Darius Miller",
+    6.08942e-38
+   ],
+   [
+    "Chris Douglas-Roberts",
+    1.34938e-39
+   ],
+   [
+    "A.J. Price",
+    1.11135e-40
+   ],
+   [
+    "\u00d6mer A\u015f\u0131k",
+    9.12418e-42
+   ],
+   [
+    "Alex Len",
+    2.68399e-42
+   ],
+   [
+    "Chris Copeland",
+    1.90669e-42
+   ],
+   [
+    "Eric Maynor",
+    1.09835e-42
+   ],
+   [
+    "Gigi Datome",
+    4.1345e-43
+   ],
+   [
+    "Darius Morris",
+    2.07384e-43
+   ],
+   [
+    "Eric Bledsoe",
+    7.39376e-47
+   ],
+   [
+    "Landry Fields",
+    1.56144e-47
+   ],
+   [
+    "Otto Porter Jr.",
+    6.55422e-48
+   ],
+   [
+    "Ronny Turiaf",
+    7.19052e-49
+   ],
+   [
+    "Larry Sanders",
+    1.4007e-49
+   ],
+   [
+    "Cole Aldrich",
+    5.02801e-50
+   ],
+   [
+    "Jeremy Tyler",
+    1.14836e-50
+   ],
+   [
+    "Andrew Bynum",
+    2.22537e-51
+   ],
+   [
+    "Chase Budinger",
+    1.92965e-51
+   ],
+   [
+    "Tyshawn Taylor",
+    4.29781e-56
+   ],
+   [
+    "Bernard James",
+    1.57703e-59
+   ],
+   [
+    "CJ McCollum",
+    1.65165e-61
+   ],
+   [
+    "Ryan Anderson",
+    9.56956e-62
+   ],
+   [
+    "Lorenzo Brown",
+    9.41979e-62
+   ],
+   [
+    "Andre Roberson",
+    3.24209e-63
+   ],
+   [
+    "Henry Sims",
+    4.9989e-64
+   ],
+   [
+    "Shabazz Muhammad",
+    1.73954e-66
+   ],
+   [
+    "Antawn Jamison",
+    9.6334e-67
+   ],
+   [
+    "Ronnie Brewer",
+    6.28138e-69
+   ],
+   [
+    "Daniel Orton",
+    3.68639e-69
+   ],
+   [
+    "Meyers Leonard",
+    3.29554e-69
+   ],
+   [
+    "Jannero Pargo",
+    7.89546e-75
+   ],
+   [
+    "Ronnie Price",
+    4.4052e-75
+   ],
+   [
+    "Tornike Shengelia",
+    1.21263e-75
+   ],
+   [
+    "Mike Harris",
+    4.10959e-78
+   ],
+   [
+    "Will Barton",
+    1.26503e-78
+   ],
+   [
+    "MarShon Brooks",
+    8.99001e-82
+   ],
+   [
+    "Joel Anthony",
+    6.8755e-85
+   ],
+   [
+    "Ben Gordon",
+    6.1674e-85
+   ],
+   [
+    "Chauncey Billups",
+    3.74019e-88
+   ],
+   [
+    "Ray McCallum",
+    1.14371e-89
+   ],
+   [
+    "Sergey Karasev",
+    2.48309e-96
+   ],
+   [
+    "Jamaal Franklin",
+    1.92706e-96
+   ],
+   [
+    "Julyan Stone",
+    5.09924e-100
+   ],
+   [
+    "Lou Amundson",
+    3.18714e-100
+   ],
+   [
+    "Leandro Barbosa",
+    2.07572e-100
+   ],
+   [
+    "Carl Landry",
+    5.57671e-101
+   ],
+   [
+    "Brook Lopez",
+    2.33105e-104
+   ],
+   [
+    "Solomon Hill",
+    1.39324e-104
+   ],
+   [
+    "Hedo T\u00fcrko\u011flu",
+    3.16763e-106
+   ],
+   [
+    "Devin Harris",
+    1.61915e-107
+   ],
+   [
+    "Chris Johnson",
+    1.76239e-117
+   ],
+   [
+    "Earl Watson",
+    1.01407e-127
+   ],
+   [
+    "Chris Singleton",
+    5.00815e-128
+   ],
+   [
+    "Quincy Pondexter",
+    1.07967e-140
+   ]
+  ]
+ },
+ {
+  "season": "2013-14",
+  "year": 2014,
+  "snapshot": "03-01",
+  "cutoff": "2014-03-01",
+  "min_team_games": 55,
+  "mean_team_games": 58.0,
+  "award": "MIP",
+  "predicted": "Lance Stephenson",
+  "predicted_share": 0.20233730040130546,
+  "actual": "Goran Dragi\u0107",
+  "winner_rank": 12,
+  "winner_share": 0.017463145071253617,
+  "top1": 0,
+  "top3": 0,
+  "winner_in_pool": 1,
+  "log_loss": 4.047662614708902,
+  "pool": 71,
+  "simulated_65": 0,
+  "shares": [
+   [
+    "Lance Stephenson",
+    0.202337
+   ],
+   [
+    "Isaiah Thomas",
+    0.15021
+   ],
+   [
+    "DeMar DeRozan",
+    0.0769305
+   ],
+   [
+    "Reggie Jackson",
+    0.0739744
+   ],
+   [
+    "Anthony Davis",
+    0.06567
+   ],
+   [
+    "Andre Drummond",
+    0.053291
+   ],
+   [
+    "Tony Wroten",
+    0.0437523
+   ],
+   [
+    "DeMarcus Cousins",
+    0.0417831
+   ],
+   [
+    "Kyle Lowry",
+    0.027659
+   ],
+   [
+    "Jared Sullinger",
+    0.0188344
+   ],
+   [
+    "Trevor Ariza",
+    0.0185786
+   ],
+   [
+    "Goran Dragi\u0107",
+    0.0174631
+   ],
+   [
+    "Alec Burks",
+    0.0147353
+   ],
+   [
+    "Kevin Martin",
+    0.014563
+   ],
+   [
+    "Gerald Green",
+    0.0141306
+   ],
+   [
+    "Jodie Meeks",
+    0.0114109
+   ],
+   [
+    "Serge Ibaka",
+    0.0101633
+   ],
+   [
+    "Gordon Hayward",
+    0.00964839
+   ],
+   [
+    "Markieff Morris",
+    0.00938802
+   ],
+   [
+    "Paul Millsap",
+    0.00848484
+   ],
+   [
+    "Taj Gibson",
+    0.00782147
+   ],
+   [
+    "Arron Afflalo",
+    0.00700415
+   ],
+   [
+    "Wesley Matthews",
+    0.00673609
+   ],
+   [
+    "Brandon Knight",
+    0.00663252
+   ],
+   [
+    "Ty Lawson",
+    0.00625208
+   ],
+   [
+    "Damian Lillard",
+    0.00599702
+   ],
+   [
+    "Paul George",
+    0.0058933
+   ],
+   [
+    "Nick Young",
+    0.00542603
+   ],
+   [
+    "Mike Conley",
+    0.00532483
+   ],
+   [
+    "Al Jefferson",
+    0.00526898
+   ],
+   [
+    "Chandler Parsons",
+    0.00503026
+   ],
+   [
+    "LaMarcus Aldridge",
+    0.00444003
+   ],
+   [
+    "Rudy Gay",
+    0.00427366
+   ],
+   [
+    "Bradley Beal",
+    0.00414612
+   ],
+   [
+    "Kemba Walker",
+    0.00406212
+   ],
+   [
+    "Jamal Crawford",
+    0.00361307
+   ],
+   [
+    "Jeff Green",
+    0.00345471
+   ],
+   [
+    "Klay Thompson",
+    0.00326904
+   ],
+   [
+    "Spencer Hawes",
+    0.00300216
+   ],
+   [
+    "Nikola Pekovi\u0107",
+    0.00272535
+   ],
+   [
+    "Avery Bradley",
+    0.00263101
+   ],
+   [
+    "Thaddeus Young",
+    0.00257931
+   ],
+   [
+    "Evan Turner",
+    0.00193028
+   ],
+   [
+    "Brandon Jennings",
+    0.00188346
+   ],
+   [
+    "Jeff Teague",
+    0.0016129
+   ],
+   [
+    "Monta Ellis",
+    0.000718057
+   ],
+   [
+    "Gerald Henderson",
+    0.000682539
+   ],
+   [
+    "Wilson Chandler",
+    0.000663368
+   ],
+   [
+    "Chris Bosh",
+    0.000491965
+   ],
+   [
+    "Eric Gordon",
+    0.000490518
+   ],
+   [
+    "Pau Gasol",
+    0.000444134
+   ],
+   [
+    "Rodney Stuckey",
+    0.000426131
+   ],
+   [
+    "Nen\u00ea",
+    0.000407502
+   ],
+   [
+    "Dion Waiters",
+    0.000363491
+   ],
+   [
+    "Zach Randolph",
+    0.000307569
+   ],
+   [
+    "Luol Deng",
+    0.000190259
+   ],
+   [
+    "Greg Monroe",
+    0.000175631
+   ],
+   [
+    "David Lee",
+    0.000167774
+   ],
+   [
+    "Nikola Vu\u010devi\u0107",
+    0.000110555
+   ],
+   [
+    "Josh Smith",
+    9.83404e-05
+   ],
+   [
+    "Andrea Bargnani",
+    7.06843e-05
+   ],
+   [
+    "Tobias Harris",
+    6.40177e-05
+   ],
+   [
+    "David West",
+    4.02357e-05
+   ],
+   [
+    "Joe Johnson",
+    3.92664e-05
+   ],
+   [
+    "Carlos Boozer",
+    2.95419e-05
+   ],
+   [
+    "Marc Gasol",
+    1.3135e-08
+   ],
+   [
+    "Jrue Holiday",
+    4.37124e-09
+   ],
+   [
+    "Al Horford",
+    5.88941e-13
+   ],
+   [
+    "JJ Redick",
+    3.70756e-13
+   ],
+   [
+    "Eric Bledsoe",
+    4.38865e-21
+   ],
+   [
+    "Ryan Anderson",
+    2.16405e-29
+   ]
+  ]
+ },
+ {
+  "season": "2013-14",
+  "year": 2014,
+  "snapshot": "03-01",
+  "cutoff": "2014-03-01",
+  "min_team_games": 55,
+  "mean_team_games": 58.0,
+  "award": "SMOY",
+  "predicted": "Jamal Crawford",
+  "predicted_share": 0.9727642486267934,
+  "actual": "Jamal Crawford",
+  "winner_rank": 1,
+  "winner_share": 0.9727642486267934,
+  "top1": 1,
+  "top3": 1,
+  "winner_in_pool": 1,
+  "log_loss": 0.027613519445986973,
+  "pool": 15,
+  "simulated_65": 0,
+  "shares": [
+   [
+    "Jamal Crawford",
+    0.972764
+   ],
+   [
+    "Manu Gin\u00f3bili",
+    0.00903353
+   ],
+   [
+    "Marco Belinelli",
+    0.00638593
+   ],
+   [
+    "Taj Gibson",
+    0.00524035
+   ],
+   [
+    "Markieff Morris",
+    0.00403917
+   ],
+   [
+    "Vince Carter",
+    0.000884448
+   ],
+   [
+    "Nick Young",
+    0.000725731
+   ],
+   [
+    "Andray Blatche",
+    0.000246831
+   ],
+   [
+    "Alec Burks",
+    0.000186386
+   ],
+   [
+    "Dion Waiters",
+    0.000156285
+   ],
+   [
+    "Rodney Stuckey",
+    9.55995e-05
+   ],
+   [
+    "Tyreke Evans",
+    8.73492e-05
+   ],
+   [
+    "J.R. Smith",
+    7.93095e-05
+   ],
+   [
+    "Enes Freedom",
+    6.54969e-05
+   ],
+   [
+    "Tony Wroten",
+    9.33472e-06
+   ]
+  ]
+ },
+ {
+  "season": "2013-14",
+  "year": 2014,
+  "snapshot": "03-01",
+  "cutoff": "2014-03-01",
+  "min_team_games": 55,
+  "mean_team_games": 58.0,
+  "award": "COY",
+  "predicted": "Jeff Hornacek",
+  "predicted_share": 0.2767624764377394,
+  "actual": "Gregg Popovich",
+  "winner_rank": 6,
+  "winner_share": 0.033944614819213896,
+  "top1": 0,
+  "top3": 0,
+  "winner_in_pool": 1,
+  "log_loss": 3.3830250584953254,
+  "pool": 30,
+  "shares": [
+   [
+    "Jeff Hornacek",
+    0.276762
+   ],
+   [
+    "Terry Stotts",
+    0.27647
+   ],
+   [
+    "Frank Vogel",
+    0.132628
+   ],
+   [
+    "Scott Brooks",
+    0.077945
+   ],
+   [
+    "Dwane Casey",
+    0.0521978
+   ],
+   [
+    "Gregg Popovich",
+    0.0339446
+   ],
+   [
+    "Kevin McHale",
+    0.0283153
+   ],
+   [
+    "Erik Spoelstra",
+    0.0257939
+   ],
+   [
+    "Steve Clifford",
+    0.0216627
+   ],
+   [
+    "Rick Carlisle",
+    0.0182599
+   ],
+   [
+    "Doc Rivers",
+    0.0090371
+   ],
+   [
+    "Mark Jackson",
+    0.00846711
+   ],
+   [
+    "Randy Wittman",
+    0.00830955
+   ],
+   [
+    "Rick Adelman",
+    0.00575939
+   ],
+   [
+    "Dave Joerger",
+    0.00345442
+   ],
+   [
+    "Tyrone Corbin",
+    0.00320838
+   ],
+   [
+    "Mike Budenholzer",
+    0.00304063
+   ],
+   [
+    "Jacque Vaughn",
+    0.00206624
+   ],
+   [
+    "Brett Brown",
+    0.00200367
+   ],
+   [
+    "Brad Stevens",
+    0.00187177
+   ],
+   [
+    "Tom Thibodeau",
+    0.00171326
+   ],
+   [
+    "Michael Malone",
+    0.00151944
+   ],
+   [
+    "Monty Williams",
+    0.00121617
+   ],
+   [
+    "Maurice Cheeks",
+    0.000992175
+   ],
+   [
+    "Brian Shaw",
+    0.00086294
+   ],
+   [
+    "Mike Brown",
+    0.000792893
+   ],
+   [
+    "Jason Kidd",
+    0.000752231
+   ],
+   [
+    "Mike D'Antoni",
+    0.000613048
+   ],
+   [
+    "Larry Drew",
+    0.000173578
+   ],
+   [
+    "Mike Woodson",
+    0.000166648
+   ]
+  ]
+ }
+]

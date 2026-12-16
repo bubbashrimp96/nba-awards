@@ -1,0 +1,230 @@
+{
+ "COY": {
+  "02-01": {
+   "seasons": 25,
+   "top1": 10,
+   "top3": 16,
+   "winner_in_pool": 25,
+   "mean_log_loss": 2.225418651327664,
+   "median_log_loss": 1.908000998897132,
+   "mean_top_share": 0.34406692819369716
+  },
+  "03-01": {
+   "seasons": 25,
+   "top1": 10,
+   "top3": 18,
+   "winner_in_pool": 25,
+   "mean_log_loss": 1.8879347604206773,
+   "median_log_loss": 1.545003880179625,
+   "mean_top_share": 0.34790529873005893
+  },
+  "12-15": {
+   "seasons": 23,
+   "top1": 3,
+   "top3": 9,
+   "winner_in_pool": 23,
+   "mean_log_loss": 2.8225306386536033,
+   "median_log_loss": 2.6226174697596716,
+   "mean_top_share": 0.35529176388926725
+  },
+  "final": {
+   "seasons": 25,
+   "top1": 11,
+   "top3": 21,
+   "winner_in_pool": 25,
+   "mean_log_loss": 1.5999559071430864,
+   "median_log_loss": 1.404703287215518,
+   "mean_top_share": 0.32330556026208745
+  }
+ },
+ "DPOY": {
+  "02-01": {
+   "seasons": 25,
+   "top1": 11,
+   "top3": 16,
+   "winner_in_pool": 25,
+   "mean_log_loss": 3.5116692561081675,
+   "median_log_loss": 1.6713767717023504,
+   "mean_top_share": 0.4354062014494329
+  },
+  "03-01": {
+   "seasons": 25,
+   "top1": 11,
+   "top3": 18,
+   "winner_in_pool": 25,
+   "mean_log_loss": 2.3617905184816728,
+   "median_log_loss": 1.2733684801490806,
+   "mean_top_share": 0.4444774120343009
+  },
+  "12-15": {
+   "seasons": 23,
+   "top1": 7,
+   "top3": 11,
+   "winner_in_pool": 23,
+   "mean_log_loss": 3.8476562212882515,
+   "median_log_loss": 2.6191927635064762,
+   "mean_top_share": 0.39287422774951414
+  },
+  "final": {
+   "seasons": 25,
+   "top1": 17,
+   "top3": 18,
+   "winner_in_pool": 25,
+   "mean_log_loss": 1.5907334212811888,
+   "median_log_loss": 1.0314036490586553,
+   "mean_top_share": 0.5084302718453434
+  }
+ },
+ "MIP": {
+  "02-01": {
+   "seasons": 25,
+   "top1": 8,
+   "top3": 13,
+   "winner_in_pool": 24,
+   "mean_log_loss": 3.431931753452478,
+   "median_log_loss": 2.266432381895335,
+   "mean_top_share": 0.4307575967554413
+  },
+  "03-01": {
+   "seasons": 25,
+   "top1": 9,
+   "top3": 17,
+   "winner_in_pool": 24,
+   "mean_log_loss": 3.2612366157035826,
+   "median_log_loss": 2.0184901395343826,
+   "mean_top_share": 0.44511415244957625
+  },
+  "12-15": {
+   "seasons": 23,
+   "top1": 8,
+   "top3": 10,
+   "winner_in_pool": 22,
+   "mean_log_loss": 3.8783647057463013,
+   "median_log_loss": 2.8029232353767624,
+   "mean_top_share": 0.3334074439844802
+  },
+  "final": {
+   "seasons": 25,
+   "top1": 9,
+   "top3": 13,
+   "winner_in_pool": 25,
+   "mean_log_loss": 1.9174005466685207,
+   "median_log_loss": 1.8002732072702776,
+   "mean_top_share": 0.4067501021862247
+  }
+ },
+ "MVP": {
+  "02-01": {
+   "seasons": 25,
+   "top1": 15,
+   "top3": 19,
+   "winner_in_pool": 25,
+   "mean_log_loss": 2.5617811974920492,
+   "median_log_loss": 0.7396679551429974,
+   "mean_top_share": 0.7425822937146421
+  },
+  "03-01": {
+   "seasons": 25,
+   "top1": 15,
+   "top3": 22,
+   "winner_in_pool": 25,
+   "mean_log_loss": 1.859816646946347,
+   "median_log_loss": 0.7403196272334537,
+   "mean_top_share": 0.7084433017037901
+  },
+  "12-15": {
+   "seasons": 23,
+   "top1": 9,
+   "top3": 13,
+   "winner_in_pool": 22,
+   "mean_log_loss": 4.301501923836563,
+   "median_log_loss": 1.7926531966200088,
+   "mean_top_share": 0.6263556461855887
+  },
+  "final": {
+   "seasons": 25,
+   "top1": 17,
+   "top3": 24,
+   "winner_in_pool": 25,
+   "mean_log_loss": 1.6642065421695926,
+   "median_log_loss": 0.498880344336407,
+   "mean_top_share": 0.7586444626388367
+  }
+ },
+ "ROY": {
+  "02-01": {
+   "seasons": 25,
+   "top1": 21,
+   "top3": 25,
+   "winner_in_pool": 25,
+   "mean_log_loss": 0.7163635883610203,
+   "median_log_loss": 0.16920435089633942,
+   "mean_top_share": 0.8200214357052303
+  },
+  "03-01": {
+   "seasons": 25,
+   "top1": 19,
+   "top3": 24,
+   "winner_in_pool": 25,
+   "mean_log_loss": 0.6133141667379557,
+   "median_log_loss": 0.12310301804909529,
+   "mean_top_share": 0.8219942624945163
+  },
+  "12-15": {
+   "seasons": 23,
+   "top1": 13,
+   "top3": 19,
+   "winner_in_pool": 22,
+   "mean_log_loss": 2.769640921867769,
+   "median_log_loss": 0.43693120516203465,
+   "mean_top_share": 0.7828375420802286
+  },
+  "final": {
+   "seasons": 25,
+   "top1": 23,
+   "top3": 25,
+   "winner_in_pool": 25,
+   "mean_log_loss": 0.35438796688255153,
+   "median_log_loss": 0.16333540414829964,
+   "mean_top_share": 0.8178862737241929
+  }
+ },
+ "SMOY": {
+  "02-01": {
+   "seasons": 25,
+   "top1": 12,
+   "top3": 17,
+   "winner_in_pool": 23,
+   "mean_log_loss": 4.137232852415573,
+   "median_log_loss": 1.1105329489622044,
+   "mean_top_share": 0.6684872401080093
+  },
+  "03-01": {
+   "seasons": 25,
+   "top1": 13,
+   "top3": 21,
+   "winner_in_pool": 23,
+   "mean_log_loss": 4.351637931529039,
+   "median_log_loss": 0.9303773795269266,
+   "mean_top_share": 0.6461701105971684
+  },
+  "12-15": {
+   "seasons": 23,
+   "top1": 7,
+   "top3": 15,
+   "winner_in_pool": 21,
+   "mean_log_loss": 5.039978884939456,
+   "median_log_loss": 1.5661518398251943,
+   "mean_top_share": 0.6479875940894965
+  },
+  "final": {
+   "seasons": 25,
+   "top1": 18,
+   "top3": 24,
+   "winner_in_pool": 25,
+   "mean_log_loss": 1.5834387105823486,
+   "median_log_loss": 0.44970155094189634,
+   "mean_top_share": 0.6910240673800958
+  }
+ }
+}

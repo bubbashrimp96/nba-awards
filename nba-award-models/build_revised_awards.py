@@ -45,7 +45,7 @@ for award in ('MVP','ROY','DPOY','MIP','SMOY'):
             if award=='DPOY':
                 row['prior_dpoy_votes']=float(player.prior_dpoy_votes);row['prior_all_defense']=float(player.prior_all_defense)
                 row['team_defensive_rank']=float(player.team_defensive_rank);row['team_wins']=float(player.team_wins)
-            if award=='SMOY':row['conference_seed']=float(player.conference_seed)
+            if award=='SMOY':row['team_wins']=float(player.team_wins)
             rankings.append(row)
     final=ns['fit'](groups,baseline['half_life'],baseline['regularization'],columns)
     model=dict(baseline,variant='revised_2000_01_balanced_penalties_and_team_context',features=columns,coefficients=final.tolist(),

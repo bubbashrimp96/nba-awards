@@ -75,9 +75,14 @@ def projected_wins(year):
             link = cells.get('team_name') and cells['team_name'].find('a')
             if not link or f'/{year}.html' not in link['href']:
                 continue
-            rows.append(dict(Tm=link['href'].split('/')[2], projected_wins=float(cells['wins_avg'].get_text(strip=True)),
-                             projected_losses=float(cells['losses_avg'].get_text(strip=True)),
-                             projected_record_basis=cells['win_loss_current'].get_text(strip=True)))
+            def num(stat):
+                try:
+                    return float(cells[stat].get_text(strip=True))
+                except (KeyError, ValueError):
+                    return np.nan
+            rows.append(dict(Tm=link['href'].split('/')[2], projected_wins=num('wins_avg'), projected_losses=num('losses_avg'),
+                             projected_record_basis=cells['win_loss_current'].get_text(strip=True),
+                             sos=num('sos'), rsos=num('rsos'), srs=num('srs')))
     frame = pd.DataFrame(rows)
     return frame if len(frame) == 30 and frame.Tm.is_unique else None
 
@@ -88,7 +93,14 @@ def odds_wins(year):
     if not path.exists():
         return None
     teams = json.loads(path.read_text())['teams']
-    return pd.DataFrame([dict(Tm=tm, odds_wins=t['expected_wins'], odds_line=t['line']) for tm, t in teams.items()])
+    return pd.DataFrame([dict(Tm=tm, odds_wins=t['expected_wins'], odds_line=t['line'], odds_books=t.get('books', 0),
+                              odds_quality=t.get('quality', '')) for tm, t in teams.items()])
+
+
+# A team's market total is used only when it is well supported and plausible; otherwise Basketball Reference's
+# simulation (or pace) stands. Single-book and suspended markets have shown stale preseason lines (OKC 61.5 at 13-12).
+MIN_MARKET_BOOKS = 3
+MAX_REST_RATE_GAP = 0.25  # implied rest-of-season win rate vs Basketball Reference's
 
 
 def standings(year, use_odds=True):
@@ -120,7 +132,15 @@ def standings(year, use_odds=True):
     odds = odds_wins(year) if use_odds else None
     if odds is not None:
         frame = frame.merge(odds, on='Tm', how='left')
-        have = frame.odds_wins.notna()
+        remaining = (SEASON_GAMES - frame.games_to_date).clip(lower=1)
+        market_rate = (frame.odds_wins - frame.wins_to_date) / remaining
+        reference_rate = (frame.team_wins - frame.wins_to_date) / remaining  # BBRef projection or pace, set above
+        supported = frame.odds_books.fillna(0).ge(MIN_MARKET_BOOKS) & ~frame.odds_quality.fillna('').str.contains('suspension')
+        plausible = market_rate.between(0.1, 0.9) & (market_rate - reference_rate).abs().le(MAX_REST_RATE_GAP)
+        frame['market_rejected'] = frame.odds_wins.notna() & ~(supported & plausible)
+        frame['market_rejected_reason'] = np.where(~frame.market_rejected, '',
+                                                   np.where(~supported, 'thin or suspended market', 'implausible vs record and projection'))
+        have = frame.odds_wins.notna() & ~frame.market_rejected
         frame.loc[have, 'team_wins'] = frame.loc[have, 'odds_wins']
         frame.loc[have, 'team_losses'] = SEASON_GAMES - frame.loc[have, 'odds_wins']
         frame.loc[have, 'team_wins_source'] = 'sportsbook_win_totals'
@@ -281,6 +301,7 @@ def build(year):
 def dummy_labels(year, stats, teams):
     """Model groups are only built for seasons with a winner; tag one pool member per award (ignored when scoring)."""
     history = pd.read_csv(ROOT / 'data/basketball_stats.csv', usecols=['PlayerID', 'Season', 'PTS'])
+    history = history[history.Season < season_label(year)]  # earlier seasons only (matters when backtesting a past season)
     veteran = stats.PlayerID.isin(history.PlayerID)
     last = history[history.Season == season_label(year - 1)].set_index('PlayerID').PTS
     single_team = stats.Tm.isin(teams.Tm)
@@ -300,9 +321,12 @@ def dummy_labels(year, stats, teams):
     return labels
 
 
-def install(year):
-    """Patch file reads in this process so every model pipeline sees the current season."""
-    overlay = build(year)
+def install(year, overlay=None):
+    """Patch file reads in this process so every model pipeline sees the current season.
+
+    `overlay` (same keys as build(year)) replaces the live download, e.g. inseason.overlay() for the in-season backtest.
+    """
+    overlay = build(year) if overlay is None else overlay
     stats, teams = overlay['stats'], overlay['teams']
     import fetch_qualified_ranks
     original_read_csv = pd.read_csv
@@ -311,6 +335,11 @@ def install(year):
     def with_rows(frame, extra, keys):
         extra = extra.reindex(columns=frame.columns)
         frame = frame[~frame.set_index(keys).index.isin(extra.set_index(keys).index)]
+        # The overlay is the whole season: drop any stored rows for it (none live; full-season rows in a backtest).
+        for column, value in (('Season', season_label(year)), ('year', year)):
+            if column in frame.columns and column in keys:
+                frame = frame[frame[column] != value]
+                break
         return pd.concat([frame, extra], ignore_index=True)
 
     labels_now = dummy_labels(year, stats, teams)  # before patching: compares against true history
@@ -323,6 +352,8 @@ def install(year):
             return frame
         if kwargs.get('usecols') is not None:
             if name.endswith('data/basketball_stats.csv'):
+                if 'Season' in frame.columns:
+                    frame = frame[frame.Season != season_label(year)]
                 return pd.concat([frame, stats[list(kwargs['usecols'])]], ignore_index=True)
             return frame
         if name.endswith('data/basketball_stats.csv'):

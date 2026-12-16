@@ -19,9 +19,9 @@
   },
   "SMOY": {
     "seasons": 26,
-    "correct": 18,
+    "correct": 20,
     "top3": 26,
-    "mean_log_loss": 0.7758369448703432
+    "mean_log_loss": 0.7668375752924744
   },
   "MIP": {
     "seasons": 26,

@@ -138,7 +138,8 @@ def defensive_reputation():
 def features_for(award):
     columns=previous_models()[award]['features'].copy()
     if award=='DPOY':columns=[c for c in columns if c!='DRB']+['team_defensive_rank','team_wins','prior_dpoy_votes','prior_all_defense']
-    if award=='SMOY':columns+=['conference_seed']
+    # 6MOY: team wins rather than conference seed (backtest 2001-26: 20/26 vs 18/26 winners first, log loss 0.767 vs 0.776).
+    if award=='SMOY':columns+=['team_wins']
     if award=='MIP':columns=[c for c in columns if c!='availability_exponential']+MIP_TEAM_FEATURES+MIP_ARCHETYPE_FEATURES+MIP_EXPECTATION_FEATURES+['availability_exponential']
     return columns
 

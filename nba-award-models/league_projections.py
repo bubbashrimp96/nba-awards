@@ -30,9 +30,12 @@ def standings(teams,names=None):
                              games_played=int(team.games_to_date),current_rank=current_ranks[team.Tm],seed_change=current_ranks[team.Tm]-seed,
                              projected_wins=wins,projected_losses=82-wins,projected_win_pct=wins/82,
                              source=team.team_wins_source,source_label=SOURCE_LABELS.get(team.team_wins_source,team.team_wins_source),
+                             sos=number(team.get('sos')),rsos=number(team.get('rsos')),srs=number(team.get('srs')),
+                             market_wins=number(team.get('odds_wins')),market_rejected=bool(team.get('market_rejected',False)),
+                             market_rejected_reason=team.get('market_rejected_reason') or None,
                              zone='Top six' if seed<=6 else 'Play-in range' if seed<=10 else 'Outside top ten'))
         result[conference]=rows
-    return dict(conferences=result,method='Ranked by the same projected final wins used in the award models: sportsbook win totals first, Basketball Reference projected records second, current record pace last. Ties use current win percentage then team code; these are not official NBA tiebreakers.')
+    return dict(conferences=result,method='Ranked by the same projected final wins used in the award models: sportsbook win totals first when at least three books quote the team and the implied rest-of-season win rate is within 25 points of Basketball Reference\'s, otherwise Basketball Reference projected records, current record pace last. SOS, rSOS and SRS are Basketball Reference\'s. Ties use current win percentage then team code; these are not official NBA tiebreakers.')
 
 def allstars(stats,teams,names=None,current_teams=None):
     names=names or {};current_teams=current_teams or {}

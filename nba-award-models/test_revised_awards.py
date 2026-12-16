@@ -54,13 +54,16 @@ class RevisedAwardsTests(unittest.TestCase):
         self.assertIn('DRtg',self.models['DPOY']['features'])
         self.assertIn('team_defensive_rank',self.models['DPOY']['features'])
         self.assertIn('team_wins',self.models['DPOY']['features'])
-        self.assertIn('conference_seed',self.models['SMOY']['features'])
-        for award,feature in [('DPOY','team_defensive_rank'),('SMOY','conference_seed')]:
+        self.assertIn('team_wins',self.models['SMOY']['features'])
+        self.assertNotIn('conference_seed',self.models['SMOY']['features'])
+        for award,feature in [('DPOY','team_defensive_rank')]:
             rows=self.coefficients[(self.coefficients.award==award)&(self.coefficients.feature==feature)]
             self.assertEqual(len(rows),26)
             self.assertTrue((rows.coefficient<0).all())
-        rows=self.coefficients[(self.coefficients.award=='DPOY')&(self.coefficients.feature=='team_wins')]
-        self.assertTrue((rows.coefficient>=0).all())
+        for award in ('DPOY','SMOY'):
+            rows=self.coefficients[(self.coefficients.award==award)&(self.coefficients.feature=='team_wins')]
+            self.assertEqual(len(rows),26)
+            self.assertTrue((rows.coefficient>=0).all())
 
     def test_130_prior_only_comparisons_and_raw_curve_design(self):
         self.assertEqual(len(self.tests),130)

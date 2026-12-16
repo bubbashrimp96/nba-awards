@@ -1,6 +1,7 @@
 """Download daily odds movement for the in-progress season's awards since their markets opened.
 
-    python3 fetch_odds_history.py [--year 2027]
+    python3 fetch_odds_history.py [--year 2027]                  # all sources, ~7 min
+    python3 fetch_odds_history.py [--year 2027] --markets-only   # Polymarket + Kalshi only, fills recent days
 
 Sources (public JSON endpoints, plain requests):
   Oddschecker (US)  price-change history per bookmaker for each runner (FanDuel, DraftKings, BetMGM,
@@ -99,7 +100,7 @@ def polymarket(award, year):
     found = S.get(f'{POLY}/public-search', params={'q': wanted, 'limit_per_type': 20}, timeout=30).json()
     event = next(e for e in found.get('events') or [] if e.get('title', '').strip().lower() == wanted.lower() and not e.get('closed'))
     event = S.get(f'{POLY}/events', params={'slug': event['slug']}, timeout=30).json()[0]
-    series = {}
+    series, gone = {}, False
     for m in event['markets']:
         if m.get('closed') or not m.get('active'):
             continue
@@ -107,7 +108,15 @@ def polymarket(award, year):
         if not p or p < MIN_PROB:
             continue
         token = json.loads(m['clobTokenIds'])[0]
-        h = S.get('https://clob.polymarket.com/prices-history', params={'market': token, 'interval': 'max', 'fidelity': 1440}, timeout=30).json()
+        if gone:
+            series[(m.get('groupItemTitle') or m['question']).strip()] = {}
+            continue
+        response = S.get('https://clob.polymarket.com/prices-history', params={'market': token, 'interval': 'max', 'fidelity': 1440}, timeout=30)
+        if response.status_code == 410:  # endpoint retired: keep the runner, take its days from polymarket_snapshots()
+            gone = True
+            series[(m.get('groupItemTitle') or m['question']).strip()] = {}
+            continue
+        h = response.json()
         time.sleep(0.2)
         series[(m.get('groupItemTitle') or m['question']).strip()] = {day(pt['t']): float(pt['p']) for pt in h.get('history', [])}
     return dict(url=f'https://polymarket.com/event/{event["slug"]}', series=series)
@@ -136,13 +145,32 @@ def kalshi(award, year):
     return dict(url=f'https://kalshi.com/markets/{code.lower()}', series=series)
 
 
-def fetch(year, log=print):
+def polymarket_snapshots(year):
+    """Polymarket prices saved by every fetch_odds.py run (odds_history.csv), last quote per UTC day.
+    Polymarket's clob prices-history endpoint answers 410 Gone since Dec 2026, so these are its only daily points."""
+    import csv
+    path = ROOT / f'data/current/{year}/odds_history.csv'
+    days = {}
+    if path.exists():
+        with path.open() as handle:
+            for row in csv.DictReader(handle):
+                if row.get('polymarket'):
+                    days.setdefault(row['award'], {}).setdefault(name_key(row['name']), {})[row['fetched_at'][:10]] = float(row['polymarket'])
+    return days
+
+
+def fetch(year, log=print, markets_only=False):
+    """markets_only: refresh Polymarket + Kalshi (well under a minute) and keep the stored sportsbook history,
+    so days since the last full run are filled from the prediction markets."""
     today = datetime.now(timezone.utc).date()
     result, errors = {}, []
+    out = ROOT / f'data/current/{year}/odds_movement.json'
+    previous = json.loads(out.read_text()) if out.exists() else {}
+    snapshots = polymarket_snapshots(year)
     for award in AWARDS:
         sources = {}
         calls = [('polymarket', lambda: polymarket(award, year)), ('kalshi', lambda: kalshi(award, year))]
-        if award in OC_MARKETS:
+        if award in OC_MARKETS and not markets_only:
             calls.insert(0, ('sportsbooks', lambda: oddschecker(award, today)))
         for source, call in calls:
             try:
@@ -159,12 +187,31 @@ def fetch(year, log=print):
                 if len(name) > len(entry['name']) or not name.isascii():
                     entry['name'] = name
                 entry['sources'][source] = {d: round(v, 4) for d, v in sorted(points.items())}
-        result[award] = dict(players=list(players.values()),
-                             links={s: d['url'] for s, d in sources.items()},
-                             books=sources.get('sportsbooks', {}).get('books', []))
-    snapshot = dict(fetched_at=datetime.now(timezone.utc).isoformat(timespec='seconds'), method=__doc__.split('\n\n')[1].strip(),
-                    errors=errors, awards=result)
-    out = ROOT / f'data/current/{year}/odds_movement.json'
+        links = {s: d['url'] for s, d in sources.items()}
+        books = sources.get('sportsbooks', {}).get('books', [])
+        old = (previous.get('awards') or {}).get(award)
+        if old:
+            # Keep earlier points: a stored day stays unless this run returned that day (sportsbooks too when skipped).
+            for item in old['players']:
+                entry = players.setdefault(name_key(item['name']), dict(name=item['name'], sources={}))
+                for source, points in item['sources'].items():
+                    if source in sources and markets_only is False:
+                        continue
+                    merged = dict(points); merged.update(entry['sources'].get(source, {}))
+                    entry['sources'][source] = dict(sorted(merged.items()))
+            if markets_only:
+                links = {**old.get('links', {}), **links}
+                books = old.get('books', [])
+        for key, points in snapshots.get(award, {}).items():
+            if key in players:
+                series = players[key]['sources'].setdefault('polymarket', {})
+                for d, v in points.items():
+                    series.setdefault(d, round(v, 4))
+                players[key]['sources']['polymarket'] = dict(sorted(series.items()))
+        result[award] = dict(players=list(players.values()), links=links, books=books)
+    now = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    snapshot = dict(fetched_at=previous.get('fetched_at', now) if markets_only else now,
+                    markets_fetched_at=now, method=__doc__.split('\n\n')[1].strip(), errors=errors, awards=result)
     out.write_text(json.dumps(snapshot, ensure_ascii=False, separators=(',', ':')) + '\n')
     return snapshot
 
@@ -172,9 +219,10 @@ def fetch(year, log=print):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--year', type=int, default=2027)
+    parser.add_argument('--markets-only', action='store_true', help='Polymarket + Kalshi only; keep stored sportsbook history')
     args = parser.parse_args()
     try:
-        snap = fetch(args.year)
+        snap = fetch(args.year, markets_only=args.markets_only)
     except Exception as error:
         print('odds history fetch failed:', error, file=sys.stderr); sys.exit(1)
     for e in snap['errors']:

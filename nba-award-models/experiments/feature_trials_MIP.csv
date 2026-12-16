@@ -1,0 +1,9 @@
+trial,top1,top3,log_loss,median_ll,top1_2011,ll_2011
+live (cutoff + gate),10/26,14/26,1.908,1.816,6/16,1.95
++ role change,10/26,15/26,1.934,1.861,6/16,1.966
++ defence change,10/26,13/26,1.912,2.142,6/16,1.985
++ role + defence,10/26,14/26,1.945,2.067,6/16,2.004
+no PPG cutoff,8/26,14/26,2.234,2.127,5/16,2.12
+gate as fitted penalty,10/26,14/26,1.959,1.936,6/16,1.978
+"no cutoff, fitted gate",9/26,14/26,2.257,2.194,6/16,2.144
+"no cutoff, fitted gate, role + defence",8/26,13/26,2.314,2.427,6/16,2.198

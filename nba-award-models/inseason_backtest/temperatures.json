@@ -1,0 +1,206 @@
+{
+ "COY": {
+  "02-01": {
+   "T": 1.069,
+   "base": 2.225,
+   "calibrated": 2.222,
+   "loso": 2.268,
+   "n": 25,
+   "mean_games": 45.1
+  },
+  "03-01": {
+   "T": 0.857,
+   "base": 1.888,
+   "calibrated": 1.871,
+   "loso": 1.909,
+   "n": 25,
+   "mean_games": 56.9
+  },
+  "12-15": {
+   "T": 1.532,
+   "base": 2.823,
+   "calibrated": 2.687,
+   "loso": 2.728,
+   "n": 23,
+   "mean_games": 24.2
+  },
+  "final": {
+   "T": 0.572,
+   "base": 1.6,
+   "calibrated": 1.413,
+   "loso": 1.444,
+   "n": 25,
+   "mean_games": 80.3
+  }
+ },
+ "DPOY": {
+  "02-01": {
+   "T": 1.494,
+   "base": 3.512,
+   "calibrated": 3.217,
+   "loso": 3.424,
+   "n": 25,
+   "mean_games": 45.1
+  },
+  "03-01": {
+   "T": 1.159,
+   "base": 2.362,
+   "calibrated": 2.33,
+   "loso": 2.408,
+   "n": 25,
+   "mean_games": 56.9
+  },
+  "12-15": {
+   "T": 1.582,
+   "base": 3.848,
+   "calibrated": 3.464,
+   "loso": 3.577,
+   "n": 23,
+   "mean_games": 24.2
+  },
+  "final": {
+   "T": 0.926,
+   "base": 1.591,
+   "calibrated": 1.584,
+   "loso": 1.62,
+   "n": 25,
+   "mean_games": 80.3
+  }
+ },
+ "MIP": {
+  "02-01": {
+   "T": 1.026,
+   "base": 2.136,
+   "calibrated": 2.135,
+   "loso": 2.161,
+   "n": 24,
+   "mean_games": 45.2
+  },
+  "03-01": {
+   "T": 0.947,
+   "base": 1.958,
+   "calibrated": 1.955,
+   "loso": 1.984,
+   "n": 24,
+   "mean_games": 56.9
+  },
+  "12-15": {
+   "T": 1.096,
+   "base": 2.485,
+   "calibrated": 2.476,
+   "loso": 2.516,
+   "n": 22,
+   "mean_games": 24.4
+  },
+  "final": {
+   "T": 0.911,
+   "base": 1.917,
+   "calibrated": 1.909,
+   "loso": 1.933,
+   "n": 25,
+   "mean_games": 80.3
+  }
+ },
+ "MVP": {
+  "02-01": {
+   "T": 2.083,
+   "base": 2.562,
+   "calibrated": 1.963,
+   "loso": 2.157,
+   "n": 25,
+   "mean_games": 45.1
+  },
+  "03-01": {
+   "T": 1.719,
+   "base": 1.86,
+   "calibrated": 1.591,
+   "loso": 1.698,
+   "n": 25,
+   "mean_games": 56.9
+  },
+  "12-15": {
+   "T": 2.308,
+   "base": 2.927,
+   "calibrated": 2.224,
+   "loso": 2.317,
+   "n": 22,
+   "mean_games": 24.0
+  },
+  "final": {
+   "T": 1.644,
+   "base": 1.664,
+   "calibrated": 1.43,
+   "loso": 1.62,
+   "n": 25,
+   "mean_games": 80.3
+  }
+ },
+ "ROY": {
+  "02-01": {
+   "T": 1.208,
+   "base": 0.716,
+   "calibrated": 0.698,
+   "loso": 0.813,
+   "n": 25,
+   "mean_games": 45.1
+  },
+  "03-01": {
+   "T": 1.117,
+   "base": 0.613,
+   "calibrated": 0.608,
+   "loso": 0.669,
+   "n": 25,
+   "mean_games": 56.9
+  },
+  "12-15": {
+   "T": 1.629,
+   "base": 1.326,
+   "calibrated": 1.133,
+   "loso": 1.182,
+   "n": 22,
+   "mean_games": 24.3
+  },
+  "final": {
+   "T": 0.699,
+   "base": 0.354,
+   "calibrated": 0.32,
+   "loso": 0.565,
+   "n": 25,
+   "mean_games": 80.3
+  }
+ },
+ "SMOY": {
+  "02-01": {
+   "T": 1.519,
+   "base": 1.494,
+   "calibrated": 1.38,
+   "loso": 1.453,
+   "n": 23,
+   "mean_games": 45.0
+  },
+  "03-01": {
+   "T": 1.833,
+   "base": 1.727,
+   "calibrated": 1.492,
+   "loso": 1.666,
+   "n": 23,
+   "mean_games": 56.8
+  },
+  "12-15": {
+   "T": 2.164,
+   "base": 2.231,
+   "calibrated": 1.802,
+   "loso": 1.871,
+   "n": 21,
+   "mean_games": 24.3
+  },
+  "final": {
+   "T": 1.712,
+   "base": 1.583,
+   "calibrated": 1.393,
+   "loso": 1.618,
+   "n": 25,
+   "mean_games": 80.3
+  }
+ }
+}

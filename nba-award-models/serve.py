@@ -4,8 +4,9 @@
     python3 serve.py --port 8080
 
 Endpoints used by the Projections page:
-  POST /api/refresh     re-download season-to-date sources (fetch_current.py), team win totals (fetch_team_wins.py)
-                        and odds (fetch_odds.py), then re-project
+  POST /api/refresh     re-download season-to-date sources (fetch_current.py), team win totals (fetch_team_wins.py),
+                        odds (fetch_odds.py) and Kalshi/Polymarket movement (fetch_odds_history.py --markets-only)
+                        then re-project
   POST /api/odds        re-download Polymarket/Kalshi award odds only (a few seconds), then re-project
   POST /api/odds-history  re-download daily odds movement (fetch_odds_history.py, a few minutes), then re-project
   POST /api/clutch      body = clutch table copied from NBA.com; saved, then re-project
@@ -259,6 +260,11 @@ class Handler(SimpleHTTPRequestHandler):
                 except RuntimeError as error:  # stats refresh still counts if the markets are down
                     print(f'Market odds fetch failed: {error}', flush=True)
                     message += '; market odds unavailable, retaining saved odds'
+                refresh_progress(percent=86,stage='Filling odds movement from prediction markets')
+                try:  # Kalshi daily candles + saved Polymarket quotes, so the chart has no gap since the last full history run
+                    run('fetch_odds_history.py', '--year', str(YEAR), '--markets-only')
+                except RuntimeError as error:
+                    print(f'Prediction-market history fetch failed: {error}', flush=True)
             elif self.path == '/api/odds-history':
                 run('fetch_odds_history.py', '--year', str(YEAR))
                 message = 'Fetched odds movement and re-projected'
