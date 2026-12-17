@@ -44,7 +44,8 @@ def season_label(year):
 def name_key(name):
     name = unicodedata.normalize('NFKD', str(name))
     name = ''.join(c for c in name if not unicodedata.combining(c)).lower()
-    return re.sub(r'[^a-z]', '', re.sub(r'\b(jr|sr|ii|iii|iv)\b\.?', '', name))
+    key = re.sub(r'[^a-z]', '', re.sub(r'\b(jr|sr|ii|iii|iv)\b\.?', '', name))
+    return {'nahshonhyland': 'boneshyland'}.get(key, key)
 
 
 def team_code(name, year):

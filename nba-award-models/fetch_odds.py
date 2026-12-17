@@ -40,7 +40,12 @@ def name_key(name):
     text = unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode().lower()
     text = re.sub(r"[.'’`-]", '', text)
     text = re.sub(r'\b(jr|sr|ii|iii|iv)\b', '', text)
-    return ' '.join(text.split())
+    text = ' '.join(text.split())
+    return NAME_ALIASES.get(text, text)
+
+
+# Books that list a player under a different first name (sportsbooks: NahShon Hyland; exchanges, ESPN: Bones Hyland).
+NAME_ALIASES = {'nahshon hyland': 'bones hyland'}
 
 
 def price(bid, ask, last):

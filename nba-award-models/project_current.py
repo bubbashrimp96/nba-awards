@@ -280,6 +280,7 @@ def attach_odds(year, awards):
             p = books.get(name_key(row['player']))
             row['market'] = p['market'] if p else None
             row['market_sources'] = p['sources'] if p else {}
+        item['_market_prices'] = {p['name']: p['market'] for p in books.values()}  # every priced player, for the Form tracker
         model = {name_key(r['player']): r for r in ranking}
         ranked = sorted(books.items(), key=lambda kv: (-kv[1]['market'], kv[1]['name']))[:MARKET_TOP]
         item['market_top'] = [dict(rank=i, player=model[k]['player'] if k in model else p['name'], market=p['market'], market_sources=p['sources'], wide=False,
@@ -372,6 +373,13 @@ def attach_movement(year, awards):
         source = data['awards'].get(award)
         if not source or item.get('error') or not source['players']:
             continue
+        # One row per player even when books spell the name differently (fetch_odds.NAME_ALIASES).
+        merged = {}
+        for p in source['players']:
+            row = merged.setdefault(name_key(p['name']), dict(p, sources={}))
+            for s, points in p['sources'].items():
+                row['sources'].setdefault(s, {}).update(points or {})
+        source = dict(source, players=list(merged.values()))
         days = sorted({d for p in source['players'] for s in p['sources'].values() for d in s})
         if not days:
             continue
@@ -519,9 +527,16 @@ def main(year):
     except Exception as error:  # history is a side record; it must never block a projection
         print(f'model history not saved: {type(error).__name__}: {error}')
     movement = attach_movement(year, awards)  # before attach_odds, which drops the internal rankings
+    model_rankings = {award: list(item.get('_ranking') or []) for award, item in awards.items()}
     odds = attach_odds(year, awards)
+    import game_logs
+    try:
+        form = game_logs.build(year, awards, model_rankings, stats)
+    except Exception as error:  # the form tracker is a side page; it must never block a projection
+        form = dict(error=f'{type(error).__name__}: {error}')
     for item in awards.values():
         item.pop('_ranking', None)
+        item.pop('_market_prices', None)
     manifest_path = ROOT / f'data/current/{year}/raw/manifest.json'
     manifest = json.loads(manifest_path.read_text()) if manifest_path.exists() else {}
     projections = dict(
@@ -537,7 +552,8 @@ def main(year):
                'league and conference positions and seeds rank teams by those wins. '
                'Scored with each award’s final model fitted on all completed seasons. Shares are tempered to the in-season backtest (calibration.py) where that improved accuracy at this stage of the season; Clutch POY is uncalibrated.',
         odds=odds, movement=movement, awards=awards, conference_standings=league_standings, all_stars=all_stars,
-        injuries=injury_rows(year, stats), players=player_list(stats, year), calendar=team_calendar(year, teams))
+        injuries=injury_rows(year, stats), players=player_list(stats, year), calendar=team_calendar(year, teams),
+        game_logs=form)
     attach_teams(year, awards)
     OUTPUT.write_text(json.dumps(projections, ensure_ascii=False, indent=1) + '\n')
     embed(projections)

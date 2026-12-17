@@ -25,6 +25,8 @@ def sources(year):
     pages['playoff_prob'] = 'https://www.basketball-reference.com/friv/playoff_prob.html'
     pages['espn_standings'] = f'https://site.web.api.espn.com/apis/v2/sports/basketball/nba/standings?season={year}&type=0&level=2'
     pages['team_advanced'] = f'https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_team_season_stats/team_season_stats_{year}.parquet'
+    # every player's box score for every game so far (ESPN via sportsdataverse, updated daily): Form tracker
+    pages['player_box'] = f'https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_{year}.parquet'
     return pages
 
 
